@@ -8,4 +8,4 @@ Started 7 to 8 December 2026. A reference ad was broken down shot by shot, then 
 - `Anchors/` the extracted frames: 1 to 7 are the key anchors, `s01` to `s10` are the busy set after the clapper
 - `Contact-sheets/` contact sheets of the reference, if any were kept
 
-Not included: the reference video file itself (a third-party ad, 26 MB). It is in the session uploads.
+- `reference-video.mp4` the reference ad (45.5 s, 1920x1080, 30 fps, 26 MB)
