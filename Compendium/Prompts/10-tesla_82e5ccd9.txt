@@ -1,0 +1,23 @@
+Use image 1 as the EXACT first frame, then convert it at once into photorealistic live-action footage. Create a 12-second continuous cinematic camera journey through the scene in three dimensions. Treat the scene as a physically dimensional world.
+
+PHOTOREALISM (HIGHEST PRIORITY): real live-action footage on a real cinema camera in a real old lecture hall, NOT a painting. No brushstrokes, canvas texture or oil-paint look. Real skin with pores and fine lines, real wool suit with weave and heavy folds, real polished brass and glass with true reflections and refraction, a real glowing incandescent bulb with a soft warm bloom, real chalk on a blackboard, aged wood, paper, photographic hall lighting, shallow depth of field, subtle halation, fine film grain. Keep the composition, pose, colours, layout and light direction of image 1.
+
+STRICT RULE FOR THE WORLD (NEVER BROKEN), WITH ONE EXCEPTION: the world is what image 1 shows. Never invent a person, object or room, and never show the back of the audience. The exception is the arc around his head, which shows only the back and far side of his head, shoulder and coat in the same style, light and colours. All writing on the blackboard, the drawing and the papers stays unreadable script.
+
+THE WORLD: Character 1, a man with short dark hair and a moustache, stands in a vast dim lecture hall in a black three-piece suit, white high collar, dark tie and watch chain. He looks left toward the audience mid-speech with one hand raised and open on the viewer's left, and in his other hand he holds a glowing glass bulb on a thin wire trailing down to the table. Behind him are a chalkboard of equations and a large pencil drawing of an electric machine. At the front left of the table are a brass-based glass globe lamp, loose papers of notes and diagrams, and a loop of wire. A large audience of men in dark suits fills the steep tiered seats on the left, and an old wooden chair stands at the lower right.
+
+NOTHING IN THE SCENE MOVES. He, his raised hand, the bulb in his hand, his coat, the audience, the papers, the globe lamp and every object are frozen exactly as in image 1, like a held instant. He does not speak, blink, breathe, gesture or turn, no one in the audience moves, and the bulb glow stays steady. Only the camera moves.
+
+ONE UNBROKEN CAMERA TAKE. No whip, no cut, no dissolve, no motion blur. One even natural pace, each leg handing its speed to the next with no pause. The camera never passes through a person or object.
+
+CAMERA (35 mm class lens, steady cinema-camera movement with weight, shallow-focus rack between legs; no handheld shake):
+- 0 to 2 s: from the exact first frame, it starts high at the upper left of the audience and drifts slowly down, facing toward him, easing in over the first half second.
+- 2 to 4 s: it continues down past the front rows and over the brass-based glass globe lamp.
+- 4 to 6 s: it drifts over the table and settles on the papers, sharp on the notes and diagrams.
+- 6 to 8.5 s: it turns to him and drifts up along his black coat, vest buttons and watch chain, then his collar and tie, ending on his face with a gentle ease-out.
+- 8.5 to 10.5 s: it arcs around his head, passing behind it, then descends along his far side and down his arm to the glowing bulb in his hand.
+- 10.5 to 12 s: from the bulb, it drifts left and out of the frame, leaving him behind and ending on the soft-focus audience and the hall.
+
+ANATOMY: natural hands and faces, five fingers on each hand, two arms, no extra limbs, no fused or duplicated faces, no distortion; two eyes with no warping.
+
+FINAL RULES: photorealistic live-action look throughout. No whip, cut or blur. Nothing moves except the camera. The world is only what image 1 shows, apart from the back of his head and coat during the arc. No subtitles, no on-screen text, no watermark.

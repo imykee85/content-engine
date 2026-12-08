@@ -1,0 +1,26 @@
+Use image 1 as the EXACT first frame, then convert it at once into photorealistic live-action footage. Create a 16-second continuous cinematic camera journey: starting immediately from image 1, the camera explores the scene in three dimensions. Treat the scene as a physically dimensional, three-dimensional world.
+
+PHOTOREALISM (HIGHEST PRIORITY): the result must look like real live-action footage photographed with a real cinema camera on a real mountain hillside, NOT like a painting. No brushstrokes, no canvas texture, no oil-paint look, no illustration or CGI look. Real human skin with visible pores, fine hair, sweat and natural highlights; real polished silver scale armour with sharp specular reflections; thin real red silk with real folds and translucency; a real black horse with a glossy coat, visible muscle, veins and individual strands of mane and tail; real polished gold harness; real rock, dry grass and dust; photographic natural sunlight with real soft shadows, a real sky with volumetric clouds, shallow depth of field, subtle lens flare and fine film grain. Keep the composition, pose, costume colours, layout and light direction of image 1, but render everything as photographed reality.
+
+STRICT RULE FOR THE WORLD (NEVER BROKEN), WITH ONE EXCEPTION: the world is what image 1 shows. The camera must NEVER invent a new person, animal, object or building. The exception is the two orbits: they show the back and right side of the rider, the underside and far side of the flying red cloak, and the back of his head and curls, in the same realistic style, light and colours. When the camera looks out over the horizon, it shows only the landscape of image 1 continued: the same rolling hills, the distant hilltop town, the same sky and clouds, with nothing new and no new figures.
+
+THE WORLD: a young rider with curly brown hair sits on a huge black horse that rears on its hind legs on a rocky hillside. He wears silver scale armour and a long red cloak that streams out to the left, and his right arm (the viewer's left) is raised high with a clenched fist. His left hand (the viewer's right) holds the golden rein that runs to the horse's bridle. The horse has a gold bridle and a broad gold harness across its chest, its front hooves are raised, its mouth is open, and its mane and tail fly back. Behind them stand a bright blue sky with large white clouds and a dark storm cloud at the upper left, rolling hills, and a distant hilltop town at the right. Dust drifts at the horse's hind legs, and warm sunlight falls from the front left.
+
+NOTHING IN THE SCENE MOVES. The rider, his raised fist, his cloak, the horse, its raised hooves, its mane and tail, the dust and the clouds are frozen exactly as in image 1, like a held instant. The horse does not rear further, land or step, and the cloak does not flutter. No one speaks or turns. Only the camera moves.
+
+ONE UNBROKEN CAMERA TAKE. There is no whip, no cut, no dissolve and no motion blur in the whole video. The camera moves at one even, natural pace throughout, and each leg hands its speed to the next with no pause between them. The camera never passes through the horse, the rider or any object.
+
+CAMERA (35 mm class lens, steady cinema-camera movement with weight; no handheld shake):
+- 0 to 3 s: from the exact first frame, the camera starts low at the bottom right on the rocks and grass, looking up at the rearing horse.
+- 3 to 6 s: it rises up the right side, past the raised front hooves and the golden harness.
+- 6 to 8 s: it curves left and arrives close at the horse's muzzle and bridle.
+- 8 to 9.5 s: it glides along the rein, up the rider's hand holding the harness, to his shoulder.
+- 9.5 to 12 s: a smooth 180-degree orbit around the flying red cloak, coming round his right side, and then back round to the front, ending on the rider's face in profile.
+- 12 to 14 s: a smooth 180-degree orbit around his head, ending behind him as it looks out over the horizon.
+- 14 to 16 s: the camera drifts forward and slightly down into the horizon, toward the distant hills and the hilltop town, until the horizon line sits at the centre of the frame. The final frame is the open horizon with the hills and the town.
+
+ANATOMY: natural hands, faces and horse anatomy, two arms and five fingers each, four legs on the horse, no extra limbs, no fused or duplicated faces, no distortion. His raised fist stays clenched, and the horse keeps its four legs and two eyes.
+
+SOUND: a low, quiet open-air ambience with a faint wind. No music, no voices, no hoofbeats, no dialogue, subtitles, on-screen text or watermark.
+
+FINAL RULES: photorealistic live-action look throughout, never a painting. No whip, no cut and no blur anywhere. Nothing in the scene moves, only the camera. The world is only what image 1 shows, apart from the far side of the rider and cloak during the orbits. The final frame is the open horizon with the hills and the town.

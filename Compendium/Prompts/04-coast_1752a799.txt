@@ -1,0 +1,26 @@
+Use image 1 as the EXACT first frame. Create a 16-second continuous cinematic camera journey: starting immediately from image 1, the camera drifts and explores the painting in three dimensions. Treat the painting as a physically dimensional, three-dimensional world.
+
+Keep the composition, palette, costume, layout and atmosphere of the painting. The result may look as realistic and cinematic, with natural depth, perspective, parallax and physically coherent camera movement.
+
+STRICT RULE FOR THE WORLD (NEVER BROKEN): the world is the painting in image 1. Nothing new appears except what the orbit around the man needs: his face, which is fully shown, and the front of his black coat. No other person, object or area is invented. His face must look consistent with the visible curls and profile: young, calm, with natural symmetrical features, lowered eyes, soft closed lips and a quiet, contemplative expression. No warping, no extra features, no change of age. His hands rest quietly on his knees, partly covered by the coat.
+
+REALISM: render the world as realistic cinematic footage, as if filmed with a real cinema camera on a real coast. Real skin, real wool coat with heavy folds, wet rock with real texture, natural soft light with real shadows, shallow depth of field and fine film grain. Keep every colour and detail from the painting.
+
+THE WORLD: a young man with windblown copper-brown curls sits on a brown rock in a long black wool coat, seen from behind and slightly to the left, his head turned slightly right so part of his profile shows, looking down toward the sea. Large wet brown rocks fill the foreground, waves with white foam crash below and beside him, a rock outcrop stands at the left, a large grey-white cloud sits at the upper right, and the sky is pale blue and hazy with a warm glow near the horizon. The light is soft and diffuse.
+
+NOTHING IN THE SCENE MOVES. The man, his hair, his coat, the waves, the foam and the clouds are frozen exactly as painted. Only the camera moves.
+
+ONE UNBROKEN CAMERA TAKE. There is no whip, no cut and no motion blur anywhere, and no dissolve except the final fade into the sky described below. Every movement is a slow, smooth glide with a gentle ease-in and ease-out, and each leg hands its speed to the next with no pause between them. The camera physically travels through the space with real parallax and never passes through a person or object.
+
+CAMERA (35 mm class lens, steady cinema-camera movement with weight, focus pulls; no handheld shake):
+- 0 to 3 s: from the exact first frame, the camera drifts slowly forward over the wet foreground rocks and the white foam.
+- 3 to 6 s: it rises slowly along his back and the black coat, with the rocks and waves falling below the frame.
+- 6 to 8 s: it arcs gently toward the side of him that the painting shows, ending on a clean, sharp profile of his curls, brow and lowered eye.
+- 8 to 12 s: it continues to orbit around him in one smooth circle at a constant speed, passing in front of him and showing his full face, calm, with lowered eyes, then continuing around until it ends back at his side profile, where the orbit began.
+- 12 to 16 s: from that side profile, the camera keeps rising and drifting while tilting up, until the rocks, the sea and the man have all left the frame, leaving only the sky and the clouds. The sky then softens and brightens gently, and the picture fades into the pale sky. The final frame is empty pale sky.
+
+ANATOMY: natural proportions, natural hair, a natural face with no warping, two hands with five fingers each, resting quietly.
+
+SOUND: a low sea ambience and a faint breath of wind that softens as the picture fades into the sky. No dialogue, music, subtitles, on-screen text or watermark.
+
+FINAL RULES: no whip, no cut and no blur anywhere. The only fade is the final one into the pale sky. Nothing in the scene moves, only the camera. The full face is shown during the orbit, clear and calm. The orbit returns to the side profile before the final rise. The final frame is empty pale sky.

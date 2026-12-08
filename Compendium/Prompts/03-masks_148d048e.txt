@@ -1,0 +1,55 @@
+Use image 1 as the EXACT first frame. Image 2 is the painting the camera moves into. Image 3 is the same painting as image 2 with red marks drawn on it, and it is ONLY a camera-path guide. Create a 16-second continuous cinematic camera journey: starting immediately from image 1, the camera dollies in toward the hand and into the darkness beneath it, then dollies back out of the darkness to reveal the painting of image 2 exactly as composed, and the camera then explores image 2. Treat both paintings as physically dimensional, three-dimensional worlds.
+
+Keep the composition, palette, costume, layout and atmosphere of both paintings. The result may look as realistic and cinematic, with natural depth, perspective, parallax and physically coherent camera movement.
+
+STRICT RULE FOR THE REVEAL (HIGHEST PRIORITY, NEVER BROKEN):
+1. The dolly out reveals the photorealistic painting EXACTLY as it is in image 2: the same vertical 9:16 crop, the same scale, and every masked figure exactly where image 2 places it. Nothing is added, removed, moved, resized or rearranged.
+2. NO FIGURE, CLOAK, MASK OR OBJECT EVER STANDS BETWEEN THE CAMERA AND THE MAN during the reveal. The man is fully visible and unobstructed from the moment the painting appears. No dark cloak passes in front of the lens or in front of him, and no figure stands in front of him at any time during the reveal.
+3. NO PARALLAX DURING THE REVEAL. No figure shifts position relative to another figure or to the man. The whole image appears as one fixed picture that is revealed, as if the black is uncovering the finished painting. Only the camera's distance changes, and nothing inside the image moves.
+4. No figure in the painting moves, turns, laughs, blinks or looks at the camera. Only the camera travels.
+5. When the dolly out finishes, the frame must match image 2 exactly, and it holds for about half a second before the next move.
+
+STRICT RULE FOR THE WORLD (NEVER BROKEN): the world is ONLY what image 2 shows. Nothing exists beyond it. The camera must NEVER point at an area that image 2 does not show, and no new figure, mask or area is ever invented. The camera's lens must ALWAYS face the masked figures that are in image 2. During the orbit behind the man, the camera NEVER faces the back of his hood and NEVER looks toward the unseen side of him. It always looks at the known masks.
+
+COMPOSITION LOCK FOR THE REVEAL, measured from the top left of the frame:
+- The man's white hood tops out at about 34% of the height and sits at about 41% to 67% of the width. His face is at about 40% to 48% of the height, his head bowed in profile toward the right, and his white robe runs down to the bottom edge across about 32% to 78% of the width.
+- Mask 1 is at about 91% across and 70% down. Mask 2 is at about 82% across and 56% down. Mask 3 is at about 90% across and 39% down. Mask 4 is at about 28% across and 39% down. Mask 5 is at about 21% across and 67% down.
+- The other masks fill the top rows and the left and right sides in the same staggered arrangement as image 2.
+
+IMAGE 3, THE CAMERA-PATH GUIDE: the red lines, arrows and numbers 1 to 5 drawn on image 3 show ONLY the order of the masks and the route the camera takes. They are not part of the scene. No red line, arrow, number or mark may appear anywhere in the video. Use image 2 for how the world looks, and image 3 only for the route.
+
+REALISM: render both worlds as realistic cinematic footage, as if filmed with a real cinema camera on a real set. Real skin with natural pores and soft highlights, real linen with weight and fine weave, heavy black cloth with real folds, hand-finished plaster-like masks with a soft satin sheen and real thin lips painted red, natural soft light with real shadows, shallow depth of field and fine film grain. Keep every costume, mask design, layout and colour from the images.
+
+ONE UNBROKEN CAMERA TAKE. There is exactly ONE whip in the whole video, going to mask 1. Everywhere else there is no whip, no cut, no dissolve and no motion blur. Every other movement is a slow, smooth glide with a gentle ease-in and ease-out, and each leg hands its speed to the next with no pause between them.
+
+IMAGE 1: a close view at floor level. A young man's right hand rests on a glossy black mirror with the fingers spread, a gathered white linen sleeve above it, a dark vest and a bent knee. Deep black fills the space under and beside the hand, and his reflection lies below. Frame 1 is image 1 unchanged, and the camera is already moving forward.
+
+IMAGE 2, A REAL 3D SPACE: a man with dark curly hair stands large at the lower centre of the frame, surrounded by about twenty-two figures in black hooded cloaks, exactly the ones visible in image 2 and no more. He wears a long white hooded linen robe, his head bowed in profile toward the viewer's right, and his eyes stay closed throughout. He never looks at the camera. Each figure wears a pale theatre mask with dark almond eyes and a wide laughing mouth with red lips. The figures stand beside him and behind him at different distances, all facing inward toward him, and none stands in front of him. The light is soft and overhead from the upper left and slightly in front, lighting his face, the left of the white robe and the pale masks.
+
+THE MASKS BY POSITION IN IMAGE 2 AND IMAGE 3:
+- Mask 1: the bottom right, in profile facing left, mouth open.
+- Mask 2: the right side, below the man's head level, tilted, mouth open.
+- Mask 3: the right side, at the man's head level, looking out, smiling.
+- Mask 4: the left side, at head level, looking out, mouth wide open.
+- Mask 5: the bottom left, tilted, laughing.
+
+NOTHING IN THE SCENE MOVES. Every figure, mask, mouth, cloak and strand of hair is frozen exactly as shown. No mask turns, laughs, blinks or looks at the camera. The man does not move and his eyes stay closed. Only the camera moves. No new people or objects appear.
+
+SPATIAL CAMERA AFTER THE REVEAL: once the reveal is finished, the camera physically travels through the space between the figures with real parallax. Near figures slide across far ones, each figure keeps its own position in space, and the camera never passes through a figure.
+
+CAMERA (35 mm class lens, steady cinema-camera movement with weight, focus pulls; no handheld shake):
+- 0 to 1.5 s: from image 1, the camera dollies in toward the fingertips and slides into the darkness beneath his hand until the frame is black.
+- 1.5 to 3.5 s: the camera dollies back out of the darkness and reveals the painting under the strict rule above, ending on a frame identical to image 2 and holding it for about half a second.
+- 3.5 to 4.5 s: ONE hard whip pan with heavy horizontal motion blur for about half a second, landing facing mask 1 at the bottom right in profile. This is the only whip and the only motion blur in the video.
+- 4.5 to 6 s: the camera eases closer to mask 1 until the mask fills the frame, with no blur.
+- 6 to 7.5 s: a slow drift up and to the left to mask 2, easing close to it.
+- 7.5 to 9 s: a slow drift up the right side to mask 3, easing close to it.
+- 9 to 12 s: from mask 3, the camera moves around the man to the space behind him and continues to mask 4 on the left. Throughout, its lens keeps facing the masked figures that are in image 2, never the back of his hood and never an area image 2 does not show. The man passes at the edge of the frame as a soft white shape. It arrives close to mask 4.
+- 12 to 14 s: a slow drift down along the left side to mask 5 at the bottom left, easing close to it.
+- 14 to 16 s: from mask 5, the camera drifts in a low curve across the front of him, rising along his right side to his face. It ends close on his face, eyes closed, with the masks soft behind him.
+
+ANATOMY: natural hands and faces, two arms, five fingers each, no extra limbs, no fused or duplicated faces, no distortion. The masks keep the same design.
+
+SOUND: a low, deep room tone. A single short whoosh on the one whip. No dialogue, music, subtitles, on-screen text or watermark.
+
+FINAL RULES: exactly one whip, going to mask 1, and no other blur. No red marks, numbers or arrows appear anywhere. The reveal frame matches image 2 exactly, with no figure in front of the man and no parallax. The world is only what image 2 shows, and nothing is invented. In the orbit the camera faces the known masks, never the back of his hood. Nothing in the scene moves, only the camera. The man's eyes stay closed. The final frame is a close view of his face with his eyes closed.
