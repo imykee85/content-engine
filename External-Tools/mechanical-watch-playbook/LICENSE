@@ -1,0 +1,37 @@
+MIT License
+
+Copyright (c) 2026 Marina (@itsmarinasid)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+This license covers the original work in this folder: the prompts, skill and
+guides, and the source code in examples/inside-the-watch/source.
+
+It does not cover these third-party parts, which keep their own licenses:
+
+- examples/inside-the-watch/source/assets/watch/skeleton-watch.glb:
+  "Skeleton Watch" by vinish.dev, CC BY 4.0
+  (https://creativecommons.org/licenses/by/4.0/). The adapted parts of it in
+  examples/inside-the-watch/source/v2/movement_v2.glb, and the rendered film,
+  must also be shared with that credit.
+- examples/inside-the-watch/source/assets/watch/watch-simulator/: one file from
+  OlegG90/watch-simulator, (c) 2026 OlegG90, MIT. Its license is in that folder.
+
+The reference videos named in CREDITS.md are not included and belong to their
+owners.
