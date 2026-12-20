@@ -1,0 +1,22 @@
+{
+  "frame": [1080, 1920], "fps": 30,
+  "words": "words.json",
+  "music": "synth:drive", "music_volume": 0.3,
+  "sfx": [
+    {"src": "synth:hit", "at": 0.0, "dur": 2.0, "vol": 0.7},
+    {"src": "synth:engine", "at": 0.0, "dur": 12.5, "vol": 0.32},
+    {"src": "synth:riser", "at": 3.6, "dur": 1.4, "vol": 0.35},
+    {"src": "synth:siren", "at": 6.2, "dur": 6.3, "vol": 0.38},
+    {"src": "synth:hit", "at": 6.5, "dur": 1.5, "vol": 0.5}
+  ],
+  "whoosh_on_cuts": 0.4,
+  "captions": {"size": 88, "y": 0.73, "max_words": 2, "highlight": ["heart", "hundred", "police", "twenty"], "highlight_color": "#ffd21f"},
+  "grade": {"contrast": 1.05, "saturation": 1.1, "sharpen": 0.8, "vignette": 0.2},
+  "shots": [
+    {"src": "shots/frames/%04d.jpg", "start": 1, "fps": 24, "dur": 2.5, "say": "I had a human heart"},
+    {"src": "shots/frames/%04d.jpg", "start": 61, "fps": 24, "dur": 2.5, "say": "strapped to the back"},
+    {"src": "shots/frames/%04d.jpg", "start": 121, "fps": 24, "dur": 1.5, "say": "a hundred miles"},
+    {"src": "shots/frames/%04d.jpg", "start": 157, "fps": 24, "dur": 3.0, "say": "Then the police"},
+    {"src": "shots/frames/%04d.jpg", "start": 229, "fps": 24, "dur": 3.0, "say": "I couldn't stop"}
+  ]
+}

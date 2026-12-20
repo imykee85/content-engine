@@ -1,0 +1,78 @@
+{
+  "final_clean.mp4": {
+    "bytes": 65022902,
+    "sha256": "d9fdf71cfd05d31947bde04d155263f68d4804d87e6001ac12278f1300bfcda0",
+    "frames": 870,
+    "duration_seconds": 29.0,
+    "samples_per_channel": 1392000,
+    "max_sample": 0.8367027044296265,
+    "mix_correlation": 0.9998447019883259,
+    "audio_wrap_absdiff_max": 0.003930673003196716,
+    "picture_MAD_867_to_3": [
+      0.2692,
+      0.3491,
+      0.4282,
+      0.4868,
+      0.8901,
+      1.2388
+    ],
+    "biggest_picture_changes_after_frames": [
+      588,
+      686,
+      135,
+      480,
+      650,
+      601,
+      535,
+      351,
+      89,
+      553,
+      765,
+      764,
+      766,
+      517,
+      762,
+      763,
+      767,
+      761
+    ]
+  },
+  "final_social.mp4": {
+    "bytes": 54883686,
+    "sha256": "7808510d15419b539a82e778edcb6c51848015ba39a18dff29b1eebb5c8c5aa1",
+    "frames": 870,
+    "duration_seconds": 29.0,
+    "samples_per_channel": 1392000,
+    "max_sample": 0.8367027044296265,
+    "mix_correlation": 0.9998447019883259,
+    "audio_wrap_absdiff_max": 0.003930673003196716,
+    "picture_MAD_867_to_3": [
+      0.2653,
+      0.3402,
+      0.4778,
+      0.4709,
+      0.8631,
+      1.2108
+    ],
+    "biggest_picture_changes_after_frames": [
+      135,
+      480,
+      588,
+      535,
+      686,
+      89,
+      601,
+      650,
+      351,
+      553,
+      766,
+      612,
+      767,
+      765,
+      768,
+      764,
+      413,
+      613
+    ]
+  }
+}
