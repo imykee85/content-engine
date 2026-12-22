@@ -27,3 +27,19 @@ Check each licence before using the work commercially.
 | `finn-x-blender-mcp/` | Single-file skill for Blender MCP shots (`SKILL.md`) | Not stated | Needs Blender with an MCP add-on and the author's own model files. |
 | `cinema-prompt-library/` | 45 Blender cinema prompts (PDF) | Not stated | Companion to `finn-x-blender-mcp`. |
 | `mechanical-watch-playbook/` | Exploded-view mechanism films, with the "Inside the Watch" example | MIT for the code; Skeleton Watch model is CC BY 4.0 (credit it when shared); watch-simulator code is MIT | Example renderer targets macOS and Metal. The workflow works with Blender. Credits say it was made with GPT-6.3 Astra. |
+
+## Batch 3
+
+None of these have been installed or test-run here yet.
+
+| Folder | What it is | Licence | Notes |
+| --- | --- | --- | --- |
+| `video-shotcraft/` | Product promos in Remotion: shot recipes, beat sync, sound design, browser editor | Apache-2.0 | Copy of the `imykee85/video-shotcraft` fork. Keep the licence and notices. |
+| `recut/` | Learns an edit style from reference videos, then edits your clips that way | MIT | |
+| `marketing-videos/` | Launch films in Remotion, reference measuring, 3D devices, sound design | MIT | Its AI footage step uses Higgsfield. |
+| `every-frame-is-code/` | Motion design rules, review checklist and a runtime | MIT | |
+| `cinematic-video-skill/` | History and brand films with original music | MIT | |
+| `cinecode/` | Films and ads made in code | MIT | Its `SKILL.md` declares an automatic hook on every message; leave it off unless wanted. |
+| `escapement/` | A finished 36 s Blender film with its source | MIT | Example only. |
+
+Remotion, used by several of these, needs a paid licence for companies above a small size.
