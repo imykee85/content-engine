@@ -1,0 +1,9 @@
+rea-video
+Copyright 2026 JuneYaooo
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This folder is an UNMODIFIED copy of the rea_video Python package from https://github.com/JuneYaooo/rea-video, taken from the owner's fork
+imykee85/rea-video at commit 4d98dd8. Eclipse runs it in a sandbox (src/lib/sandbox/kinds/measure.ts) to measure a video for Atlas: noise, frame rate and
+duplicate frames, camera and subject motion, cuts, audio levels and tempo. Eclipse adds nothing to this folder; its own helper (compact.py) lives in
+src/lib/sandbox/kinds/measure.ts.

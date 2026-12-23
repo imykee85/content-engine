@@ -1,0 +1,6 @@
+rea-video
+Copyright 2026 JuneYaooo
+
+Licensed under the Apache License, Version 2.0.
+
+Source: https://github.com/JuneYaooo/rea-video (skills/ folder, copied unchanged from the owner's fork imykee85/rea-video, commit 4d98dd8). Apache License 2.0, copyright 2026 JuneYaooo. Eclipse's reworded version for Atlas is docs/prompt-engines/knowledge/video-breakdown-craft.md; it follows the method but leaves out everything that needs the command-line tool (measurements, files, installs).
