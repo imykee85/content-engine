@@ -43,3 +43,13 @@ None of these have been installed or test-run here yet.
 | `escapement/` | A finished 36 s Blender film with its source | MIT | Example only. |
 
 Remotion, used by several of these, needs a paid licence for companies above a small size.
+
+## Batch 4: video deconstruction
+
+| Folder | What it is | Licence | Notes |
+| --- | --- | --- | --- |
+| `rea-video/` | Breaks a video down shot by shot and plans a remake | Apache-2.0 | Program included (no package file: run `python -m rea_video` from `program/`). |
+| `reanimate/` | Clones an animation into code and checks it frame by frame | MIT | Its scripts need Bun, Chromium and ffmpeg. |
+| `clipmimic/` | Mimics a short video | MIT | Generation uses Replicate (paid key). |
+| `video-production-deconstructor/` | How a video was edited and animated | MIT | Guide only: the upload has no tool program. |
+| `ffmpeg-video-recreator/` | Keyframes, shot list and remake prompts | MIT | Guide only: the upload has no scripts. |
