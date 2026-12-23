@@ -1,1 +1,0 @@
-Source: github.com/imykee85/reanimate (a fork of NiazMorshed2007/reanimate), skills/reanimate, commit 3f7a55a. MIT licence, Copyright (c) 2026 Niaz Morshed (LICENSE kept beside this file). The scripts (Bun and Playwright tools) are not copied here: Eclipse does not run them. Files here are unchanged.
