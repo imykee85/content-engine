@@ -48,8 +48,9 @@ Remotion, used by several of these, needs a paid licence for companies above a s
 
 | Folder | What it is | Licence | Notes |
 | --- | --- | --- | --- |
-| `rea-video/` | Breaks a video down shot by shot and plans a remake | Apache-2.0 | Program included (no package file: run `python -m rea_video` from `program/`). |
-| `reanimate/` | Clones an animation into code and checks it frame by frame | MIT | Its scripts need Bun, Chromium and ffmpeg. |
+| `rea-video/` | Breaks a video down shot by shot and plans a remake | Apache-2.0 | Full original package (`pip install .`). |
+| `reanimate/` | Clones an animation into code and checks it frame by frame | MIT | Full original with scripts. Needs Bun, Chromium and ffmpeg. |
 | `clipmimic/` | Mimics a short video | MIT | Generation uses Replicate (paid key). |
 | `video-production-deconstructor/` | How a video was edited and animated | MIT | Guide only: the upload has no tool program. |
 | `ffmpeg-video-recreator/` | Keyframes, shot list and remake prompts | MIT | Guide only: the upload has no scripts. |
+| `ai-video-prompt/` | Turns a video into generation prompts | Non-commercial licence; the owner has the author's written go-ahead | Needs OpenRouter and DeepSeek keys. |
