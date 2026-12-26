@@ -111,7 +111,7 @@ def lampz(d,x,y):
 def build(root=None):
     MATS.clear();d=np.load(f'{HERE}/car.npz');root=root or link(bpy.data.objects.new('CAR',None));P={}
     edge=mat('edge',(.006,.006,.007),.35);gb=mat('glossblack',(.004,.004,.005),.10,0,1,.01);dk=mat('dark',(.004,.004,.004),.7);C=carbon();CM=carbon('carbon_satin',.25)
-    glass=mat('glass',(.004,.006,.009),.02,0,1,0,ior=1.55);frame=mat('frame',(.42,.42,.44),.28,1);drl=mat('drl',em=(.86,.95,1.0),es=14,col=(.1,.1,.1));tl=mat('tail',em=(1.0,.045,.004),es=10,col=(.1,0,0));tc=mat('tailcore',(.05,.001,.001),.12,0,1,0);clear=mat('clear',(1,1,1),0,0,0,tr=1,ior=1.12)
+    glass=mat('glass',(.004,.006,.009),.02,0,1,0,ior=1.55);frame=mat('frame',(.42,.42,.44),.28,1);drl=mat('drl',em=(.80,.92,1.0),es=6.5,col=(.1,.1,.1));tl=mat('tail',em=(1.0,.022,.004),es=5,col=(.1,0,0));tc=mat('tailcore',(.05,.001,.001),.12,0,1,0);clear=mat('clear',(1,1,1),0,0,0,tr=1,ior=1.12)
     for s,sx in (('R',1),('L',-1)):
         PT=paint(s);use=dict(windscreen=[glass,edge],sideglass=[glass,edge],frame=[frame,edge],fascia=[gb,edge],lowtail=[C,edge],mouth=[CM],intake=[CM],floor=[dk],skirt=[C,edge],spineglass=[glass,edge],spine=[C,edge],drl=[drl,drl],hlcore=[gb],hlglass=[clear],tlglow=[tl,tl],tlcore=[tc],louvre=[C,edge],ventback=[dk],hull=[dk])
         for k in sorted({q[:-2] for q in d.files}):

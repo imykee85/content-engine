@@ -9,3 +9,8 @@ Drawn in code, no bought or AI-made model. Measured from `car-sheet/` (wheelbase
 5. `blender -b -P shots0.py -- out fq,side,front,rq 1440 40` renders it.
 
 Needs numpy, scipy, opencv, Pillow, the Inter font and Blender 5.2.
+
+## The showroom
+
+`room.py` is the 3D version of `../../showroom/01-empty.png`. `blender -b -P shots1.py -- out front,hero,rear 1600 40` parks the
+car in it, then `python3 grade.py in.png out.jpg` adds the Escapement finish (teal shadows, icy highlights, bloom, grain).
