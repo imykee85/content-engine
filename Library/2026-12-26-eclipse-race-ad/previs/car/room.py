@@ -79,3 +79,15 @@ def paint_light(root):
                         ('backR',(4.2,-4.8,1.9),(2.4,.8),80,(.5,-1.6,.5),(1,.70,.46)),('backL',(-4.2,-4.8,1.9),(2.4,.8),80,(-.5,-1.6,.5),(1,.70,.46))):
         o=area(n,l,s,e,t,c);o.light_linking.receiver_collection=col;out.append(o)
     return out
+
+def float_light(root,cam,C=(0,-.1,1.2)):
+    """for the floating parts: a wide cool ceiling glow, a hard rim from behind and a soft fill by the camera; car only"""
+    col=bpy.data.collections['car_only'];d=(Vector(C)-Vector(cam));d.z=0;d.normalize();s=Vector((-d.y,d.x,0));out=[]
+    for n,l,z,e,t,c in (('f_top',Vector((0,-.1,3.5)),(6.5,7.5),210,C,(.70,.89,1)),('f_rim1',Vector(C)+d*4.6+s*2.6+Vector((0,0,1.7)),(3.0,.9),330,C,(.55,.82,1)),('f_rim2',Vector(C)+d*4.6-s*2.6+Vector((0,0,1.2)),(2.2,.9),240,C,(1,.60,.34)),('f_fill',Vector(C)-d*6.0+s*2.4+Vector((0,0,1.4)),(3.6,2.2),190,C,(.88,.95,1)),('f_low',Vector((C[0],C[1],.12))-d*3.6,(5,.4),40,C,(1,.30,.16))):
+        o=area(n,l,z,e,t,c);o.light_linking.receiver_collection=col;out.append(o)
+    # a teal wash up the side walls, so black parts read against them
+    W=bpy.data.collections.get('walls') or bpy.data.collections.new('walls')
+    for q in bpy.data.objects:
+        if q.name.startswith('pan') and not q.name.startswith('panel') and q.name not in W.objects:W.objects.link(q)
+    for sx in (-1,1):o=area(f'f_wash{sx}',(sx*5.2,-.5,.10),(13,.35),1500,(sx*6.45,-.5,1.7),(.22,.62,.85),gloss=False);o.light_linking.receiver_collection=W;out.append(o)
+    return out
