@@ -14,3 +14,9 @@ Needs numpy, scipy, opencv, Pillow, the Inter font and Blender 5.2.
 
 `room.py` is the 3D version of `../../showroom/01-empty.png`. `blender -b -P shots1.py -- out front,hero,rear 1600 40` parks the
 car in it, then `python3 grade.py in.png out.jpg` adds the Escapement finish (teal shadows, icy highlights, bloom, grain).
+
+## Split apart
+
+`guts.py` is what sits under the skin (carbon tub, V8 with twin turbos, frames, suspension) and how far each part floats
+(`EX`: group, offset, turn; `explode(H, 0..1)` or one number per group, 0 = car together, 1 = fully apart).
+`blender -b -P shots2.py -- out apart,front,low,guts 1600 32`, then `grade.py`. apart / front / low use Escapement's orbit.
