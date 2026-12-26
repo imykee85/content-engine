@@ -5,5 +5,5 @@
 - "Eclipse" in white on both doors, on the rear fins and across the nose, using `references/eclipse-logo.png`.
 - The Eclipse mark (red hub, nine white dots) on the bonnet and rear haunches.
 - White number 1 on the bonnet and doors. Small "Eclipse Studio", "Atlas" and "Core" where sponsors would sit.
-- Black wheels with a red ring on the tyres.
+- Polished machined silver wheels, to match the engine metal, with a red ring on the tyres. Black brakes.
 - No other company's names or badges.
