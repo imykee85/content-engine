@@ -11,7 +11,7 @@ Started 26 December 2026. Based on the film Escapement (kit: `External-Tools/esc
 | 17-29 | Showroom disintegrates into a Formula 1 style race stadium; solo car on the track with the original angles | Cars line up to race |
 | 30-36 | The race from different high-speed angles; win; the driver stands on the hood and pops champagne | Last shot holds still |
 | 37-42 | Pull back to show the shot on a laptop (Eclipse web app), travel across the desk to a phone (Eclipse iPhone app) | Dive into the phone screen |
-| 43-44 | Eclipse Studio title | End |
+| 43-44 | Eclipse title | End |
 
 The point of 37-42: you can create with Eclipse anywhere.
 
