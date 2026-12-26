@@ -22,7 +22,7 @@ The point of 37-42: you can create with Eclipse anywhere.
 - Anything generated on Higgsfield: show the cost and wait for a yes.
 
 ## Waiting for
-- Car reference pictures (race track and driver references too, if any).
+- Track and driver references, if any. Car and engine references are in `references/`.
 
 ## Already made
 - A 6.5 second car engine opening: `imykee85/Astra-Studio`, `projects/escapement-engine-opening/`.
