@@ -1,0 +1,11 @@
+# The 3D race car
+
+Drawn in code, no bought or AI-made model. Measured from `car-sheet/` (wheelbase 2.70 m).
+
+1. `python3 shape.py` builds the outer skin (`geo.py` holds the measurements).
+2. `python3 parts.py` cuts it into separate panels, windows, lights and vents (`car.npz`).
+3. `python3 livery.py` draws the livery, lettering and logo onto it.
+4. `ecar.py` puts the car together in Blender: `ecar.build()` returns every part by name.
+5. `blender -b -P shots0.py -- out fq,side,front,rq 1440 40` renders it.
+
+Needs numpy, scipy, opencv, Pillow, the Inter font and Blender 5.2.
