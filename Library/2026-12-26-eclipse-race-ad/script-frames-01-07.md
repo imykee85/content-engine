@@ -6,16 +6,17 @@ CAR: white hypercar with carbon details (`references/car.webp`).
 ENGINE: twin-turbo flat-plane V8, four valves per cylinder, carbon intake pipes and cam covers, silver front cover, two turbos (`references/engine.jpg`).
 GEARS: engine gears, belts, pulleys and chains are in. They are thick, oily, machined steel and black anodised aluminium.
 NEVER SHOWN: watch or clock parts (thin spoked brass wheels, springs, jewels), badges or brand names.
+EVERY SHOT IS INSIDE THE ENGINE. No outside view of it at any point.
 NO PEOPLE.
 
 ## Master breakdown
 
-### SHOT 1 (0.0-2.0 s), frames 01-02: the engine wakes
-- Camera: 85 mm, close on the front of the engine, slow push-in across the pulleys and belts, easing in.
-- Light: black at first. One narrow warm strip from upper right sweeps across the black pulleys, silver cover and carbon. Faint cool fill from behind.
-- Action: 0.0-0.6 s only edges. 0.6-1.4 s the sweep reveals the crank pulley, belts and carbon intake pipes above. 1.4-2.0 s the engine fires: it shudders, the belts snap tight and every pulley starts to spin.
-- Physics: the pulleys turn together at speeds set by their size; the belt stays seated and trembles slightly on its long run.
-- Surface and air: toothed rubber, machined aluminium, gold-toned bolt heads, a few dust motes thrown off.
+### SHOT 1 (0.0-2.0 s), frames 01-02: inside, the engine wakes
+- Camera: 100 mm macro inside the cylinder head, beside the camshaft and its gear, slow push-in, easing in.
+- Light: black at first. One narrow warm strip from upper right sweeps across the gear teeth and cam lobes. Faint cool fill from behind.
+- Action: 0.0-0.6 s only the edges of the teeth. 0.6-1.4 s the sweep reveals the gear, the camshaft and the valve springs behind. 1.4-2.0 s the engine catches: the gear jolts and begins to turn, the camshaft with it.
+- Physics: the shaft starts with weight, no jump to speed; teeth meet cleanly; oil clings and then flicks off.
+- Surface and air: oil film, machining marks, a fine oil mist in the light.
 - Sound: silence, a starter whine, a deep V8 catch.
 - Keep identical: materials and light direction for the whole sequence.
 
@@ -50,16 +51,18 @@ NO PEOPLE.
 
 GLOBAL: real metal weight and friction, one continuous light logic, no subtitles, no on-screen text, no watermark.
 
-## Still-frame prompts (Seedream 5.5, 16:9, with `references/engine.jpg`)
+## Still-frame prompts (Seedream 5.5, 16:9, one per frame 01-07, with `references/engine.jpg` for materials only)
 
-1. Cinematic macro photograph of the front of the twin-turbo V8 in image 1: black pulleys, toothed belts and a brushed aluminium cover under two curved carbon intake pipes, emerging from deep black, one narrow warm light strip grazing the metal and carbon weave, faint cool haze, very shallow focus. No watch parts, no logos, no text.
-2. Cinematic extreme macro inside an engine intake port: two polished intake valves open, an injector spraying a fine cone of fuel mist, warm rim light, black surroundings, dark silver metal, very shallow focus. No watch parts, no logos, no text.
-3. Cinematic macro inside an engine cylinder at ignition: a spark plug firing, a blue to orange flame front rolling across a dark piston crown, honed cylinder walls with an oil sheen. No watch parts, no logos, no text.
-4. Cinematic low macro of a flat-plane V8 crankshaft with connecting rods and silver pistons, seen from below and leading to two heavy helical steel engine gears in mesh at its front, polished journals with a warm edge light, small oil drops in the air, black background. No watch parts, no brass, no logos, no text.
-5. Cinematic head-on macro of the turbocharger compressor wheel from image 1: machined silver swept blades inside its round perforated housing, perfectly centred, filling 95% of the frame height, black background, clean key light from the front. No watch parts, no logos, no text.
+1. Cinematic extreme macro inside an engine cylinder head, almost completely black, only the edges of a heavy steel cam gear's teeth and one cam lobe catching a thin warm light, dark silver metal, very shallow focus. No watch parts, no brass, no logos, no text.
+2. Cinematic macro inside an engine cylinder head: a heavy steel cam gear, camshaft lobes and valve springs behind, revealed by a warm light strip from upper right, oil film and fine oil mist, deep black surroundings, very shallow focus. No watch parts, no brass, no logos, no text.
+3. Cinematic extreme macro inside an engine intake port: two polished intake valves open, an injector spraying a fine cone of fuel mist, warm rim light, black surroundings, dark silver metal, very shallow focus. No watch parts, no logos, no text.
+4. Cinematic macro inside an engine cylinder at ignition: a spark plug firing, a blue to orange flame front rolling across a dark piston crown, honed cylinder walls with an oil sheen. No watch parts, no logos, no text.
+5. Cinematic low macro of a flat-plane V8 crankshaft with connecting rods and silver pistons, seen from below and leading to two heavy helical steel engine gears in mesh at its front, polished journals with a warm edge light, small oil drops in the air, black background. No watch parts, no brass, no logos, no text.
+6. Cinematic macro from inside a turbocharger exhaust housing: a glowing amber rush of exhaust gas hitting the dark metal turbine blades, heat haze, motion blur, deep black edges. No watch parts, no logos, no text.
+7. Cinematic head-on macro of the turbocharger compressor wheel from image 1: machined silver swept blades inside its round perforated housing, perfectly centred, filling 95% of the frame height, black background, clean key light from the front. No watch parts, no logos, no text.
 
 ## Video prompt (Seedance, one 7 s clip, trim to 6.5 s)
 
 ```
-Macro film inside a twin-turbo V8, 16:9, deep blacks, silver aluminium, gloss carbon, warm amber heat highlights, very shallow focus, fine grain, no people. 0-2s: out of darkness a warm light sweeps across the front pulleys, belts and carbon intake pipes; the engine catches and everything starts to spin. 2-2.6s: an injector sprays fuel mist as two polished intake valves open. 2.6-3.2s: a spark fires, a flame front rolls across the piston crown and drives it down. 3.2-4.2s: low tracking shot along the flat-plane crankshaft, rods swinging, pistons pumping, ending on two heavy helical engine gears in mesh, oil spraying. 4.2-5.6s: rush with the exhaust gas through a heat-wrapped pipe into the turbine. 5.6-7s: head-on on a silver compressor wheel, centred, spinning into a smooth disc that fills the frame on black. Sound: starter, V8 catch, valve hiss, deep pulsing, rising turbo whistle, no music. Keep identical: materials and light direction. Avoid: watch or clock parts, thin spoked brass wheels, logos, badges, text, watermark, warped or floating parts.
+Macro film entirely inside a twin-turbo V8, never showing the outside, 16:9, deep blacks, silver aluminium, gloss carbon, warm amber heat highlights, very shallow focus, fine grain, no people. 0-2s: inside the cylinder head, out of darkness a warm light sweeps across a heavy cam gear, camshaft and valve springs; the engine catches and they start to turn. 2-2.6s: an injector sprays fuel mist as two polished intake valves open. 2.6-3.2s: a spark fires, a flame front rolls across the piston crown and drives it down. 3.2-4.2s: low tracking shot along the flat-plane crankshaft, rods swinging, pistons pumping, ending on two heavy helical engine gears in mesh, oil spraying. 4.2-5.6s: rush with the exhaust gas through a heat-wrapped pipe into the turbine. 5.6-7s: head-on on a silver compressor wheel, centred, spinning into a smooth disc that fills the frame on black. Sound: starter, V8 catch, valve hiss, deep pulsing, rising turbo whistle, no music. Keep identical: materials and light direction. Avoid: watch or clock parts, thin spoked brass wheels, logos, badges, text, watermark, warped or floating parts.
 ```
