@@ -6,8 +6,8 @@ Camera angles taken from Escapement's finished frames and shot list; our car and
 
 | Frames | Camera (from Escapement) | What happens |
 |---|---|---|
-| 17 | 24 mm, low, head-on, slow push; whips round as the car passes | Showroom walls and ceiling break into pieces, the stadium shows through, the car launches |
-| 18 | Low chase, right behind, tail lights filling the frame | First straight, grandstands rushing past |
+| 17 | 24 mm, low, head-on, slow push; whips round as the cars pass | Showroom walls and ceiling break into pieces and the stadium shows through. Two rival cars speed past ours, one each side, as ours takes off |
+| 18 | Low chase, right behind, tail lights filling the frame | Ours chases the two cars down the first straight, grandstands rushing past |
 | 19 | Wheel height, mounted beside the front wheel, looking forward | Speed along the kerb |
 | 20 | Side-on from the mirror, road and smoke reflected | Braking into a corner |
 | 21 | Low and wide on the outside of a hairpin | Four-wheel drift, tyre smoke lit from behind |
