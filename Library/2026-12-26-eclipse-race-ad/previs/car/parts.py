@@ -90,7 +90,7 @@ def ringcut(m,fn,lo,hi):
     a,b=cut(m,fn(m.V)-lo);c,d=cut(a,hi-fn(a.V));return c,join(b,d)
 def final():
     o=make()
-    hl=o.pop('headlight');f=HL(Y(hl.V),X(hl.V));ring,core=ringcut(hl,lambda V:HL(Y(V),X(V)),.005,.0110);o['drl']=push(ring,.006);o['hlcore']=push(core,.016);o['hlglass']=M(hl.V.copy(),hl.T)
+    hl=o.pop('headlight');f=HL(Y(hl.V),X(hl.V));ring,core=ringcut(hl,lambda V:HL(Y(V),X(V)),.004,.0095);o['drl']=push(ring,.006);o['hlcore']=push(core,.016);o['hlglass']=M(hl.V.copy(),hl.T)
     tl=o.pop('taillight');f=TL(X(tl.V),Z(tl.V));ring,core=ringcut(tl,lambda V:TL(X(V),Z(V)),.005,.0125);r2,core=ringcut(core,lambda V:Z(V)-.694-.10*(X(V)-.75),-.004,.004);ring=join(ring,r2);o['tlglow']=push(ring,.004);o['tlcore']=push(core,.012)
     vt=o.pop('vent');sl,gp=cut(vt,np.sin((Y(vt.V)-.35*X(vt.V))*2*np.pi/.062)+.35);tilt=np.sin((Y(sl.V)-.35*X(sl.V))*2*np.pi/.062);sl=push(sl,.010-.006*tilt[:,None]);o['louvre']=sl;o['ventback']=push(gp,.045)
     fa,lo=cut(o['fascia'],Z(o['fascia'].V)-.335-.05*np.abs(X(o['fascia'].V))**2);o['fascia'],o['lowtail']=fa,push(lo,.018)
