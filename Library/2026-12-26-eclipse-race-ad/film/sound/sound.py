@@ -48,6 +48,13 @@ def whoosh(sec, peak, lo, hi, g=1.):
     m = int(sec * SR); t = np.arange(m) / m; e = np.where(t < peak, (t / peak) ** 2.4, np.exp(-(t - peak) / (1 - peak) * 4.2)); a = wide(m, lambda x: bp(x, lo, hi * .45)); b = wide(m, lambda x: bp(x, hi * .4, hi)); return (a * e[:, None] + b * (e ** 2.2)[:, None] * .8) * g
 def shard(r): m = int(r.uniform(.04, .22) * SR); t = np.arange(m) / SR; f = r.uniform(1800, 9500); return (np.sin(2 * np.pi * f * t) + .6 * np.sin(2 * np.pi * f * r.uniform(1.3, 1.9) * t) + .3 * r.normal(0, 1, m)) * np.exp(-t / r.uniform(.006, .045))
 def rock(r): m = int(r.uniform(.10, .35) * SR); t = np.arange(m) / SR; return (lp(r.normal(0, 1, m), r.uniform(500, 2200)) * 3 * np.exp(-t / r.uniform(.012, .05)) + np.sin(2 * np.pi * r.uniform(70, 230) * t) * np.exp(-t / r.uniform(.02, .06)) * .8)
+def slab(r):
+    """a lump of concrete landing: a dull knock with dry grit, no ring"""
+    m = int(r.uniform(.18, .55) * SR); t = np.arange(m) / SR; f = r.uniform(48, 150); return np.sin(sweep(f * (1 + .7 * np.exp(-t / .012)))) * np.exp(-t / r.uniform(.03, .08)) * 1.1 + lp(r.normal(0, 1, m), r.uniform(700, 1900)) * 3.2 * np.exp(-t / r.uniform(.010, .035)) + bp(r.normal(0, 1, m), 900, 3800) * .5 * np.exp(-t / r.uniform(.04, .14))
+def panel(r):
+    """a wall board snapping and tearing off: a crack, then a rough low flap"""
+    m = int(r.uniform(.14, .40) * SR); t = np.arange(m) / SR; f = r.uniform(140, 420); tear = np.maximum(0, lp(r.normal(0, 1, m), r.uniform(60, 160)) * 9) ; return bp(r.normal(0, 1, m), 350, 3400) * (np.exp(-t / .007) * 2.2 + tear * np.exp(-t / r.uniform(.05, .12)) * .9) + (np.sin(2 * np.pi * f * t) + .5 * np.sin(2 * np.pi * f * 1.71 * t)) * np.exp(-t / .022) * .7
+def grit(r): m = int(r.uniform(.02, .07) * SR); t = np.arange(m) / SR; return bp(r.normal(0, 1, m), r.uniform(500, 1200), r.uniform(2200, 4600)) * np.exp(-t / r.uniform(.003, .012)) * 1.6
 def tick(f, d=.004): m = int(.05 * SR); t = np.arange(m) / SR; return (np.sin(2 * np.pi * f * t) + .5 * noise(m)) * np.exp(-t / d)
 # ================================================================== 1. the engine wakes (pictures 1 to 48)
 put('room', lp(noise(N), 70) * 6 * env([(0, 0), (.8, .5), (1.3, .3), (1.5, 0), (L, 0)]), 0, .10); m = int(1.45 * SR); t = np.arange(m) / SR
@@ -108,8 +115,10 @@ br = at(317); put('hit', boom(120, 30, .45, 2.), br, 1.15); put('hit', lp(crack(
 for _ in range(1300):
     u = r.uniform(0, 1.42)
     if r.random() > dens(u): continue
-    p = r.uniform(-1, 1); x = shard(r) if r.random() < .62 else rock(r); put('fx', x, br + u, r.uniform(.02, .10) * (1 if r.random() < .93 else 2.6), p)
+    p = r.uniform(-1, 1); q = r.random(); big = r.random() < .06; x = grit(r) if q < .50 else rock(r) if q < .78 else panel(r) if q < .90 else slab(r); put('fx', x, br + u, r.uniform(.03, .13) * (2.8 if big else 1), p)
 m = int(1.55 * SR); t = np.arange(m) / SR; put('air', np.stack([lp(noise(m), 380), lp(noise(m), 380)], 1) * 4. * (np.interp(t, [0, .10, .5, 1.05, 1.5], [.2, .7, 1., .7, 0]) * (1 + .5 * lp(noise(m), 16) * 9))[:, None], br, .30)
+r = np.random.default_rng(21)
+for n, x, g in ((317, panel, .75), (318, slab, .6), (319.4, panel, .55), (320.6, slab, .7), (321.8, panel, .6), (323.4, slab, .8), (325.5, slab, .55), (328, panel, .45), (330.5, slab, .5), (334, slab, .4)): put('fx', x(r), at(n), g, r.uniform(-.7, .7))
 for n, g in ((319.2, .7), (321.6, .9), (323, .8)): put('hit', boom(100, 34, .16), at(n), g); put('hit', lp(crack(.05, 50, 3000, .4), 2400), at(n), 1.1 * g)
 m = int(.80 * SR); t = np.arange(m) / SR; w = 1 + .035 * np.sin(2 * np.pi * 27 * t) + .02 * lp(noise(m), 40) * 6; sq = sum(np.sin(sweep(f * w * np.interp(t, [0, .8], [1.05, .90])) + i) * g for i, (f, g) in enumerate(((640, .5), (955, .8), (1290, .55), (1910, .35), (2570, .2)))); sq = np.tanh(sq * 1.6) * .45 + bp(noise(m), 700, 4200) * .35; put('fx', sq * np.interp(t, [0, .03, .35, .8], [0, 1, .7, 0]), at(323.6), .30, np.interp(t, [0, .7, .8], [.2, .1, -.2]))
 put('air', whoosh(.62, .55, 70, 6500), at(345) - .34, 1.35); put('hit', boom(70, 30, .25), at(344.6), .85)
