@@ -56,3 +56,16 @@ Eclipse logo and the word "Eclipse", one light sweep, fade to black.
 One shot, Escapement's 2G. 17: the camera is in front of the car, off to its right; the showroom breaks into shards behind it.
 18: the car launches past the lens and the camera whips round behind it. The green and orange cars are already ahead on the track,
 racing, inside the white lines (never on the kerbs). Drawn: `previs/drawn/frame-17.jpg`, `frame-18.jpg`.
+
+## Frames 19 to 28, checked against the film picture by picture (replaces the rows above)
+
+| Frame | Escapement shot and time | Camera |
+|---|---|---|
+| 19 | 3A, 14.8 to 15.5 s | Low beside the front wheel, sliding back along the car |
+| 19a | 3B, 15.5 to 16.1 s | **Side mirror**: close behind it, the road behind reflected, scenery streaking past. Missed in the first list |
+| 20, 21 | 3F, 16.1 to 17.3 s | One shot: low and wide on the outside of the hairpin, panning with the drift into smoke |
+| 22 | 3C, 17.3 to 18.3 s | Straight down from a drone |
+| 23 | 3G, 18.3 to 19.2 s | Camera lying on the road: the car drives over it, then a whip pan finds it going away (not a trackside pan) |
+| 24 | 3D, 19.2 to 19.7 s | Close on the tail lights and exhaust |
+| 25 | 3H, 19.7 to 20.8 s | Drone chasing behind, banking, through the narrow part (ours: the tunnel) |
+| 26 to 28 | 3E, 20.8 to 23.2 s | Low beside the road; the car passes and its smoke turns the picture white |
