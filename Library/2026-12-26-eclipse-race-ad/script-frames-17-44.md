@@ -74,5 +74,9 @@ racing, inside the white lines (never on the kerbs). Drawn: `previs/drawn/frame-
 
 `cockpit/01-driver-view.png` (Seedream 5.5, 1.5 credits, stray lettering removed by hand). Both hands on the wheel, green car ahead,
 morning stadium, black and red cabin, Eclipse mark on the wheel only, no word on the dashboard. Driver: black suit and gloves with red.
-Not an Escapement shot. Proposed place: 18a, straight after the launch. The green car is ahead here, so it is not yet passed.
+Not an Escapement shot. Its place in the film: the owner will say.
 The driver's screen (284 km/h and revs near the red, small and dim, no gear number) is drawn by `cockpit/screen.py`, so the speed can climb when it moves.
+
+## Frames 19 to 28, drawn (27 December)
+
+`previs/drawn/frame-19.jpg` to `frame-28.jpg` (sheet: `sheet-19-28.jpg`). Each on a different part of our own circuit; the list is in `previs/circuit/README.md`. No tunnel: our stadium has none.

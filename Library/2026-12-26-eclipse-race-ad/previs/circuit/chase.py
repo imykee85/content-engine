@@ -114,7 +114,7 @@ elif SHOT == '3F':                                                          # 20
     for c_ in cars[:2]: smoke(c_, 0, 50, lambda f, c_=c_: (.30 if c_ is cars[0] else .20) * abs(c_.slip(f)) / D(33), lin(214, 200, 184), 22 if c_ is cars[0] else 10, .20, .085, 3)
     EXPO = .55
 elif SHOT == '3C':                                                          # 22: straight down on the S-bends, all three
-    s = speed(520, 1, [(1, 40.), (14, 30.), (30, 30.), (46, 40.)]); cars += [Car(*YOU, LOOP, s, lambda f: 1.2, lambda f: -LOOP.k(s(f)) * 1.6)]; cars.append(rel(GRN, 8.5, -1.7)); cars.append(rel(ORG, 18.5, 1.0)); cam_d.lens = 30; cam_d.dof.use_dof = False; h0 = -LOOP.yaw(s(23)); s0 = s(23)
+    EXPO = .6; s = speed(596, 1, [(1, 40.), (14, 30.), (30, 30.), (46, 40.)]); cars += [Car(*YOU, LOOP, s, lambda f: 1.2, lambda f: -LOOP.k(s(f)) * 1.6)]; cars.append(rel(GRN, 8.5, -1.7)); cars.append(rel(ORG, 18.5, 1.0)); cam_d.lens = 30; cam_d.dof.use_dof = False; h0 = -LOOP.yaw(s(23)); s0 = s(23)
     def campose(f): q = s(f); tg = LOOP.point(q + 5).lerp(LOOP.point(q + 15), .35); hh = h0 + D(-5 + 10 * f / 46); up = V((math.sin(hh), math.cos(hh), 0)); pos = tg - up * 21 + V((0, 0, 41 - 4 * f / 46)); fw = (tg - pos).normalized(); r = fw.cross(up).normalized(); u = r.cross(fw); m = Matrix((r, u, -fw)).transposed(); cam.rotation_mode = 'QUATERNION'; cam.location = pos; qn = m.to_quaternion(); cam.rotation_quaternion = -qn if cam.rotation_quaternion.dot(qn) < 0 else qn
     for c_ in cars: smoke(c_, 0, 40, .055, lin(214, 206, 196), life=20, size=.45, grow=.13, per=4)
 elif SHOT == '3G':                                                          # 23: green drives over the lens, the whip round finds you behind it
