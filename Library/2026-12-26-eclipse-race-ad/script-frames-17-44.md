@@ -99,3 +99,10 @@ Asked for: angles like seven reference photos (not stored here: they show real b
 | 38 | desk | The freeze is on a laptop: whip back onto our own desk (model of the car, headphones, phone, papers) |
 
 Then as before: across the desk, the phone with the Eclipse app, the title. Champagne (old 35, 36) is left out of this version.
+
+## New order from 33 on (the owner's idea, 27 December; replaces 33 to 38 above)
+
+- 33: side on; your car draws closer and closer to the camera until it fills the frame.
+- The camera jumps out: it was on the laptop, on our own desk (`desk/01-desk-wide.png`: dark slatted wall, centred grey felt mat, a creative's controlled mess).
+- The run, as in Escapement's 5A, 5B, 5C: low across the laptop keys, down off its right edge onto the grey mat, between the upright camera lens and the notebook, past the mouse and under the headphones, up over the phone.
+- Dive into the phone: the race goes on behind your back wheel, hunting orange (T), side by side with sparks (P), nose in front (W), the line (F). Then the title.
