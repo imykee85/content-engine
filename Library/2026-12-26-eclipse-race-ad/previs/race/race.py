@@ -169,6 +169,20 @@ elif SHOT == 'F':                                                           # th
         for j in range(24):
             if (i + j) % 2 == 0: a, b = FIN + i * .5, FIN + i * .5 + .5; x, y = -6 + j * .5, -5.5 + j * .5; bm.faces.new([bm.verts.new(PIT.point(*q)) for q in ((a, x, .012), (a, y, .012), (b, y, .012), (b, x, .012))])
     me = bpy.data.meshes.new('line'); bm.to_mesh(me); me.materials.append(ecar.mat('fin_white', (.78, .78, .76), .6)); link(bpy.data.objects.new('line', me)); me2 = bpy.data.meshes.new('lineb'); me2.from_pydata([tuple(PIT.point(*q)) for q in ((FIN, -6, .010), (FIN, 6, .010), (FIN + 1.5, 6, .010), (FIN + 1.5, -6, .010))], [], [(0, 1, 2, 3)]); me2.materials.append(ecar.mat('fin_black', (.012, .012, .013), .6)); link(bpy.data.objects.new('lineb', me2))
+def leafy():
+    """the bushes by the track get real leaves: thousands of small ones over the old shape"""
+    B = [o for o in bpy.data.objects if o.name.startswith('bush')]
+    if not B: return
+    src = B[0].data; r = random.Random(12); P = list(src.polygons); A = [p.area for p in P]; vs, fs = [], []
+    for p in r.choices(P, A, k=26000):
+        q = [src.vertices[i].co for i in p.vertices]; w = [r.random() ** .7 for _ in q]; t = sum(w); c = sum((a * b for a, b in zip(q, w)), V()) / t; k = .30 * (r.random() ** .6) * (1 if r.random() < .8 else 1.8); c = c + p.normal * (k - .10) + V((r.gauss(0, .10), r.gauss(0, .10), r.gauss(0, .10)))
+        u = V((r.gauss(0, 1), r.gauss(0, 1), r.gauss(0, .6))).normalized(); n = (p.normal + V((r.gauss(0, .6), r.gauss(0, .6), r.gauss(.3, .5)))).normalized(); x = u.cross(n).normalized(); y = n.cross(x); L = r.uniform(.07, .15); i = len(vs); vs += [c - y * L, c + x * L * .42, c + y * L, c - x * L * .42]; fs.append((i, i + 1, i + 2, i + 3))
+    me = bpy.data.meshes.new('leaves'); me.from_pydata(vs, [], fs)
+    for j, c in enumerate(((.050, .078, .020), (.075, .105, .030), (.034, .056, .016))): me.materials.append(ecar.mat('lf%d' % j, c, .55))
+    for p in me.polygons: p.material_index = r.choice((0, 0, 1, 2))
+    for o in B: q = link(bpy.data.objects.new('lv', me)); q.location = o.location; q.scale = o.scale; q.rotation_euler = o.rotation_euler
+    src.materials[0] = ecar.mat('lfin', (.016, .026, .008), .9)
+if SHOT in 'GK': leafy()
 if SHOT == 'G':                                                             # red-hot front discs behind the spokes
     m = bpy.data.materials.new('hot'); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']; b.inputs['Emission Color'].default_value = (1, .13, .01, 1); b.inputs['Emission Strength'].default_value = 14; b.inputs['Base Color'].default_value = (.05, .01, 0, 1)
     for o in bpy.data.objects:
