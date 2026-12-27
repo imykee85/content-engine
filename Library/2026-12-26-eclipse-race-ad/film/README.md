@@ -10,3 +10,10 @@
 ## Sound
 
 `eclipse-race-1-18-sound.mp4` is the preview with sound. `sound/sound.py` makes every effect with code, timed by film picture number (`at(n)`); `lev.py` measures the layers. No music, no recorded samples.
+
+# Frames 19 to 28, moving (27 December 2026)
+
+`eclipse-race-19-28.mp4` (8.3 s, pictures 357 to 556) and `eclipse-race-1-28.mp4` (the whole ad so far, 23.2 s), both with sound, 1280 x 720, 24 a second.
+
+- The scenes are in `../previs/circuit` (`chase.py`) and `../previs/rivals`. `chase/cloud.py` renders them on Modal, `chase/assemble.py` grades them and joins the two halves, `chase/sound2.py` makes the sound with code.
+- Modal's own bill for this part: $2.29, with a motion test and one start at the wrong size. The render itself was $0.74.
