@@ -80,3 +80,22 @@ The driver's screen (284 km/h and revs near the red, small and dim, no gear numb
 ## Frames 19 to 28, drawn (27 December)
 
 `previs/drawn/frame-19.jpg` to `frame-28.jpg` (sheet: `sheet-19-28.jpg`). Each on a different part of our own circuit; the list is in `previs/circuit/README.md`. No tunnel: our stadium has none.
+
+## The race and the desk, storyboard of 27 December (replaces rows 29 to 37 above; waiting for the owner's OK)
+
+Asked for: angles like seven reference photos (not stored here: they show real brands), the driver's view, then Escapement's move onto the desk (5A), on our own desk. Sheet: `storyboard-29-38.jpg`. Scenes: `previs/race/race.py` (shots K G S T W P F), `aer.py`, `desk.py`.
+
+| Frame | Shot | Camera |
+|---|---|---|
+| 29 | aer | Out of the white smoke: the whole stadium from the air (the approved picture, with the three real cars on its track) |
+| 30 | K | Match cut: low on the inside kerb of the hairpin, green leads, you right behind |
+| 31 | cockpit | Driver's view, green ahead |
+| 32 | G | Green slides wide, front brakes glowing; you take the inside |
+| 33 | S | Side on at wheel height, crowd in streaks |
+| 34 | T | Tilted, right behind your back wheel, orange ahead |
+| 35 | P | Side by side in the shaded straight, sparks from your floor |
+| 36 | W | Between the two cars, wheels almost touching, you ahead |
+| 37 | F | The line: you first; time slows, then the picture freezes |
+| 38 | desk | The freeze is on a laptop: whip back onto our own desk (model of the car, headphones, phone, papers) |
+
+Then as before: across the desk, the phone with the Eclipse app, the title. Champagne (old 35, 36) is left out of this version.
