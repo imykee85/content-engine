@@ -118,9 +118,9 @@ elif SHOT == '3C':                                                          # 22
     def campose(f): q = s(f); tg = LOOP.point(q + 5).lerp(LOOP.point(q + 15), .35); hh = h0 + D(-5 + 10 * f / 46); up = V((math.sin(hh), math.cos(hh), 0)); pos = tg - up * 21 + V((0, 0, 41 - 4 * f / 46)); fw = (tg - pos).normalized(); r = fw.cross(up).normalized(); u = r.cross(fw); m = Matrix((r, u, -fw)).transposed(); cam.rotation_mode = 'QUATERNION'; cam.location = pos; qn = m.to_quaternion(); cam.rotation_quaternion = -qn if cam.rotation_quaternion.dot(qn) < 0 else qn
     for c_ in cars: smoke(c_, 0, 40, .055, lin(214, 206, 196), life=20, size=.45, grow=.13, per=4)
 elif SHOT == '3G':                                                          # 23: green drives over the lens, the whip round finds you behind it
-    s0 = 215.; s = speed(s0, 14, [(1, 46.), (36, 50.)]); cars += [Car(*YOU, LOOP, lambda f: s(f) - 11.5, lambda f: lerp(-3.6, -2.5, sm(12, 32, f)))]; cars.append(Car(*GRN, LOOP, s, lambda f: 0.)); cars.append(Car(*ORG, LOOP, lambda f: s(f) + 26, lambda f: 2.6)); cp = LOOP.point(s0, 0, .085); t0 = LOOP.tan(s0); back = (-t0 + V((0, 0, math.tan(D(6))))).normalized(); tw = lambda f: (cars[1].at(f, 0, 0, .7).lerp(cars[0].at(f, 0, 0, .7), .45) - cp).normalized()
-    raw = lambda f: back if f <= 15 else tw(f); aim = spring(raw, 1, 32, .75, .6); cam_d.clip_start = .012; cam_d.dof.aperture_fstop = 4
-    def campose(f): p = cp + V((nz(f, 1), nz(f, 2), 0)) * .002; look(cam, p, p + aim(f)); cam_d.lens = seq(f, ((17, 16.), (22, 34.))); cam_d.dof.focus_distance = max(.4, min(30, (cars[1].at(f, 0, 0, .5) - cp).length - 1.5))
+    s0 = 215.; s = speed(s0, 14, [(1, 46.), (36, 50.)]); cars += [Car(*YOU, LOOP, lambda f: s(f) - 9., lambda f: lerp(-3.6, -2.6, sm(12, 32, f)))]; cars.append(Car(*GRN, LOOP, s, lambda f: 0.)); cars.append(Car(*ORG, LOOP, lambda f: s(f) + 26, lambda f: 2.6)); cp = LOOP.point(s0, 0, .085); t0 = LOOP.tan(s0); back = (-t0 + V((0, 0, math.tan(D(6))))).normalized(); tw = lambda f: (cars[1].at(f, 0, 0, .7).lerp(cars[0].at(f, 0, 0, .7), .5) - cp).normalized() + V((0, 0, .075))
+    raw = lambda f: back if f <= 15 else tw(f).normalized(); aim = spring(raw, 1, 32, .75, .6); cam_d.clip_start = .012; cam_d.dof.aperture_fstop = 4
+    def campose(f): p = cp + V((nz(f, 1), nz(f, 2), 0)) * .002; look(cam, p, p + aim(f)); cam_d.lens = seq(f, ((16, 16.), (21, 44.))); cam_d.dof.focus_distance = max(.4, min(30, (cars[1].at(f, 0, 0, .5) - cp).length - 1.5))
     P_ = bpy.data.lights.new('ug', 'POINT'); P_.color = (1, .35, .10); P_.energy = 5; q = link(bpy.data.objects.new('ug', P_)); q.parent = GR; q.location = (0, -1.5, .16)
     for c_ in cars[:2]: smoke(c_, 0, 34, .12, SHADE, per=1)
 elif SHOT == '3D':                                                          # 24: close on your tail lights and exhaust, a burst of flame
@@ -132,8 +132,8 @@ elif SHOT == '3H':                                                          # 25
     def campose(f): p = pos(f); look(cam, p, p + aim(f), rl(f))
     for c_ in cars: smoke(c_, -6, 48, lambda f, c_=c_: .03 + 1.0 * abs(LOOP.k(c_.s(f))), lin(214, 206, 196), size=.3, per=4)
 elif SHOT == '3E':                                                          # 26 to 28: low beside the track; all three pass, their smoke turns the picture white
-    s0 = 52.; s = speed(s0, 28, [(-10, 50.), (40, 56.)]); cars += [Car(*YOU, PIT, lambda f: s(f) - 15, lambda f: 3.4)]; cars.append(Car(*GRN, PIT, lambda f: s(f) - 7, lambda f: .2)); cars.append(Car(*ORG, PIT, s, lambda f: 2.4)); cp = PIT.point(s0, 8.9, .30); td = PIT.point(s0 + 70, 0, 4.5); tdir = (td - cp).normalized()
-    raw = lambda f: ((cars[2].at(f, 0, 0, .65).lerp(cars[0].at(f, 0, 0, .65), .6) - cp).normalized() + V((0, 0, .03))).normalized().lerp(tdir, sm(33, 42, f)).normalized(); aim = spring(raw, 1, 80, .95, .62); cam_d.lens = 20; cam_d.dof.aperture_fstop = 5.6; cam_d.dof.focus_distance = 14
+    s0 = 52.; s = speed(s0, 28, [(-10, 50.), (40, 56.)]); cars += [Car(*YOU, PIT, lambda f: s(f) - 8.8, lambda f: 4.0)]; cars.append(Car(*GRN, PIT, lambda f: s(f) - 4.3, lambda f: 1.1)); cars.append(Car(*ORG, PIT, s, lambda f: -1.8)); cp = PIT.point(s0, 7.35, .24); td = PIT.point(s0 + 70, 0, 4.5); tdir = (td - cp).normalized()
+    raw = lambda f: ((cars[2].at(f, 0, 0, .65).lerp(cars[0].at(f, 0, 0, .65), .62) - cp).normalized() + V((0, 0, .07))).normalized().lerp(tdir, sm(33, 42, f)).normalized(); aim = spring(raw, 1, 80, .95, .62); cam_d.lens = 20; cam_d.dof.aperture_fstop = 5.6; cam_d.dof.focus_distance = 14
     def campose(f): p = cp + V((nz(f, 1), nz(f, 2), nz(f, 3))) * .002; look(cam, p, p + aim(f))
     for i, c_ in enumerate(cars): smoke(c_, 8, 56, .30, life=54, size=.40, grow=.12, per=2)
     rr_ = random.Random(3)

@@ -1,7 +1,7 @@
 """grade the stills like the launch (finish.py) and lay out the sheet"""
 import cv2,os,sys,numpy as np
 sys.argv=['x','fin','fin_g'];import importlib.util as u;sp=u.spec_from_file_location('f','finish_film.py');m=u.module_from_spec(sp);sp.loader.exec_module(m)
-N={366:'19',379:'19a',392:'20',408:'21',428:'22',459:'23',463:'24',486:'25',504:'26',533:'27',545:'28'};os.makedirs('fin_g',exist_ok=True);I=[]
+N={366:'19',379:'19a',392:'20',408:'21',428:'22',457:'23',463:'24',486:'25',504:'26',533:'27',545:'28'};os.makedirs('fin_g',exist_ok=True);I=[]
 for f,n in N.items():
     p=f'fin/{f:04d}.png'
     if not os.path.exists(p):continue
