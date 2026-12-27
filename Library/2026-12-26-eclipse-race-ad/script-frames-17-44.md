@@ -69,3 +69,9 @@ racing, inside the white lines (never on the kerbs). Drawn: `previs/drawn/frame-
 | 24 | 3D, 19.2 to 19.7 s | Close on the tail lights and exhaust |
 | 25 | 3H, 19.7 to 20.8 s | Drone chasing behind, banking, through the narrow part (ours: the tunnel) |
 | 26 to 28 | 3E, 20.8 to 23.2 s | Low beside the road; the car passes and its smoke turns the picture white |
+
+## Driver's view (asked for on 27 December)
+
+`cockpit/01-driver-view.png` (Seedream 5.5, 1.5 credits, stray lettering removed by hand). Both hands on the wheel, green car ahead,
+morning stadium, black and red cabin, Eclipse mark on the wheel only, no word on the dashboard. Driver: black suit and gloves with red.
+Not an Escapement shot. Proposed place: 18a, straight after the launch. The green car is ahead here, so it is not yet passed.
