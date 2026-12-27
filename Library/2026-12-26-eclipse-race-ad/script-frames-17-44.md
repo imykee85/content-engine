@@ -49,3 +49,10 @@ Eclipse logo and the word "Eclipse", one light sweep, fade to black.
 ## To decide
 - Driver: suit and helmet look (black and red to match the car is the suggestion).
 - Title words: "Eclipse" (as on the car) or "Eclipse Studio".
+
+
+## Frames 17 and 18, as decided on 27 December (replaces the older rows above)
+
+One shot, Escapement's 2G. 17: the camera is in front of the car, off to its right; the showroom breaks into shards behind it.
+18: the car launches past the lens and the camera whips round behind it. The green and orange cars are already ahead on the track,
+racing, inside the white lines (never on the kerbs). Drawn: `previs/drawn/frame-17.jpg`, `frame-18.jpg`.
