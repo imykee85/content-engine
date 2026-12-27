@@ -28,3 +28,8 @@ The point of 37-42: you can create with Eclipse anywhere.
 - A 6.5 second car engine opening: `imykee85/Astra-Studio`, `projects/escapement-engine-opening/`.
 
 Save all files and notes for this ad in this folder.
+
+
+## Standing rule
+
+Everything in this film uses the Escapement kit (cameras, lenses, timing, effects, tools) unless the owner says otherwise. Only the car, places and rivals are ours.
