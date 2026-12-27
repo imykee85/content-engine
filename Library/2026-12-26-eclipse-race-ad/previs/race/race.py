@@ -149,7 +149,7 @@ elif SHOT == 'G':                                                           # gr
     smoke(cars[1], 0, 24, .42, lin(222, 208, 192), 24, .22, .10, 4); GLOW = 1
 elif SHOT == 'S':                                                           # wheel height, side on, a fast pan: you are past, the crowd is streaks
     s = speed(118, 20, [(1, 58.), (40, 60.)]); cars += [Car(*YOU, PIT, s, lambda f: .6)]; cars.append(rel(GRN, -7.6, -1.6)); cars.append(rel(ORG, 30, 0)); cam_d.lens = 27; cam_d.dof.aperture_fstop = 5.6; EXPO = .75
-    def campose(f): cp = PIT.point(115.4 + .82 * (s(f) - 118), 7.2, .60); look(cam, cp, cars[0].at(f, 0, -.55, .82), D(-2)); cam_d.dof.focus_distance = (cars[0].at(f, .9, 0, .6) - cp).length
+    def campose(f): u = sm(5, 34, f); d = s(f) - 118; cp = PIT.point(s(f) + lerp(-2.6 - .10 * min(d, 24), -.25, u), lerp(7.2, 3.62, u), lerp(.60, .66, u)) + V((nz(f, 1), nz(f, 2), nz(f, 3))) * .006; look(cam, cp, cars[0].at(f, 0, lerp(-.55, -.12, u), lerp(.82, .62, u)), D(lerp(-2, -1, u))); cam_d.dof.focus_distance = (cars[0].at(f, .9, 0, .6) - cp).length
     flames(root, [(-.062, -2.09, .505), (.062, -2.09, .505)], ((18, 24),)); smoke(cars[0], 0, 24, .10, per=2)
 elif SHOT == 'T':                                                           # tilted, right behind your back wheel: orange is next
     s = speed(300, 20, [(1, 52.), (40, 54.)]); cars += [Car(*YOU, PIT, s, lambda f: -1.2)]; cars.append(rel(ORG, 7.4, 1.7)); cars.append(rel(GRN, -16, 0)); cam_d.lens = 20; cam_d.dof.aperture_fstop = 5.6; cam_d.dof.focus_distance = 1.9; campose = local_cam(lambda f: V((1.62, -3.05, .74)) + V((nz(f, 1), nz(f, 2), nz(f, 3))) * .004, lambda f: V((.95, 4.2, .62)), D(-15))
