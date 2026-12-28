@@ -19,8 +19,13 @@ For any project of the studio, not one film. Picked from the 59 repos the owner 
 | `game-maker/` | A playable 3D game in the browser, for playable ads or interactive pieces | AGPL-3.0: do not put inside Eclipse | op7418/guizang-game-skill | |
 | `pixel-water/` | Pixel-art beach and river water that really flows | MIT | madmanbros/godot-pixel-beach-water | Godot (free) |
 | `arnis/` | Any real place as a Minecraft world, for "your city in blocks" videos (pointer only) | Apache-2.0 | louis-e/arnis | Filming it needs Minecraft or a conversion into Blender |
+| `openmotion-templates/` | 287 written motion video templates: shot order, timing, transitions | Apache-2.0. Some copy real brands: use the structure, never their names or art | nexu-io/openmotion | Previews are on their site |
+| `edit-rules/` | How to cut filmed footage: hooks, shorts, transitions, product demos | MIT | Forward-Future/scarlet | |
+| `viral-hook/` | A website link becomes a 7 second launch video | MIT | atharvamhaske/viral-hook-launch | Node |
 | `popost/` | Remaking a viral post or video | Apache-2.0 plus terms | PopostAI/popost | Our own work and client work only. NEVER inside Eclipse. |
 
 Also kept, in `../film-craft-finds/`: Physika (cloth and liquid), Earshot (sound effects), 4 SFX Kit sounds (320 in the repo), Cinematic City (photoreal Blender), the living-motion rules, the cut rules, and Kimodo (human movement, not one of the 59).
 
 Also possible on a Mac with an Apple chip: ryleighnewman/RockstarShaders, cinematic light inside Minecraft. Videos are allowed if the mod is credited.
+
+ComfyUI (Comfy-Org/ComfyUI, GPL-3.0) is also needed: `freefield` runs on it. Install it with Freefield.
