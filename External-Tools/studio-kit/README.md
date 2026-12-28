@@ -22,6 +22,9 @@ For any project of the studio, not one film. Picked from the 59 repos the owner 
 | `openmotion-templates/` | 287 written motion video templates: shot order, timing, transitions | Apache-2.0. Some copy real brands: use the structure, never their names or art | nexu-io/openmotion | Previews are on their site |
 | `edit-rules/` | How to cut filmed footage: hooks, shorts, transitions, product demos | MIT | Forward-Future/scarlet | |
 | `viral-hook/` | A website link becomes a 7 second launch video | MIT | atharvamhaske/viral-hook-launch | Node |
+| `teardown/` | A machine shown working and taken apart (engine, gearbox), filmed at 60 fps with its sound | MIT | elvarofficial/teardown | Node, ffmpeg, Python |
+| `subtle/` | Animated captions on talking videos, 35+ styles, on our own machine | MIT | 0xpratzyy/subtle | Downloads a 1.6 GB speech model. Words behind the speaker need a Mac |
+| `motionsites/` | Websites that play like a film, walk-in and 3D sites, with a check list | MIT (their example designs and media are not copied) | Motionsites-AI/claude-skill | |
 | `popost/` | Remaking a viral post or video | Apache-2.0 plus terms | PopostAI/popost | Our own work and client work only. NEVER inside Eclipse. |
 
 Also kept, in `../film-craft-finds/`: Physika (cloth and liquid), Earshot (sound effects), 4 SFX Kit sounds (320 in the repo), Cinematic City (photoreal Blender), the living-motion rules, the cut rules, and Kimodo (human movement, not one of the 59).
@@ -29,3 +32,5 @@ Also kept, in `../film-craft-finds/`: Physika (cloth and liquid), Earshot (sound
 Also possible on a Mac with an Apple chip: ryleighnewman/RockstarShaders, cinematic light inside Minecraft. Videos are allowed if the mod is credited.
 
 ComfyUI (Comfy-Org/ComfyUI, GPL-3.0) is also needed: `freefield` runs on it. Install it with Freefield.
+
+The 15 motion design addresses are written up in `design-references.md`.
