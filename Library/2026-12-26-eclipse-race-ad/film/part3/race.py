@@ -173,7 +173,7 @@ elif SHOT == 'F':                                                           # th
             m = ecar.mat('dummy', (.10, .10, .11), .8); hz = .66
             for p, q, rr_ in (((-.14, 0, hz), (-.10, 0, hz + .92), .085), ((.14, 0, hz), (.10, 0, hz + .92), .085), ((0, 0, hz + .92), (0, 0, hz + 1.45), .17), ((-.22, 0, hz + 1.42), (-.36, .1, hz + 1.12), .055), ((.22, 0, hz + 1.42), (.36, .1, hz + 1.12), .055), ((0, 0, hz + 1.64), (0, 0, hz + 1.70), .135)):
                 p, q = V(p), V(q); bpy.ops.mesh.primitive_uv_sphere_add(radius=1, location=STAND + (p + q) / 2); o = bpy.context.object; o.scale = (rr_, rr_, (q - p).length / 2 + rr_); o.rotation_euler = (q - p).to_track_quat('Z', 'Y').to_euler(); o.data.materials.append(m)
-    for c_, q, n_ in zip(cars, (.105, .085, .085), (3, 2, 2)): smoke(c_, 22, 74, lambda f, c_=c_, q=q: .03 + q * min(1, abs(c_.slip(f)) / D(26)) * (.35 + .65 * min(1, (c_.s(f + .5) - c_.s(f - .5)) / .55)), lin(224, 214, 200), 34, .20, .088, n_)
+    for c_, q, n_ in ([] if os.environ.get('NOSMOKE') else zip(cars, (.105, .085, .085), (3, 2, 2))): smoke(c_, 22, 74, lambda f, c_=c_, q=q: .03 + q * min(1, abs(c_.slip(f)) / D(26)) * (.35 + .65 * min(1, (c_.s(f + .5) - c_.s(f - .5)) / .55)), lin(224, 214, 200), 34, .20, .088, n_)
     SKID = [(cars[0], .80, .030), (cars[0], -.80, .030), (cars[1], .80, .026), (cars[1], -.80, .026)]
     import bmesh
     bm = bmesh.new()
@@ -276,5 +276,6 @@ if os.environ.get('LEAFMASK'):                                              # on
             if len(o.data.materials): o.data.materials[i] = k
             else: o.data.materials.append(k)
     sc.world.node_tree.nodes.clear(); cy.max_bounces = 0; v.view_transform = 'Standard'; v.look = 'None'; v.exposure = 0; FL.clear()
+if os.environ.get('BORDER'): b_ = [float(q) for q in os.environ['BORDER'].split(',')]; sc.render.use_border = True; sc.render.use_crop_to_border = False; sc.render.border_min_x, sc.render.border_max_x, sc.render.border_min_y, sc.render.border_max_y = b_
 if os.environ.get('CAMH'): pose_ = pose; pose = lambda f: pose_(72)                        # parked: nothing moves
 os.makedirs(OUT, exist_ok=True); shoot(pose, mv, cam, FR, FIRST, OUT, W, SA, DEV, LOCAL, [w[0] for c_ in cars for w in c_.w], None, once)
