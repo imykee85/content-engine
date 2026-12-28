@@ -6,7 +6,7 @@ from fr import *
 import ecar, rival, circuit as C, stadium
 SHOT, OUT, FRS, W, SA, DEV = sys.argv[sys.argv.index('--') + 1:][:6]; FR, W, SA = frames_of(FRS), int(W), int(SA); V = Vector; D = math.radians; FPS = 24.
 FIRST, LOCAL = {'3A': (357, 10), '3B': (373, 9), '3F': (387, 10), '3C': (417, 7), '3G': (441, 9), '3D': (461, 9), '3H': (473, 11), '3E': (501, 23),
-    'K': (600, 10), 'G': (640, 10), 'S': (680, 10), 'T': (720, 10), 'W': (760, 10), 'P': (800, 10), 'F': (840, 10)}[SHOT]
+    'K': (600, 10), 'G': (640, 10), 'S': (680, 10), 'T': (720, 10), 'W': (760, 10), 'P': (800, 10), 'F': (840, 10), 'V': (900, 10), 'R': (950, 10)}[SHOT]
 bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene; R = random.Random(7); PIT, LOOP = C.PIT, C.LOOP
 def link(o): sc.collection.objects.link(o); return o
 def sm(a, b, x): return ease((x - a) / (b - a))
@@ -34,7 +34,7 @@ def spring(raw, f0, f1, om, ze):
             ty, tp = yp(raw(f - 1 + (k + 1) * dt)); e = (ty - y + math.pi) % math.tau - math.pi; vy += (om * om * e - 2 * ze * om * vy) * dt; vp += (om * om * (tp - p) - 2 * ze * om * vp) * dt; y += vy * dt; p += vp * dt; T[round((f - 1) * 8 + k + 1)] = (y, p)
     def aim(f): x = f * 8; i = math.floor(x); a, b = T[max(min(i, max(T)), min(T))], T[max(min(i + 1, max(T)), min(T))]; u = x - i; yy, pp = lerp(a[0], b[0], u), lerp(a[1], b[1], u); return V((-math.sin(yy) * math.cos(pp), math.cos(yy) * math.cos(pp), math.sin(pp)))
     return aim
-def nz(t, k): return math.sin(t * 2.9 + k) * .6 + math.sin(t * 4.3 + k * 1.7) * .4
+def nz(t, k): return math.sin(t * 2.9 + k) * .6 + math.sin(t * 4.3 + k * 1.7) * .4 if len(SHOT) == 2 else math.sin(t * .31 + k) * .6 + math.sin(t * .53 + k * 1.7) * .4   # new shots: a slow drift, no jitter
 class Car:
     """one car on the road: s(f) metres along it, lane(f) metres right of the middle, slip(f) nose turned out of the direction of travel"""
     def __init__(c, root, P, rd, s, lane=lambda f: 0., slip=lambda f: 0., pitch=lambda f: 0., spin=0.): c.root, c.P, c.rd, c.s, c.lane, c.slip, c.pitch, c.spin = root, P, rd, s, lane, slip, pitch, spin; c.w = [(o, 1 if k.endswith('L') else -1, 'R' == k[-2]) for k, o in P.items() if k.startswith('wheel_')]; root.rotation_mode = 'QUATERNION'
@@ -152,16 +152,16 @@ elif SHOT == 'S':                                                           # wh
     def campose(f): u = sm(5, 34, f); d = s(f) - 118; cp = PIT.point(s(f) + lerp(-2.6 - .10 * min(d, 24), -.25, u), lerp(7.2, 3.62, u), lerp(.60, .66, u)) + V((nz(f, 1), nz(f, 2), nz(f, 3))) * .006; look(cam, cp, cars[0].at(f, 0, lerp(-.55, -.12, u), lerp(.82, .62, u)), D(lerp(-2, -1, u))); cam_d.dof.focus_distance = (cars[0].at(f, .9, 0, .6) - cp).length
     flames(root, [(-.062, -2.09, .505), (.062, -2.09, .505)], ((18, 24),)); smoke(cars[0], 0, 24, .10, per=2)
 elif SHOT == 'T':                                                           # tilted, right behind your back wheel: orange is next
-    s = speed(300, 20, [(1, 52.), (40, 54.)]); cars += [Car(*YOU, PIT, s, lambda f: -1.2)]; cars.append(rel(ORG, 7.4, 1.7)); cars.append(rel(GRN, -16, 0)); cam_d.lens = 20; cam_d.dof.aperture_fstop = 5.6; cam_d.dof.focus_distance = 1.9; campose = local_cam(lambda f: V((1.62, -3.05, .74)) + V((nz(f, 1), nz(f, 2), nz(f, 3))) * .004, lambda f: V((.95, 4.2, .62)), D(-15))
+    s = speed(300, 20, [(1, 52.), (40, 54.)]); cars += [Car(*YOU, PIT, s, lambda f: -1.2)]; cars.append(rel(ORG, lambda f: lerp(7.9, 6.2, sm(4, 34, f)), 1.7)); cars.append(rel(GRN, -16, 0)); cam_d.lens = 20; cam_d.dof.aperture_fstop = 5.6; cam_d.dof.focus_distance = 1.9; campose = local_cam(lambda f: V((1.62, -3.05, .74)) + V((nz(f, 1), nz(f, 2), nz(f, 3))) * .004, lambda f: V((.95, 4.2, .62)), D(-15))
 elif SHOT == 'W':                                                           # between the two of you, wheels almost touching
-    s = speed(1330, 20, [(1, 56.), (40, 57.)]); cars += [Car(*YOU, LOOP, s, lambda f: 1.9)]; cars.append(rel(ORG, -1.0, -1.35)); cars.append(rel(GRN, -17, .4)); cam_d.lens = 15; cam_d.dof.aperture_fstop = 8; cam_d.dof.focus_distance = 2.; campose = local_cam(lambda f: V((-1.42, 2.75, .40)) + V((nz(f, 1), nz(f, 2), nz(f, 3))) * .005, lambda f: V((-1.72, -3., .72)), D(5))
+    s = speed(1330, 20, [(1, 56.), (40, 57.)]); cars += [Car(*YOU, LOOP, s, lambda f: 1.9)]; cars.append(rel(ORG, lambda f: lerp(.55, -1.75, sm(-4, 36, f)), -1.35)); cars.append(rel(GRN, -17, .4)); cam_d.lens = 15; cam_d.dof.aperture_fstop = 8; cam_d.dof.focus_distance = 2.; campose = local_cam(lambda f: V((-1.42, 2.75, .40)) + V((nz(f, 1), nz(f, 2), nz(f, 3))) * .005, lambda f: V((-1.72, -3., .72)), D(5))
 elif SHOT == 'P':                                                           # side by side down the shaded straight, your floor throws sparks
     s = speed(170, 20, [(1, 62.), (40, 63.)]); cars += [Car(*YOU, LOOP, s, lambda f: 1.2)]; cars.append(rel(ORG, 1.5, -2.2)); cars.append(rel(GRN, -26, 0)); cam_d.lens = 42; cam_d.dof.aperture_fstop = 5.6; EXPO = .85
     def campose(f): cp = LOOP.point(177.5 + .7 * (s(f) - 170), 11.5, 2.5); look(cam, cp, cars[0].at(f, -.8, -.5, .55), D(3)); cam_d.dof.focus_distance = (cars[0].at(f, .9, 0, .6) - cp).length
     SPK = 1
 elif SHOT == 'F':                                                           # the line, from above the pit wall: you first
-    s = speed(31.5, 20, [(1, 12.), (40, 12.)]); cars += [Car(*YOU, PIT, s, lambda f: 2.2)]; cars.append(rel(ORG, -4.4, -1.5)); cars.append(rel(GRN, -13, .6)); cam_d.lens = 30; cam_d.dof.use_dof = False; EXPO = .6; cp = PIT.point(45.5, 7.6, 2.5); FIN = 32.4
-    def campose(f): look(cam, cp, PIT.point(27, .3, 1.75), D(3))
+    s = speed(30., 20, [(1, 24.), (18, 22.), (35, 5.), (54, 2.6)]); cars += [Car(*YOU, PIT, s, lambda f: 2.2)]; cars.append(rel(ORG, -4.4, -1.5)); cars.append(rel(GRN, -13, .6)); cam_d.lens = 30; cam_d.dof.use_dof = False; EXPO = .6; cp = PIT.point(45.5, 7.6, 2.5); FIN = 32.4
+    def campose(f): u = sm(12, 44, f); look(cam, cp + V((0, 0, -1.05 * sm(12, 52, f))), PIT.point(25, .3, 1.75).lerp(cars[0].at(f, 0, .55, .80), u), D(3 * (1 - u))); cam_d.lens = lerp(30, 34, u)
     for c_ in cars: smoke(c_, -40, 24, .13, lin(226, 208, 188), 60, .3, .05, 2)
     import bmesh
     bm = bmesh.new()
@@ -178,26 +178,50 @@ def leafy():
         q = [src.vertices[i].co for i in p.vertices]; w = [r.random() ** .7 for _ in q]; t = sum(w); c = sum((a * b for a, b in zip(q, w)), V()) / t; k = .30 * (r.random() ** .6) * (1 if r.random() < .8 else 1.8); c = c + p.normal * (k - .10) + V((r.gauss(0, .10), r.gauss(0, .10), r.gauss(0, .10)))
         u = V((r.gauss(0, 1), r.gauss(0, 1), r.gauss(0, .6))).normalized(); n = (p.normal + V((r.gauss(0, .6), r.gauss(0, .6), r.gauss(.3, .5)))).normalized(); x = u.cross(n).normalized(); y = n.cross(x); L = r.uniform(.07, .15); i = len(vs); vs += [c - y * L, c + x * L * .42, c + y * L, c - x * L * .42]; fs.append((i, i + 1, i + 2, i + 3))
     me = bpy.data.meshes.new('leaves'); me.from_pydata(vs, [], fs)
-    for j, c in enumerate(((.050, .078, .020), (.075, .105, .030), (.034, .056, .016))): me.materials.append(ecar.mat('lf%d' % j, c, .55))
+    for j, c in enumerate(((.050, .078, .020), (.075, .105, .030), (.034, .056, .016))): me.materials.append(ecar.mat('st_lf%d' % j, c, .55))
     for p in me.polygons: p.material_index = r.choice((0, 0, 1, 2))
     for o in B: q = link(bpy.data.objects.new('lv', me)); q.location = o.location; q.scale = o.scale; q.rotation_euler = o.rotation_euler
-    src.materials[0] = ecar.mat('lfin', (.016, .026, .008), .9)
-if SHOT in 'GK': leafy()
+    src.materials[0] = ecar.mat('st_lfin', (.016, .026, .008), .9)
+    C.haze()
+if SHOT in 'GKVR': leafy()
+if SHOT in 'VR':
+    VRD, VS = (os.environ.get('VR') or 'PIT:20').split(':'); VRD = PIT if VRD == 'PIT' else LOOP; s = speed(float(VS), 1, [(1, 56.), (40, 58.)]); cars += [Car(*YOU, VRD, s, lambda f: -.6)]; cars.append(rel(GRN, lambda f: lerp(17.2, 13.8, sm(1, 38, f)), lambda f: 1.15 + .12 * math.sin(f * .11))); cars.append(rel(ORG, 46, .4)); cam_d.dof.use_dof = False; EXPO = .62
+    for o in [root] + list(root.children_recursive): o.hide_render = True
+    if SHOT == 'V':
+        cam_d.lens = 20; cam_d.shift_x = .019; cam_d.shift_y = -.105
+        def campose(f): p = cars[0].at(f, -.36, .15, 1.14) + V((0, 0, nz(f, 1) * .006)); look(cam, p, p + VRD.tan(s(f) + 30))
+        smoke(cars[1], -30, 44, .13, lin(236, 216, 190), 22, .24, .09, 3)
+    else:
+        cam_d.lens = 42
+        def campose(f): p = cars[0].at(f, 0, -2.6, 1.25); look(cam, p, p - VRD.tan(s(f) - 30) + V((0, 0, -.035)))
 if SHOT == 'G':                                                             # red-hot front discs behind the spokes
     m = bpy.data.materials.new('hot'); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']; b.inputs['Emission Color'].default_value = (1, .13, .01, 1); b.inputs['Emission Strength'].default_value = 14; b.inputs['Base Color'].default_value = (.05, .01, 0, 1)
     for o in bpy.data.objects:
         if '_disc' in o.name and o.name.startswith('brkF') : o.data = o.data.copy(); o.data.materials.clear(); o.data.materials.append(m)
-if SHOT == 'P':                                                             # sparks: short bright strokes behind the floor
-    m = bpy.data.materials.new('spk'); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']; b.inputs['Emission Color'].default_value = (1, .50, .14, 1); b.inputs['Emission Strength'].default_value = 26; rs = random.Random(8); vs, fs = [], []
-    for i in range(420):
-        a = rs.random() ** 1.6; p = V((rs.gauss(0, .30), -2.25 - a * 5.2, .05 + abs(rs.gauss(0, .16)) * (.4 + a * 2.2))); d = V((rs.gauss(0, .10), -1, rs.gauss(.08, .16))).normalized(); l = rs.uniform(.10, .55); w = rs.uniform(.0025, .006); u = d.cross(V((0, 0, 1))).normalized() * w; v_ = V((0, 0, w)); k = len(vs); q = p + d * l; vs += [p - u, p + u, q, p - v_, p + v_]; fs += [(k, k + 1, k + 2), (k + 3, k + 4, k + 2)]
-    me = bpy.data.meshes.new('spk'); me.from_pydata(vs, [], fs); me.materials.append(m); o = link(bpy.data.objects.new('spk', me)); o.parent = root; o.visible_shadow = False
+SPO = None
+if SHOT == 'P':                                                             # sparks: born under the floor, thrown back and up, falling and dying
+    m = bpy.data.materials.new('spk'); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']; b.inputs['Emission Color'].default_value = (1, .50, .14, 1); b.inputs['Emission Strength'].default_value = 26; rs = random.Random(8); SPS = []
+    for i in range(1500):
+        t0 = rs.uniform(-16, 40); life = rs.uniform(5, 13); burst = .55 + .45 * math.sin(t0 * .9) * math.sin(t0 * .37 + 1)
+        if rs.random() > burst: continue
+        SPS.append((t0, life, V((rs.gauss(0, .26), rs.uniform(-1.9, -2.3), .035)), V((rs.gauss(0, .022), -rs.uniform(.30, .72), abs(rs.gauss(.020, .040)))), rs.uniform(.0022, .0052)))
+    me = bpy.data.meshes.new('spk'); me.from_pydata([(0, 0, -9)] * (5 * len(SPS)), [], [q for k in range(0, 5 * len(SPS), 5) for q in ((k, k + 1, k + 2), (k + 3, k + 4, k + 2))]); me.materials.append(m); SPO = link(bpy.data.objects.new('spk', me)); SPO.parent = root; SPO.visible_shadow = False
+def sparks(f):
+    co = []
+    for t0, life, p0, v0, w in SPS:
+        a = f - t0
+        if not 0 <= a < life: co += [(0, 0, -9)] * 5; continue
+        P_ = lambda a: V((p0.x + v0.x * a, p0.y + v0.y * a, abs(p0.z + v0.z * a - .0022 * a * a) + .01)); p = P_(a); q = P_(max(0, a - .55 - .3 * w * 200)); d = q - p
+        if d.length < 1e-4: co += [(0, 0, -9)] * 5; continue
+        d.normalize(); w_ = w * (1 - .6 * a / life); u = d.cross(V((0, 0, 1))).normalized() * w_; z = V((0, 0, w_)); co += [tuple(p - u), tuple(p + u), tuple(q), tuple(p - z), tuple(p + z)]
+    SPO.data.vertices.foreach_set('co', [x for v_ in co for x in v_]); SPO.data.update()
 cy = sc.cycles; cy.max_bounces = 5; cy.glossy_bounces = 4; cy.transparent_max_bounces = 256; cy.sample_clamp_indirect = 5; v = sc.view_settings; v.view_transform = 'AgX'; v.look = 'AgX - Medium High Contrast'; v.exposure = EXPO
 wh = None
 if SHOT == '3E':                                                            # the last pictures: warm white right at the glass
     me = bpy.data.meshes.new('veil'); me.from_pydata([(-1, -1, 0), (1, -1, 0), (1, 1, 0), (-1, 1, 0)], [], [(0, 1, 2, 3)]); wh = link(bpy.data.objects.new('veil', me)); wh.parent = cam; wh.location = (0, 0, -.35); m = bpy.data.materials.new('veil'); m.use_nodes = True; t = m.node_tree; t.nodes.remove(t.nodes['Principled BSDF']); e = t.nodes.new('ShaderNodeEmission'); e.inputs[0].default_value = (*lin(255, 236, 214), 1); e.inputs[1].default_value = 1.6; tr = t.nodes.new('ShaderNodeBsdfTransparent'); mx = t.nodes.new('ShaderNodeMixShader'); t.links.new(tr.outputs[0], mx.inputs[1]); t.links.new(e.outputs[0], mx.inputs[2]); t.links.new(mx.outputs[0], t.nodes['Material Output'].inputs['Surface']); me.materials.append(m); VEIL = mx.inputs[0]; wh.visible_shadow = wh.visible_glossy = wh.visible_diffuse = False
 rf = random.Random(4); FK = {f: rf.uniform(.75, 1.15) for f in range(-10, 90)}
 def once(f):
+    if SPO: sparks(f)
     pose(f); p = cam.location.copy()
     for o, f0, pl, dr, s0, gr, life, al in PF:
         a = f - f0; on = 0 <= a < life; o.hide_render = not on
@@ -210,4 +234,20 @@ def pose(f):
     for o, f0, pl, dr, s0, gr, life, al in PF:
         if not o.hide_render and 'face' in o: a = f - f0; o.location = pl + dr * a; s_ = s0 + gr * max(a, 0) ** .92; o.scale = (s_, s_ * .8, 1); o.rotation_euler = o['face']
 mv = [o for c_ in cars for o in ([c_.root] + [w[0] for w in c_.w] + [o for k, o in c_.P.items() if k.startswith('corner_F')])]
+if os.environ.get('LEAFMASK'):                                              # only a mask: how far away every bit of foliage is
+    def em(n, far):
+        m = bpy.data.materials.new(n); m.use_nodes = True; t = m.node_tree; t.nodes.clear(); e = t.nodes.new('ShaderNodeEmission'); u = t.nodes.new('ShaderNodeOutputMaterial'); t.links.new(e.outputs[0], u.inputs[0]); e.inputs[0].default_value = (0, 0, 0, 1)
+        if far: c = t.nodes.new('ShaderNodeCameraData'); q = t.nodes.new('ShaderNodeMapRange'); q.inputs['From Min'].default_value = 60; q.inputs['From Max'].default_value = 420; t.links.new(c.outputs['View Distance'], q.inputs[0]); t.links.new(q.outputs[0], e.inputs[0])
+        return m
+    LM, BM = em('lm', 1), em('bm', 0)
+    for o, *_ in PF: o.scale = (0, 0, 0); o.hide_render = True
+    PF.clear(); SPO = None
+    for o in list(bpy.data.objects):
+        if o.type == 'LIGHT': o.hide_render = True
+        if o.type != 'MESH': continue
+        k = LM if o.name.startswith(('bush', 'tree', 'lv')) else BM
+        for i in range(max(1, len(o.data.materials))):
+            if len(o.data.materials): o.data.materials[i] = k
+            else: o.data.materials.append(k)
+    sc.world.node_tree.nodes.clear(); cy.max_bounces = 0; v.view_transform = 'Standard'; v.look = 'None'; v.exposure = 0; FL.clear()
 os.makedirs(OUT, exist_ok=True); shoot(pose, mv, cam, FR, FIRST, OUT, W, SA, DEV, LOCAL, [w[0] for c_ in cars for w in c_.w], None, once)
