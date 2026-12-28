@@ -4,7 +4,7 @@ import bpy, sys, os, math, random; HERE = os.path.dirname(os.path.abspath(__file
 from mathutils import Vector, Matrix, Quaternion
 from fr import *
 import ecar, rival, circuit as C, stadium
-SHOT, OUT, FRS, W, SA, DEV = sys.argv[sys.argv.index('--') + 1:][:6]; FR, W, SA = frames_of(FRS), int(W), int(SA); V = Vector; D = math.radians; FPS = 24.
+DS = float(__import__('os').environ.get('DSIGN', '-1')); SHOT, OUT, FRS, W, SA, DEV = sys.argv[sys.argv.index('--') + 1:][:6]; FR, W, SA = frames_of(FRS), int(W), int(SA); V = Vector; D = math.radians; FPS = 24.
 FIRST, LOCAL = {'3A': (357, 10), '3B': (373, 9), '3F': (387, 10), '3C': (417, 7), '3G': (441, 9), '3D': (461, 9), '3H': (473, 11), '3E': (501, 23),
     'K': (600, 10), 'G': (640, 10), 'S': (680, 10), 'T': (720, 10), 'W': (760, 10), 'P': (800, 10), 'F': (840, 10), 'V': (900, 10), 'R': (950, 10)}[SHOT]
 bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene; R = random.Random(7); PIT, LOOP = C.PIT, C.LOOP
@@ -159,10 +159,22 @@ elif SHOT == 'P':                                                           # si
     s = speed(170, 20, [(1, 62.), (40, 63.)]); cars += [Car(*YOU, LOOP, s, lambda f: 1.2)]; cars.append(rel(ORG, 1.5, -2.2)); cars.append(rel(GRN, -26, 0)); cam_d.lens = 42; cam_d.dof.aperture_fstop = 5.6; EXPO = .85
     def campose(f): cp = LOOP.point(177.5 + .7 * (s(f) - 170), 11.5, 2.5); look(cam, cp, cars[0].at(f, -.8, -.5, .55), D(3)); cam_d.dof.focus_distance = (cars[0].at(f, .9, 0, .6) - cp).length
     SPK = 1
-elif SHOT == 'F':                                                           # the line, from above the pit wall: you first
-    s = speed(30., 20, [(1, 24.), (18, 22.), (35, 5.), (54, 2.6)]); cars += [Car(*YOU, PIT, s, lambda f: 2.2)]; cars.append(rel(ORG, -4.4, -1.5)); cars.append(rel(GRN, -13, .6)); cam_d.lens = 30; cam_d.dof.use_dof = False; EXPO = .6; cp = PIT.point(45.5, 7.6, 2.5); FIN = 32.4
-    def campose(f): u = sm(12, 44, f); look(cam, cp + V((0, 0, -1.05 * sm(12, 52, f))), PIT.point(25, .3, 1.75).lerp(cars[0].at(f, 0, .55, .80), u), D(3 * (1 - u))); cam_d.lens = lerp(30, 34, u)
-    for c_ in cars: smoke(c_, -40, 24, .13, lin(226, 208, 188), 60, .3, .05, 2)
+elif SHOT == 'F':                                                           # the line at full speed, then all three throw it sideways in their own smoke; you last on the lens, big
+    s = speed(30., 20, [(-10, 34.), (22, 34.), (38, 25.), (56, 11.), (72, 2.2)]); FIN = 32.4; SL = lambda a, b, c_, d_, m, m2: (lambda f: D(m) * sm(a, b, f) - D(m - m2) * sm(c_, d_, f))
+    cars += [Car(*YOU, PIT, s, lambda f: 2.0 + .9 * sm(26, 50, f) - .5 * sm(52, 72, f), SL(25, 41, 55, 72, DS * 41, DS * 33), spin=.55)]
+    cars.append(rel(ORG, lambda f: -5.2 - 3.6 * sm(22, 60, f), lambda f: -1.6 - .9 * sm(26, 56, f), slip=SL(29, 46, 58, 72, DS * 30, DS * 24), spin=.4)); cars.append(rel(GRN, lambda f: -14. - 2.5 * sm(26, 66, f), lambda f: .6 + 1.2 * sm(30, 60, f), slip=SL(33, 50, 62, 72, -DS * 26, -DS * 20), spin=.4))
+    cam_d.dof.use_dof = False; EXPO = .62; cp = PIT.point(69.5, 7.5, 1.35)
+    def campose(f): u = sm(14, 44, f); look(cam, cp + V((0, 0, 3.6 * (1 - sm(12, 50, f)) + nz(f, 1) * .006)), PIT.point(31, .4, 1.25).lerp(cars[0].at(f, 0, -.15, .70), u), D(2.5 * (1 - u))); cam_d.lens = seq(f, ((1, 60.), (24, 60.), (62, 29.), (72, 27.)))
+    CAMH = os.environ.get('CAMH')
+    if CAMH:                                                                # the celebration: the same place, the car standing where the drift ended
+        hs = s(72); STAND = cars[0].at(72, 0, 1.45, .0); _c = {'1': ((hs + 3.6, 7.4, .42), 1.55, 26), '2': ((hs + 2.6, 9.2, 1.55), 2.0, 66), '3': ((hs + 1.9, 5.0, 1.15), 2.30, 40)}[CAMH]
+        def campose(f): look(cam, PIT.point(*_c[0]), STAND + V((0, 0, _c[1])), 0.); cam_d.lens = _c[2]; cam_d.dof.use_dof = True; cam_d.dof.focus_distance = (STAND + V((0, 0, _c[1])) - PIT.point(*_c[0])).length; cam_d.dof.aperture_fstop = {'1': 2.2, '2': 1.6, '3': 1.8}[CAMH]
+        if os.environ.get('DUMMY'):
+            m = ecar.mat('dummy', (.10, .10, .11), .8); hz = .66
+            for p, q, rr_ in (((-.14, 0, hz), (-.10, 0, hz + .92), .085), ((.14, 0, hz), (.10, 0, hz + .92), .085), ((0, 0, hz + .92), (0, 0, hz + 1.45), .17), ((-.22, 0, hz + 1.42), (-.36, .1, hz + 1.12), .055), ((.22, 0, hz + 1.42), (.36, .1, hz + 1.12), .055), ((0, 0, hz + 1.64), (0, 0, hz + 1.70), .135)):
+                p, q = V(p), V(q); bpy.ops.mesh.primitive_uv_sphere_add(radius=1, location=STAND + (p + q) / 2); o = bpy.context.object; o.scale = (rr_, rr_, (q - p).length / 2 + rr_); o.rotation_euler = (q - p).to_track_quat('Z', 'Y').to_euler(); o.data.materials.append(m)
+    for c_, q, n_ in zip(cars, (.105, .085, .085), (3, 2, 2)): smoke(c_, 22, 74, lambda f, c_=c_, q=q: .03 + q * min(1, abs(c_.slip(f)) / D(26)) * (.35 + .65 * min(1, (c_.s(f + .5) - c_.s(f - .5)) / .55)), lin(224, 214, 200), 34, .20, .088, n_)
+    SKID = [(cars[0], .80, .030), (cars[0], -.80, .030), (cars[1], .80, .026), (cars[1], -.80, .026)]
     import bmesh
     bm = bmesh.new()
     for i in range(3):
@@ -198,7 +210,20 @@ if SHOT == 'G':                                                             # re
     m = bpy.data.materials.new('hot'); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']; b.inputs['Emission Color'].default_value = (1, .13, .01, 1); b.inputs['Emission Strength'].default_value = 14; b.inputs['Base Color'].default_value = (.05, .01, 0, 1)
     for o in bpy.data.objects:
         if '_disc' in o.name and o.name.startswith('brkF') : o.data = o.data.copy(); o.data.materials.clear(); o.data.materials.append(m)
-SPO = None
+SPO = None; SKO = None; DS = float(os.environ.get('DSIGN', '-1'))
+if SHOT == 'F':                                                             # rubber left on the road, only where the tyres have been
+    SKF = [f / 4 for f in range(24 * 4, 73 * 4)]; m = ecar.mat('skid', (.006, .006, .0065), .75); m.node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value = .62; co, fc = [], []
+    for c_, x, z in SKID:
+        b0 = len(co)
+        for f in SKF: w = .11 * min(1, abs(c_.slip(f)) / D(14)); co += [tuple(c_.at(f, x - w, -1.32, .006)), tuple(c_.at(f, x + w, -1.32, .006))]
+        fc += [(b0 + 2 * i, b0 + 2 * i + 1, b0 + 2 * i + 3, b0 + 2 * i + 2) for i in range(len(SKF) - 1)]
+    me = bpy.data.meshes.new('skid'); me.from_pydata(co, [], fc); me.materials.append(m); SKO = link(bpy.data.objects.new('skid', me)); SKO.visible_shadow = False; SKC = co
+def skid(f):
+    n = len(SKF); out = []
+    for k in range(len(SKID)):
+        L_ = SKC[k * 2 * n:(k + 1) * 2 * n]; h = max(0, min(n - 1, int((f - SKF[0]) * 4)))
+        for i in range(n): a, b = L_[2 * min(i, h)], L_[2 * min(i, h) + 1]; out += [a, b]
+    SKO.data.vertices.foreach_set('co', [x for v_ in out for x in v_]); SKO.data.update()
 if SHOT == 'P':                                                             # sparks: born under the floor, thrown back and up, falling and dying
     m = bpy.data.materials.new('spk'); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']; b.inputs['Emission Color'].default_value = (1, .50, .14, 1); b.inputs['Emission Strength'].default_value = 26; rs = random.Random(8); SPS = []
     for i in range(1500):
@@ -222,6 +247,7 @@ if SHOT == '3E':                                                            # th
 rf = random.Random(4); FK = {f: rf.uniform(.75, 1.15) for f in range(-10, 90)}
 def once(f):
     if SPO: sparks(f)
+    if SKO: skid(f)
     pose(f); p = cam.location.copy()
     for o, f0, pl, dr, s0, gr, life, al in PF:
         a = f - f0; on = 0 <= a < life; o.hide_render = not on
@@ -250,4 +276,5 @@ if os.environ.get('LEAFMASK'):                                              # on
             if len(o.data.materials): o.data.materials[i] = k
             else: o.data.materials.append(k)
     sc.world.node_tree.nodes.clear(); cy.max_bounces = 0; v.view_transform = 'Standard'; v.look = 'None'; v.exposure = 0; FL.clear()
+if os.environ.get('CAMH'): pose_ = pose; pose = lambda f: pose_(72)                        # parked: nothing moves
 os.makedirs(OUT, exist_ok=True); shoot(pose, mv, cam, FR, FIRST, OUT, W, SA, DEV, LOCAL, [w[0] for c_ in cars for w in c_.w], None, once)

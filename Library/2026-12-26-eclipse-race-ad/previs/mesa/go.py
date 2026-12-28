@@ -25,6 +25,9 @@ else:
         for d,k in((o,'location'),(o,'rotation_quaternion'),(c,'lens'),(c,'sensor_width'),(c.dof,'focus_distance'),(c.dof,'aperture_fstop')):d.keyframe_insert(k,frame=f)
     r.use_motion_blur=bool(mb);r.motion_blur_shutter=.28
 # the glass only starts to shine once it is an object on the desk, and stops before we go through it
+def clean(k):                                                               # the trackpad: spotless while we are close above it
+    for q in bpy.data.materials['padm'].node_tree.nodes:
+        if q.type=='MAP_RANGE':q.inputs['To Min'].default_value=.29+(.18-.29)*k;q.inputs['To Max'].default_value=.29+(.40-.29)*k
 def shine(o,f):
     q=o.data.materials[0].node_tree.nodes['Principled BSDF'].inputs['Specular IOR Level'];q.default_value=f
 r.engine='CYCLES';sc.cycles.samples=int(SA);sc.cycles.use_denoising=True;sc.cycles.max_bounces=6;sc.cycles.transparent_max_bounces=8;sc.cycles.caustics_reflective=sc.cycles.caustics_refractive=False;sc.cycles.sample_clamp_indirect=4;r.resolution_x=W;r.resolution_y=W*9//16;v=sc.view_settings;v.view_transform='AgX';v.look='AgX - Medium High Contrast';v.exposure=.35;r.image_settings.file_format='PNG';r.use_persistent_data=True
@@ -32,4 +35,4 @@ if dev=='GPU':
     p=bpy.context.preferences.addons['cycles'].preferences;p.compute_device_type='OPTIX';p.get_devices();sc.cycles.device='GPU';sc.cycles.denoiser='OPENIMAGEDENOISE';sc.cycles.denoising_use_gpu=True;sc.cycles.use_adaptive_sampling=True;sc.cycles.adaptive_threshold=.012
     for d in p.devices:d.use=d.type!='CPU'
 os.makedirs(out,exist_ok=True)
-for f in FR:t=time.time();sc.frame_set(f);shine(col['screen'],.5*cams.ss((f-8)/22) if s=='A' else .5);shine(col['phone'],.5*(1-cams.ss((f-124)/26)) if s=='B' else .5);play(col['screen'],LS,f-1 if s=='A' else 55+f);play(col['phone'],PS,len(PS)-1-(cams.NB-f));r.filepath=os.path.join(out,f'{s}{f:03d}.png');bpy.ops.render.render(write_still=True);print('DID',f,round(time.time()-t,1),flush=True)
+for f in FR:t=time.time();sc.frame_set(f);clean(cams.ss((f-42)/14) if s=='A' else 1);shine(col['screen'],.5*cams.ss((f-10)/26) if s=='A' else .5);shine(col['phone'],.5*(1-cams.ss((f-124)/26)) if s=='B' else .5);play(col['screen'],LS,f-1 if s=='A' else 55+f);play(col['phone'],PS,len(PS)-1-(cams.NB-f));r.filepath=os.path.join(out,f'{s}{f:03d}.png');bpy.ops.render.render(write_still=True);print('DID',f,round(time.time()-t,1),flush=True)
