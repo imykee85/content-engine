@@ -55,4 +55,4 @@ Remotion, used by several of these, needs a paid licence for companies above a s
 | `ffmpeg-video-recreator/` | Keyframes, shot list and remake prompts | MIT | Guide only: the upload has no scripts. |
 | `ai-video-prompt/` | Turns a video into generation prompts | Non-commercial licence; the owner has the author's written go-ahead | Needs OpenRouter and DeepSeek keys. |
 | `film-craft-finds/` | The best of about 60 repos the owner sent on 2026-12-28: human movement from words, cloth and liquid, recorded sounds, photoreal Blender, acting and cutting rules | Mixed, listed inside | Read its README first: it also says what every other repo was and why it was left. |
-| `studio-kit/` | 16 tools for any project: art styles, logo motion, real places into 3D, effects, voices and music, social remakes | Mixed, listed inside | Read its README. Guides only; install a tool when a job needs it. |
+| `studio-kit/` | 20 tools for any project: art styles, logo motion, real places into 3D, effects, voices and music, social remakes | Mixed, listed inside | Read its README. Guides only; install a tool when a job needs it. |
