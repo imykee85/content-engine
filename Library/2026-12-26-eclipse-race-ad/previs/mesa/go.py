@@ -3,7 +3,15 @@ import bpy,sys,os,time;H=os.path.dirname(os.path.abspath(__file__));sys.path.ins
 from mathutils import Vector as V
 import mesa,cams
 a=sys.argv[sys.argv.index('--')+1:];s,out,fr,W,SA,dev=a[:6];lp=a[6] if len(a)>6 else H+'/../chase/bd/33.jpg';pp=a[7] if len(a)>7 else H+'/../chase/bd/34.jpg';mb=int(a[8]) if len(a)>8 else 1;W=int(W)
-bpy.ops.wm.read_factory_settings(use_empty=True);sc=bpy.context.scene;t0=time.time();print('BUILT',mesa.build(sc,os.path.abspath(lp),os.path.abspath(pp),path=cams.path() if s in'AB' or 1 else None),round(time.time()-t0,1))
+bpy.ops.wm.read_factory_settings(use_empty=True);sc=bpy.context.scene;t0=time.time();
+import glob
+# a folder instead of a picture = the film plays on that screen
+seq=lambda p:sorted(glob.glob(p+'/*.jpg')) if os.path.isdir(p) else [os.path.abspath(p)]
+LS,PS=seq(lp),seq(pp);col=mesa.build(sc,LS[0],PS[-1],path=cams.path());print('BUILT',round(time.time()-t0,1))
+def play(o,files,k):
+    im=next(n.image for n in o.data.materials[0].node_tree.nodes if n.type=='TEX_IMAGE');q=files[max(0,min(len(files)-1,k))]
+    if im.filepath!=q:im.filepath=q;im.reload()
+
 c=bpy.data.cameras.new('c');o=bpy.data.objects.new('c',c);sc.collection.objects.link(o);sc.camera=o;c.dof.use_dof=True;c.clip_start=.0005;c.clip_end=20;c.sensor_fit='HORIZONTAL';o.rotation_mode='QUATERNION';r=sc.render
 FR=[int(x) for x in fr.split(',')] if '-' not in fr else list(range(int(fr.split('-')[0]),int(fr.split('-')[1])+1))
 if s=='W':
@@ -15,12 +23,13 @@ else:
         if pv and q.dot(pv)<0:q.negate()
         pv=q;o.location=p;o.rotation_quaternion=q;c.lens=L;c.sensor_width=S;c.dof.focus_distance=fd;c.dof.aperture_fstop=N
         for d,k in((o,'location'),(o,'rotation_quaternion'),(c,'lens'),(c,'sensor_width'),(c.dof,'focus_distance'),(c.dof,'aperture_fstop')):d.keyframe_insert(k,frame=f)
-    r.use_motion_blur=bool(mb);r.motion_blur_shutter=.30 if s=='B' else .45
-if s=='C':
-    for n in('lampL','bulb','strip','cool','front','rim'):sc.objects[n].visible_glossy=False
+    r.use_motion_blur=bool(mb);r.motion_blur_shutter=.28
+# the glass only starts to shine once it is an object on the desk, and stops before we go through it
+def shine(o,f):
+    q=o.data.materials[0].node_tree.nodes['Principled BSDF'].inputs['Specular IOR Level'];q.default_value=f
 r.engine='CYCLES';sc.cycles.samples=int(SA);sc.cycles.use_denoising=True;sc.cycles.max_bounces=6;sc.cycles.transparent_max_bounces=8;sc.cycles.caustics_reflective=sc.cycles.caustics_refractive=False;sc.cycles.sample_clamp_indirect=4;r.resolution_x=W;r.resolution_y=W*9//16;v=sc.view_settings;v.view_transform='AgX';v.look='AgX - Medium High Contrast';v.exposure=.35;r.image_settings.file_format='PNG';r.use_persistent_data=True
 if dev=='GPU':
     p=bpy.context.preferences.addons['cycles'].preferences;p.compute_device_type='OPTIX';p.get_devices();sc.cycles.device='GPU'
     for d in p.devices:d.use=d.type!='CPU'
 os.makedirs(out,exist_ok=True)
-for f in FR:t=time.time();sc.frame_set(f);r.filepath=os.path.join(out,f'{s}{f:03d}.png');bpy.ops.render.render(write_still=True);print('DID',f,round(time.time()-t,1),flush=True)
+for f in FR:t=time.time();sc.frame_set(f);shine(col['screen'],.5*cams.ss((f-8)/22) if s=='A' else .5);shine(col['phone'],.5*(1-cams.ss((f-124)/26)) if s=='B' else .5);play(col['screen'],LS,f-1 if s=='A' else 55+f);play(col['phone'],PS,len(PS)-1-(cams.NB-f));r.filepath=os.path.join(out,f'{s}{f:03d}.png');bpy.ops.render.render(write_still=True);print('DID',f,round(time.time()-t,1),flush=True)
