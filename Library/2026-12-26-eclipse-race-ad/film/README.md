@@ -17,3 +17,10 @@
 
 - The scenes are in `../previs/circuit` (`chase.py`) and `../previs/rivals`. `chase/cloud.py` renders them on Modal, `chase/assemble.py` grades them and joins the two halves, `chase/sound2.py` makes the sound with code.
 - Modal's own bill for this part: $2.29, with a motion test and one start at the wrong size. The render itself was $0.74.
+
+## 29 to 37 and the desk (28 December)
+
+- `eclipse-race-29-37.mp4` (24 s) and the whole ad so far, `eclipse-race-1-37.mp4` (47 s), 1280 x 720, 128 passes, with sound. Tools in `part3/`.
+- Film pictures: 29 557, 30 607, 31 639, 32 675, 33 707, out of the laptop 741, the desk 797, 34 987, 35 1016, 36 1048, 37 1078 to 1131.
+- 31 is the approved driver's picture with the real 3D race behind the glass and in the mirror (`comp31.py`). 29 is the approved stadium picture with the three 3D cars on it (`comp29.py`).
+- Modal, from the job logs: race $1.10, stadium and finish $1.53, desk $4.01, together about $6.64. Quoted $2.50 to $5: the desk took about 25 seconds a picture and the stadium 40, not 5. Test one picture's time on the card before quoting.
