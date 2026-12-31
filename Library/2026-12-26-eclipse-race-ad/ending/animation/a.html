@@ -1,9 +1,9 @@
 <!doctype html><meta charset=utf-8><style>
 @font-face{font-family:I;src:url(Inter-latin.woff2);font-weight:100 900}
-*{margin:0;padding:0;box-sizing:border-box}body{width:924px;height:1998px;overflow:hidden;background:#000;font-family:I;color:#141414;position:relative}
+*{margin:0;padding:0;box-sizing:border-box}body{width:924px;height:1746px;overflow:hidden;background:#000;font-family:I;color:#141414;position:relative}
 .a{position:absolute}svg{display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-#app{left:0;top:0;width:924px;height:1998px;background:#7d7c7a}
-#panel{left:0;top:145px;width:924px;height:1853px;background:#fff;border-radius:42px 42px 0 0}
+#app{left:0;top:0;width:924px;height:1746px;background:#7d7c7a}
+#panel{left:0;top:145px;width:924px;height:1601px;background:#fff;border-radius:42px 42px 0 0}
 #chat{left:0;top:360px;width:924px;overflow:hidden}
 #list{left:0;width:924px}
 .m{position:absolute;width:924px}
@@ -75,8 +75,8 @@ window.ready=async()=>{await document.fonts.load('28px I');await Promise.all(['.
 };
 window.seek=t=>{
  // keyboard up 3.55-4.15
- const k=eo(P(t,3.65,.45)); const kbTop=L(1998,1254,k), compTop=L(1875,1131,k);
- C.style.top=compTop+'px'; if(k<1) C.style.height=(1998-compTop)+'px'; else C.style.height='123px'; kb.style.top=kbTop+'px';
+ const k=eo(P(t,3.65,.45)); const kbTop=L(1746,1002,k), compTop=L(1623,879,k);
+ C.style.top=compTop+'px'; if(k<1) C.style.height=(1746-compTop)+'px'; else C.style.height='123px'; kb.style.top=kbTop+'px';
  let typedS='',last=null;for(const w of WORD){if(t>=w[0]){typedS+=w[1];last=w}}
  let set='ABC'; if(t>=4.45) set='abc'; if(t>=6.18&&t<SEND) set='123'; if(t>=6.55) set='123';if(t>=SEND)set='ABC';
  if(set!==kbset){rows(set);kbset=set}
@@ -111,8 +111,8 @@ window.seek=t=>{
  // flying video
  video.style.display=landed?'none':'block';
  if(!landed){const p=P(t,1.55,1.2);const e=p<=0?0:1-Math.exp(-6*p)*(Math.cos(6.5*p)+.9*Math.sin(6.5*p));
-  const cardTop=360+card.top-(full-(1875-360-12)+10);
-  const W0=1998*.93,H0=W0*9/16; const w=L(W0,440,e),h=L(H0,248,e),cx=L(462,45+220,e),cy=L(999,cardTop+124,e);
+  const cardTop=360+card.top-(full-(1623-360-12)+10);
+  const W0=1746*.93,H0=W0*9/16; const w=L(W0,440,e),h=L(H0,248,e),cx=L(462,45+220,e),cy=L(873,cardTop+124,e);
   const ang=L(90,0,e), tilt=Math.sin(Math.PI*cl(p*1.3))*22;
   Object.assign(video.style,{left:(cx-w/2)+'px',top:(cy-h/2)+'px',width:w+'px',height:h+'px',borderRadius:L(0,18,cl(e))+'px',boxShadow:`0 ${40*Math.sin(Math.PI*cl(p))}px ${90*Math.sin(Math.PI*cl(p))}px rgba(0,0,0,.45)`,transform:`perspective(1600px) rotateZ(${ang}deg) rotateY(${tilt}deg)`,backgroundSize:(100+9*(1-cl(e))*(1+P(t,0,1.6)*.6))+'%'});
   for(const q of video.flakes){const yy=((q.y+q.v*t*2.2)%1.1)-.05;q.f.style.left=(q.x*w+Math.sin(t*2+q.s)*14*w/W0)+'px';q.f.style.top=yy*h+'px';q.f.style.transform=`scale(${w/W0*(.7+q.d)}) rotate(${t*140*q.d+q.s*60}deg) rotateX(${t*260*q.d+q.s*50}deg)`;q.f.style.opacity=.9*(1-cl(e))}
