@@ -266,10 +266,23 @@ def build(scene,lap_pic,phone_pic,fuzz=1.0,path=None):
     pencil('pA',(.058,-.186,.0038),.50,(.56,.24,.02));pencil('pB',(.098,-.206,.0038),.72,(.30,.012,.014),.120);pencil('pC',(.655,-.075,.0038),1.28,(.56,.24,.02))
     # ---- tablet with a print and stylus, phone
     tb_=E('tab',(.385,-.095,0),-.20);box('t1',(.250,.180,.0062),(0,0,.0033),mat('tabb',(.05,.05,.053),.35,.9),par=tb_,bev=.0016,vert=.012);box('t2',(.246,.176,.0003),(0,0,.0065),gloss,par=tb_,vert=.0105);sheet('prT',.158,.0930,imat('prTm','print1.jpg',.50),(-.040,.040,.0071),-.05,tb_,.006,31);sy=E('sty',(-.052,-.030,.0118),1.02,tb_);lathe('sy',[(0,-.083),(.0040,-.0825),(.0044,-.080),(.0044,.060),(.0012,.080),(0,.0808)],mat('white',(.70,.70,.69),.35,var=1),rot=(0,pi/2,0),par=sy,segs=40)
-    pc=E('phone',(*PHONE,0),PYAW);box('ph1',(.0778,.1630,.0083),(0,0,.0043),mat('phside',(.045,.046,.050),.26,1,var=1),par=pc,bev=.0024,vert=.0115,seg=5);box('ph2',(.0760,.1612,.0003),(0,0,.0085),gloss,par=pc,vert=.0106)
-    # picture fills the phone, seen lying on its side: its up is the way we arrive (+x of the phone)
-    w,h=FILM;o=mesh('phs',[(-h/2,w/2,0),(-h/2,-w/2,0),(h/2,-w/2,0),(h/2,w/2,0)],[(0,1,2,3)],imat('phm',phone_pic,.08,.784),pc,uv=[(0,0),(1,0),(1,1),(0,1)]);o.location=(0,0,.0088);col['phone']=o
+    pc=E('phone',(*PHONE,0),PYAW);side=mat('phside',(.045,.046,.050),.26,1,var=1)
+    box('ph1',(.0778,.1630,.0083),(0,0,.0043),side,par=pc,bev=.0024,vert=.0135,seg=5);box('ph2',(.0764,.1616,.0003),(0,0,.0085),gloss,par=pc,vert=.0128)
+    for bx,by,bl in((1,.030,.020),(-1,.046,.011),(-1,.028,.011)):box('phbtn',(.0012,bl,.0030),(bx*.0391,by,.0044),side,par=pc,bev=.0005)
+    # the screen reaches almost to the edge, with rounded corners; its up is the way we arrive (+x of the phone)
+    SW,SL,cr=.0734,.1586,.0100;P=[]
+    for cx,cy,a0 in((1,1,0),(-1,1,pi/2),(-1,-1,pi),(1,-1,3*pi/2)):
+        for k in range(13):a=a0+pi/2*k/12;P.append((cx*(SW/2-cr)+cr*math.cos(a),cy*(SL/2-cr)+cr*math.sin(a),0))
+    uvf=lambda pw:[(.5-y/pw,.5+x/(pw*9/16)) for x,y,_ in P]
+    o=mesh('phs',P,[tuple(range(len(P)))],imat('phm',phone_pic,.08,.784),pc,uv=uvf(SL));o.location=(0,0,.0089);col['phone']=o
     if o.data.polygons[0].normal.z<0:o.data.flip_normals()
+    def setpic(pw,o=o):
+        U=uvf(pw);L=o.data.uv_layers[0]
+        for p in o.data.polygons:
+            for li,vi in zip(p.loop_indices,p.vertices):L.data[li].uv=U[vi]
+        o.data.update()
+    col['setpic']=setpic
+    box('phear',(.0009,.0130,.0002),(0,.0800,.0088),mat('earp',(.035,.036,.040),.5),par=pc)
     # ---- the back row: books, plant, brushes, mug, camera
     zz=-MATZ;pgm=mat('bpages',(.40,.36,.29),.9,bump=1.,bs=1800);cv=[(.030,.031,.034),(.055,.050,.044),(.020,.022,.026),(.10,.095,.085),(.045,.016,.014),(.026,.028,.031)]
     for k,(w,d_,h) in enumerate(((.250,.190,.030),(.245,.180,.022),(.230,.175,.026),(.235,.170,.018),(.215,.165,.024),(.225,.160,.014))):
