@@ -48,7 +48,7 @@ Shot 9, look of Image 8. Drone close behind and above, banking with the S-bends,
 
 Shot 10, look of Image 9 then Image 10. Camera low beside the pit straight by the gantry. The three cars race towards and past it, 180 to 200 km/h, the air blast flattening the grass and shaking the camera. Smoke from their wheels billows, rolls back toward the lens and fills the frame until it is white. Sound: three engines stacking, a thunderous pass, the roar fading into muffled air.
 
-Shot 11, look of Image 11. The white clears like thinning cloud and we are high over the whole stadium in low sun, drifting slowly forward. The three cars are tiny and move along the track, flags wave, the stands seethe with people. Sound: wind, a wide distant crowd roar, engines far below.
+Shot 11, look of Image 11. The smoke is real rolling tyre smoke with depth and volume, soft lit billows with grey shadowed folds that swirl and stream past the lens, never a flat white screen, never torn or cut-out shapes. It thins unevenly into drifting wisps and we are high over the whole stadium in low sun, drifting slowly forward. The three cars are tiny and move along the track, flags wave, the stands seethe with people. Sound: wind, a wide distant crowd roar, engines far below.
 ```
 
 ## Clip B (6 s)
