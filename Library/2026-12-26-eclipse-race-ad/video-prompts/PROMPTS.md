@@ -178,3 +178,5 @@ Applied to pictures 03, 04, 07, 09, 11, 13 and 16 as well (all worked).
 ## What worked for one shot (hairpin, Seedance 2.5 draft, 12 credits)
 
 Guide piece at its real speed (1.25 s) followed by black up to 4 s (`drafts/hairpin-guide-real.mp4`), never slowed. The draft replayed the 3D look first, then gave the same action photographic from 1.21 s: cut 1.25 s from there (`drafts/hairpin-seedance-1-cut.mp4`). Job 4dd0340f-97d1-4544-9050-ecdff8398630. Pictures with a real car badge (Ferrari horse on 05) can be rejected for copyright: paint badges out first.
+
+- `drafts/hairpin-grey.mp4`: the hairpin as a grey blockout with flat car colours (orange, dark red, green), 1.25 s, frames 387-416 of shot 3F. Made by `film/part3/clay.py` (race.py plus grey materials; run it like race.py with motion blur off in fr.py).
