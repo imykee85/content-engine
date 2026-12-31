@@ -1,0 +1,98 @@
+# Race ad: video prompts (Atlas DOP, Seedance 2.5)
+
+Each clip takes its guide video (Video 1) and the real pictures, added in the order listed (that order is Image 1, 2, 3...).
+16:9. Paste the GLOBAL block at the end of each clip's prompt.
+
+| Clip | Guide | Make at | Pictures, in this order |
+| --- | --- | --- | --- |
+| A, start to aerial | guide-a.mp4 (10.8 s) | 11 s | real-frames 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12 |
+| B, the fight | guide-b.mp4 (5.4 s) | 6 s | real-frames 13, 14, 15, 16, 17, 18 |
+| C, to the line | guide-c.mp4 (5.3 s) | 6 s | real-frames 19, 20, 21, 22 |
+| D, celebration | none | 8 s | real-frames 31, 32, 33 |
+
+## GLOBAL (end of every clip)
+
+```
+GLOBAL RULES FOR EVERY SHOT.
+Look: a real motorsport broadcast shot on large-format cinema cameras, never a game, never CGI. Take all surfaces, people, paint and light from the Images; take only camera moves, framing, car positions, speed, timing and cuts from Video 1. Low hard late-afternoon sun, about 4000 K, long sharp shadows, cool blue fill from the sky, sun flare only when the lens faces it. 180-degree shutter: wheels and near ground smear, the tracked car stays sharp. Fine sensor grain.
+Car weight and contact: every car weighs well over a tonne. It squats under power, dives under braking, rolls a little in corners; the springs take each bump and kerb; tyre sidewalls deform at the contact patch; the body never floats, slides without cause or changes shape. Spoked wheels strobe naturally. Tyres throw small rubber crumbs, grit and dust that fall back under gravity.
+Air and smoke: tyre smoke is born only where a spinning or sliding tyre touches the road, dense and white at the source, then expands, curls in the car's wake, turns thin and grey, drifts with a light wind and hangs after the car has gone; it is lit from behind by the sun and it casts a soft shadow. Exhaust heat shimmers. Cars passing drag dust and paper scraps after them.
+Crowd: thousands of separate real people in real clothes, never a repeating pattern, never frozen. Each behaves differently: some stand, some point, some raise phones and turn their heads to follow the cars, some clap, some sit. The excitement moves along the stand as the cars arrive and settles behind them. Flags and banners ripple with the wind and jolt in the wake.
+Sound: what a camera at that spot would hear. Deep flat-plane engines with clear gear changes (a sharp crack and drop in pitch on each upshift, blips on downshifts), Doppler rise and fall on every pass, tyre roar on asphalt, a buzz over kerbs, squeal only when tyres slide, wind buffeting in proportion to speed, a large crowd roar that swells as cars reach each stand and echoes under the roof, faint public-address murmur with no clear words.
+Keep identical: liveries, the Eclipse name and number 1, VOLTA, KESTREL OIL and number 32 on the green car, NORDWIND and 07 on the orange car, three cars only.
+No music, no dialogue, no subtitles, no on-screen text, no watermark, no badges or real brand logos, no extra cars, no morphing, no glowing red wheels or brake discs.
+```
+
+## Clip A (11 s)
+
+```
+One continuous race edit following Video 1 exactly: same cuts, same order, same timing, same camera moves and car speeds. Image 1 to Image 11 show how each shot must look, in order.
+
+Shot 1, look of Image 1. Low behind the black and red Eclipse car as it launches down the main straight. The rear tyres spin for a split second, lay two black stripes and throw white smoke; the car squats, grips and shoots away from the lens, the green and orange cars ahead shrinking into the spray and dust. The camera shakes hard at the launch, then settles. About 0 to 160 km/h. Engine: a violent bark rising to a scream, the crowd erupting.
+
+Shot 2, look of Image 2. Camera a few centimetres above the road beside the front wheel, sliding back along the car, 120 to 165 km/h. The wheel spins at true speed, the tyre shoulder flexes, the splitter trembles millimetres off the asphalt, stones tick past. The green car holds alongside further back, bobbing on its springs. Sound: tyre roar and wind close to the microphone.
+
+Shot 3, look of Image 3. Camera fixed behind the side mirror, about 150 km/h. The mirror housing vibrates finely; inside it the green car grows as it closes, headlights on; the road and grandstand stream past outside the mirror. Sound: our engine loud and close, the rival's note building from behind.
+
+Shot 4, look of Image 4. Low on the outside of the hairpin. Braking from about 140 to 85 km/h: noses dive. Orange slides through first in a four-wheel drift, then our car, front wheels turned against the slide, rear tyres pouring thick backlit smoke, weight loaded on the outer wheels, then grip returns and it fires out near 110 km/h. The camera pans with the slide. Sound: long tyre howl, downshift blips, the smoke hissing.
+
+Shot 5, look of Image 5. Straight down from a drone, about 145 slowing to 110 then 145 km/h. Three cars take the S-bend on the racing line, each shadow locked to its car, faint tyre haze trailing, kerbs and grass fixed and unmoving, marshals by the tyre wall leaning to watch. Sound: distant engines and wind at height.
+
+Shot 6. Camera lying on the road, 165 to 180 km/h. The green car rushes straight at the lens and passes right over it: two frames of black underbody, a slam of air and grit. The camera whips round in a heavy motion smear and finds our car already going away. Sound: a rising howl, a huge whoosh, a falling note.
+
+Shot 7, look of Image 6. The whip settles: low behind the three cars pulling down the straight, 170 km/h, heat shimmer and fine dust behind each, the grandstand roof sweeping past.
+
+Shot 8, look of Image 7. Tight on our tail, 140 to 160 km/h. Upshift: the car jerks forward a hair, the exhaust cracks and spits two short orange-blue flames that lick and vanish, heat warps the air, tail lights flare, rubber flecks stick to the diffuser. Sound: the gearshift bang, right in the microphone.
+
+Shot 9, look of Image 8. Drone close behind and above, banking with the S-bends, 110 to 120 km/h. Our car leans, the springs compress on the outside, it clips the kerb and the whole body shudders once; spray and dust trail into the lens.
+
+Shot 10, look of Image 9 then Image 10. Camera low beside the pit straight by the gantry. The three cars race towards and past it, 180 to 200 km/h, the air blast flattening the grass and shaking the camera. Smoke from their wheels billows, rolls back toward the lens and fills the frame until it is white. Sound: three engines stacking, a thunderous pass, the roar fading into muffled air.
+
+Shot 11, look of Image 11. The white clears like thinning cloud and we are high over the whole stadium in low sun, drifting slowly forward. The three cars are tiny and move along the track, flags wave, the stands seethe with people. Sound: wind, a wide distant crowd roar, engines far below.
+```
+
+## Clip B (6 s)
+
+```
+One continuous race edit following Video 1 exactly: same cuts, order, timing, camera moves and car speeds. Image 1 to Image 6 show how each shot must look, in order.
+
+Shot 1, look of Image 1. Ground camera at the inside kerb. The green car leads ours through the corner and sweeps close past the lens, 90 to 120 km/h, rear wing flexing slightly, outer springs compressed, kerb paint and grit sharp in the foreground. Sound: two engines on part throttle, then a loud pass.
+
+Shot 2, look of Image 2. The camera swings with them: our car flashes through close to the lens in a long smear, then both pull away with tail lights lit under braking and push on again, the orange car far ahead. Crisp exhaust burble on the lift, then full power.
+
+Shot 3, look of Image 3. The driver's eyes. Gloved hands hold the wheel with small quick corrections, the wrists loading as the wheel kicks over bumps, the cabin and mirror vibrating, sun sliding across the carbon and dashboard, reflections moving on the windscreen. The green car grows ahead. The dashboard screen stays exactly as in the picture. Sound: muffled engine through the shell, gear whine, breathing in a helmet, wind at the pillars.
+
+Shot 4, look of Image 4. Low on the outside: the green car drifts toward the lens, front wheels counter-steered, rear tyres smoking, our car chasing through the smoke. Its wheels are normal dark wheels, no glow. The front wheel passes within a hand of the camera. Sound: tyre scream, engine at the limit.
+
+Shot 5, look of Image 5. The camera whips round with the green car as it passes and drives away into the low sun, its long shadow sliding behind, the road mirror-bright, dust settling. Falling Doppler note.
+
+Shot 6, look of Image 6. Side-on tracking shot, both at about 210 km/h. The grandstand and fence streak sideways while our car stays sharp. Our car draws level and fills the frame as it pushes past the green one, wheels spinning true, body trembling in the buffeting air. Sound: wind roar, both engines beating against each other, the crowd in a rush.
+```
+
+## Clip C (6 s)
+
+```
+One continuous race edit following Video 1 exactly: same cuts, order, timing, camera moves and car speeds. Image 1 to Image 4 show how each shot must look, in order.
+
+Shot 1, look of Image 1. Very low beside our rear wheel, about 205 km/h, chasing the orange car. The rear tyre smears, asphalt grain rushes under the lens, the tail light bar glows steadily, the car twitches as it catches the orange car's turbulent air. Sound: full-throttle scream and tyre roar.
+
+Shot 2, look of Image 2. Side by side with the orange car, about 225 km/h. Our floor bottoms out over a bump: the body dips and a fan of hot sparks bursts from under the rear, each spark flying back in an arc, bouncing off the road and dying, lighting the asphalt orange. Sound: a metallic grinding screech over both engines.
+
+Shot 3, look of Image 3. Camera low and ahead, travelling backwards, about 190 km/h. Our car edges in front of the orange one, both trembling on their springs, air warping behind, the green car closing in the distance. Sound: engines hammering, the crowd rising to a peak.
+
+Shot 4, look of Image 4. High fixed camera over the finish line and gantry. Our car crosses the chequered line first, then orange and green. All brake hard: noses dive, smoke pours from the locked and sliding tyres, our car slows from about 90 to 10 km/h and swings toward the lens, weight settling back on its springs. The whole stand jumps to its feet, arms up, flags waving. Sound: brakes and tyres squealing, engines popping on overrun, an enormous roar.
+```
+
+## Clip D, celebration (8 s)
+
+```
+Three shots of the winning driver. Image 1, Image 2 and Image 3 are the same driver (black suit with red sides, black helmet with red stripe, gloves) and set how each shot looks. Image 1 is the first frame.
+
+0 to 3 seconds, Image 1. The driver stands on the bonnet, head bowed, catching breath: chest and shoulders heaving inside the thick suit. The fists close, then both arms drive up and the head lifts. The bonnet gives slightly under the boots, the suspension settling with each shift of weight, the car rocking a little. The crowd behind leaps up in an uneven wave, phones and flags rising. Slow push-in from low. Sound: hot engine ticking as it cools, one deep breath, then the roar.
+
+3 to 6 seconds, Image 2. Long lens from the waist up. Both thumbs shake the champagne bottle; the cork fires with a sharp pop, a tight jet of foam bursts out, breaks into ropes and droplets that fly in arcs, fall under gravity, catch the sun and bead and run on the visor, gloves and suit fabric, which darkens where wet. The arms recoil a little and sweep the jet across. Red, white and black paper confetti tumbles, flips and flutters at different speeds. Sound: pop, hiss of spray, drops pattering, crowd chanting without clear words.
+
+6 to 8 seconds, Image 3. Low, looking up. The driver spreads both arms, fists clenched, chest out, chin lifting to the sky, confetti falling past, roof and sky steady behind. The camera slows to a stop and holds. Sound: the roar swells and hangs.
+
+Normal human proportions, one driver only, the face stays hidden behind the dark visor. No music, no dialogue, no subtitles, no on-screen text, no watermark. Real cinema photography, hard late sun, fine grain, never CGI.
+```
