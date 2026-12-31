@@ -96,3 +96,31 @@ Three shots of the winning driver. Image 1, Image 2 and Image 3 are the same dri
 
 Normal human proportions, one driver only, the face stays hidden behind the dark visor. No music, no dialogue, no subtitles, no on-screen text, no watermark. Real cinema photography, hard late sun, fine grain, never CGI.
 ```
+
+# The ending (added 31 December)
+
+The celebration is cut just before it finishes, then:
+
+1. Clip E: the desk, his hand picks up the phone, the video still playing on it.
+2. On the phone screen the video shrinks into Atlas's chat (made from the real app: `../ending/`).
+3. He types "Awesome!" and sends it (real app screens).
+4. Clip F: low angle on his face, smiling.
+5. Eclipse title.
+
+His face: the portrait the owner sent, kept on Higgsfield as media `a6585a3b-16c4-4855-b4a1-1e2940ebd7a9` (not stored here: this repo is public).
+
+## Clip E, the pick-up (4 s)
+
+Pictures: Image 1 = the desk with the phone (`../desk/02-run-F.jpg`), Image 2 = his portrait (for skin and hand tone).
+
+```
+A real photograph come to life: a dark wooden desk at night, warm practical lamp light, shallow focus, Image 1 as the first frame. The phone lies on the desk playing the race celebration. 0 to 1 seconds: stillness, the screen glowing on the desk surface. 1 to 3 seconds: his right hand enters from the lower edge, the same warm deep brown skin as Image 2, navy cotton sleeve cuff above the wrist. The fingers reach, the pads touch the phone's long edges, the thumb hooks under, skin creasing at the knuckles, nails catching the lamp. The phone tips, lifts with its true weight, its shadow sliding and softening on the wood. 3 to 4 seconds: the phone rises toward the camera and turns upright until the screen fills most of the frame, the screen light moving across the fingers. Camera: a very slow push-in, no cuts. Sound: room tone, a soft scrape of the phone on wood, fabric rustle, the race crowd small and tinny from the phone's speaker. Five fingers, natural joints, one hand only. No text added, no subtitles, no music, no watermark, never CGI.
+```
+
+## Clip F, the smile (4 s)
+
+Pictures: Image 1 = his portrait.
+
+```
+The man in Image 1, keeping his face, cornrows, moustache and navy crew-neck T-shirt exactly. Seen from a low angle, looking up, from just beneath the phone he holds in both hands at chest height, thumbs resting on the glass in a typing pose, the back of the phone toward the camera. Dark room behind, warm lamp from one side, cool glow from the screen lighting his chin, cheeks and eyes, small catchlights of the screen in both pupils. 0 to 1 seconds: eyes on the screen, lips closed, one last small thumb tap. 1 to 3 seconds: he reads what he has sent; the smile begins in the eyes, the lower lids lifting, then one corner of the mouth, then a full relaxed smile showing a little of the teeth; a short breath out through the nose lifts the shoulders. 3 to 4 seconds: a slight satisfied nod, the smile held. Skin with real pores and a soft sheen, natural blinking. Camera: locked low, a very slow push-in, shallow focus on the eyes. Sound: quiet room, one soft tap, a quiet exhaled laugh. No dialogue, no music, no text, no subtitles, no watermark, real cinema photography, never CGI.
+```
