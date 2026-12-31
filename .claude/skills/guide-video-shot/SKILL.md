@@ -11,7 +11,7 @@ Use this for every guide video job. The wording below is the race car case: for 
 1. **Guide video:** a grey blockout of the shot with flat car colours, at the shot's real speed. Never slow it down. Add plain black to reach Seedance's 4 s minimum (race ad script: `Library/2026-12-26-eclipse-race-ad/film/part3/clay.py`).
 2. **First frame, made real:** render a sharp textured still of the shot's first frame (motion blur off). Seedream 5.5 at 4K with that still as image 1 and the car sheets only. No other photo: it gets copied instead of the frame.
 3. **Paint out real car badges** (they get the video rejected for copyright).
-4. **Attach in this order:** @video1 guide, @image1 first frame, @image2 the same place a moment later, then one sheet per car.
+4. **Attach in the order of the Roles list, always** (the owner's rule): @video1 first, then @image1, @image2 and so on, exactly as the Roles list numbers them. When showing the files to the owner, number them the same way.
 5. **Run:** Seedance 2.5, draft, 480p, 16:9, 4 s, omni_reference (12 credits).
 6. **Cut** the result to the shot's length. The model may not keep the black.
 
