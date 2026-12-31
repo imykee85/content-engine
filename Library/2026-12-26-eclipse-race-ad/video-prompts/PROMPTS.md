@@ -210,3 +210,7 @@ Final cut of the run-over draft: frames 0-19, then frames 39-57 reversed (the fi
 ## Run-over and flame draft 2 (12 credits)
 
 Grey guide with our car black (frames 441-480) plus black to 2 s; grey car sheet; extra role: side picture for the lettering, with a "Side text" section. Got two flames and a back shot moving forwards. Faults: the model added a second pass in the middle; lettering still smeared at 480p while the car moves. Cut used: frames 0-18 and 61-88. Job d9c0b5fd-4ceb-4d5d-a018-5f16e9f3f3a3.
+
+## Drone chase draft 1: good (shot 3H, 12 credits)
+
+Grey guide frames 473-500 plus black to 2 s, image 1 = real-frames/09, green sheet, grey car sheet, orange sheet. One forward shot; it runs on to 3.15 s before black, so a longer cut is possible. Job d07b70ba-57fe-4152-8f90-ef5a14d5a45e.
