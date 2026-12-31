@@ -218,3 +218,7 @@ Grey guide frames 473-500 plus black to 2 s, image 1 = real-frames/09, green she
 ## Pass draft 1: first take good (shot 3E, 12 credits)
 
 Grey guide frames 501-548 (2 s, ends white), image 1 = real-frames/10, image 2 = real-frames/11, green, grey and orange sheets. The model repeated the pass in the spare 2 s; cut is frames 0-43. Pit crew stand frozen. Lettering smeared while passing. Job d5019f9b-8145-4461-88b5-89aa676754cf.
+
+## Pass draft 2: use this (shot 3E, 12 credits)
+
+As draft 1 plus @image6 = side picture of our car with a "Side text" section, and a "People (alive the whole time)" section: pit crew now move, lettering reads better but still smears. Cut = draft 2 frames 0-39 blended into the white end of draft 1. Job f7b88fc2-902e-46c8-a6dc-b48ad0b32a76.
