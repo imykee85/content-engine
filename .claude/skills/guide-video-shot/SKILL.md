@@ -55,3 +55,5 @@ Negative:
 
 ## Known faults
 Use the grey-background car sheet (car-sheet-grey.jpg), not the dark studio one. Small lettering is unreadable at 480p, even with an extra side picture and a written rule. Give each placeholder its real car's main colour (ours black, not dark red). The model may fill the spare seconds with better takes of the same shot: look through the whole clip before cutting, and check any filler take moves the same way as the guide. A guide car's placeholder colour can leak into the real car when no sheet is attached.
+
+People in the background freeze if the prompt does not direct them: add a "People (alive the whole time, never a still pose)" section naming what each one does, and "No frozen, statue-like or motionless people." in the negatives.
