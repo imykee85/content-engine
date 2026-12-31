@@ -1,5 +1,5 @@
 const {chromium}=require('playwright');const {spawn}=require('child_process');
-(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:924,height:1998}});
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:924,height:1746}});
  p.on('pageerror',e=>console.log('ERR',e.message));
  await p.goto('file://'+__dirname+'/a.html');await p.evaluate(()=>ready());
  const stills=process.argv[2];
