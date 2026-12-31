@@ -102,7 +102,7 @@ Normal human proportions, one driver only, the face stays hidden behind the dark
 The celebration is cut just before it finishes, then:
 
 1. Clip E: the desk, his hand picks up the phone, the video still playing on it.
-2. On the phone screen the video shrinks into Atlas's chat (made from the real app: `../ending/`).
+2. On the phone screen the video plays sideways (landscape), then turns upright and shrinks into a wide thumbnail of the glory shot in Atlas's chat on Video Studio (made from the real app: `../ending/`).
 3. He types "Awesome!" and sends it (real app screens).
 4. Clip F: low angle on his face, smiling.
 5. Eclipse title.
