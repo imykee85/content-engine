@@ -184,3 +184,5 @@ Guide piece at its real speed (1.25 s) followed by black up to 4 s (`drafts/hair
 ## Grey blockout works (hairpin, Seedance 2.5 draft, 12 credits)
 
 Grey blockout plus black to 4 s, pictures for the look, and a prompt saying: "Video 1 is a 3D blockout. Take ONLY its camera movement, the cars movement and the timing. Take nothing else from it." The first 1.25 s came out photographic with the right camera. Fault: our car copied the placeholder red, so the placeholder must be black like the real car. Job 4986ae39-fd2d-47de-926c-874da325357c.
+
+`real-frames/05-start.jpg`: first frame of the hairpin (shot 3F, frame 387), Seedream 5.5 4K from the textured still `race-frames/05-start.png` plus the orange and Eclipse car pictures only (no other photo: adding real-frames/05 made it copy that layout). Ferrari badges painted out. Job 446b3a3b-56ee-4c49-8a98-d4ba22773e1a.
