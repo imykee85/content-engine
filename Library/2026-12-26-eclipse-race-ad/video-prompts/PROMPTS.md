@@ -139,3 +139,7 @@ The green screen is on purpose: the real chat animation (`../ending/phone-chat-p
 ## Ending stills
 
 `../ending/stills/`: pickup.jpg, pov-green.jpg, pov-with-chat.jpg. The smile still (his face) is kept off this repo: Higgsfield job cdefd0cd-a538-4753-840b-f7071ead995f.
+
+## Drafts
+
+- `drafts/clip-a-draft-1.mp4`: Seedance 2.5, 480p draft, 11 s, 33 credits, job c24847aa-8c91-480e-868c-120b3030282c. Timing and shot order drift from the guide, no smoke opening, the pit straight copies the 3D look.
