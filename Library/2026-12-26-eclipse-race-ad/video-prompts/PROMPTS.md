@@ -135,3 +135,7 @@ First-person point of view: we see through the eyes of the man in Image 1, looki
 ```
 
 The green screen is on purpose: the real chat animation (`../ending/phone-chat-preview.mp4`) is placed on it, so the text stays exact and his thumbs stay on top.
+
+## Ending stills
+
+`../ending/stills/`: pickup.jpg, pov-green.jpg, pov-with-chat.jpg. The smile still (his face) is kept off this repo: Higgsfield job b21a2e5a-d170-49a9-b1c8-9b8a543c6ba2.
