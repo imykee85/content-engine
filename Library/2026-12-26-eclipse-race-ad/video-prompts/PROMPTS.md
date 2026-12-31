@@ -104,7 +104,7 @@ The celebration is cut just before it finishes, then:
 1. Clip E: the desk, his hand picks up the phone, the video still playing on it.
 2. The phone screen is `../ending/phone-chat-preview.mp4` (light mode): the video turns upright into the chat, which is already
    a running conversation of fixes, with the keyboard and predictions while he types "Awesome!".
-3. Clip G: the typing is seen over his shoulder; the screen animation is placed onto the phone afterwards.
+3. Clip G: the typing is seen from his own point of view, both hands holding the phone; the screen animation is placed onto the phone afterwards.
 4. Clip F: low angle on his face, smiling.
 5. Eclipse title.
 
@@ -126,12 +126,12 @@ Pictures: Image 1 = his portrait.
 The man in Image 1, keeping his face, cornrows, moustache and navy crew-neck T-shirt exactly. Seen from a low angle, looking up, from just beneath the phone he holds in both hands at chest height, thumbs resting on the glass in a typing pose, the back of the phone toward the camera. Dark room behind, warm lamp from one side, cool glow from the screen lighting his chin, cheeks and eyes, small catchlights of the screen in both pupils. 0 to 1 seconds: eyes on the screen, lips closed, one last small thumb tap. 1 to 3 seconds: he reads what he has sent; the smile begins in the eyes, the lower lids lifting, then one corner of the mouth, then a full relaxed smile showing a little of the teeth; a short breath out through the nose lifts the shoulders. 3 to 4 seconds: a slight satisfied nod, the smile held. Skin with real pores and a soft sheen, natural blinking. Camera: locked low, a very slow push-in, shallow focus on the eyes. Sound: quiet room, one soft tap, a quiet exhaled laugh. No dialogue, no music, no text, no subtitles, no watermark, real cinema photography, never CGI.
 ```
 
-## Clip G, over his shoulder (5 s)
+## Clip G, his point of view (9 s, the length of the screen animation)
 
-Pictures: Image 1 = his portrait (hair, skin, build, navy T-shirt), Image 2 = the desk (`../desk/01-desk-wide.png`).
+Pictures: Image 1 = his portrait (skin, hands, navy sleeves), Image 2 = the desk (`../desk/01-desk-wide.png`).
 
 ```
-Over-the-shoulder shot from just behind the right shoulder of the man in Image 1: the back of his head with its cornrows, his ear, neck and navy T-shirt soft in the foreground, the dark desk of Image 2 beyond, warm lamp light. He holds a phone upright in both hands, square to the camera and large in frame, its screen a flat, even, plain bright white with no interface, no text and no reflections across it. Both thumbs type on the lower third of the screen: quick small taps, about three a second, the thumb pads flattening on the glass, the phone steady with tiny natural shifts; after the last tap the right thumb presses once higher up, to send, and rests. Camera locked with a very slow push toward the screen, focus on the phone. All four corners of the screen stay visible the whole time. Sound: quiet room, soft glass taps, one send sound. No text, no subtitles, no music, no watermark, real cinema photography, never CGI.
+First-person point of view: we see through the eyes of the man in Image 1, looking down at the phone held in BOTH his hands over the dark desk of Image 2. Warm deep brown hands as in Image 1, navy cotton sleeve cuffs at the lower corners, fingers wrapped round the back and sides of the phone, both thumbs over the front. The phone is upright, square to the camera, large and centred, filling about three quarters of the frame height. Its screen is a flat, even, pure chroma green, with no interface, no text and no reflections; all four corners of the screen stay visible the whole time. 0 to 3 seconds: the hands hold still, only breathing and tiny natural shifts. 3 to 7 seconds: both thumbs type on the lower third of the screen, quick small taps about three a second, left and right in turn, pads flattening on the glass, tendons moving. 7 seconds: the right thumb taps once just above that area on the right side, to send. 7 to 9 seconds: thumbs rest, a slight relaxed settle of the hands. Camera: head-steady with a faint natural drift, shallow focus on the phone, warm lamp from the side. Sound: quiet room, soft glass taps, one send sound. Five fingers on each hand, natural joints. No text, no subtitles, no music, no watermark, real cinema photography, never CGI.
 ```
 
-The plain white screen is on purpose: the real chat animation is placed on it, so the text stays exact.
+The green screen is on purpose: the real chat animation (`../ending/phone-chat-preview.mp4`) is placed on it, so the text stays exact and his thumbs stay on top.
