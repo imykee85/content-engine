@@ -20,6 +20,7 @@ The point of 37-42: you can create with Eclipse anywhere.
 - Use real Eclipse app screens on the laptop and phone.
 - Shot list written the Atlas DOP (`/dop`) way, outside Eclipse, so no user credits are spent.
 - Anything generated on Higgsfield: show the cost and wait for a yes.
+- Realistic race frames: use Seedream 5.5 at the highest quality (4K).
 
 ## Waiting for
 - Track and driver references, if any. Car and engine references are in `references/`.
