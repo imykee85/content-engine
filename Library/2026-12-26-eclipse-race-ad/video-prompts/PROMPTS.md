@@ -8,7 +8,7 @@ Each clip takes its guide video (Video 1) and the real pictures, added in the or
 | A, start to aerial | guide-a.mp4 (10.8 s) | 11 s | real-frames 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12 |
 | B, the fight | guide-b.mp4 (5.4 s) | 6 s | real-frames 13, 14, 15, 16, 17, 18 |
 | C, to the line | guide-c.mp4 (5.3 s) | 6 s | real-frames 19, 20, 21, 22 |
-| D, celebration | none | 8 s | real-frames 31, 32, 33 |
+| D, celebration | none | 10 s | real-frames 31, 32, 33 |
 
 ## GLOBAL (end of every clip)
 
@@ -83,16 +83,16 @@ Shot 3, look of Image 3. Camera low and ahead, travelling backwards, about 190 k
 Shot 4, look of Image 4. High fixed camera over the finish line and gantry. Our car crosses the chequered line first, then orange and green. All brake hard: noses dive, smoke pours from the locked and sliding tyres, our car slows from about 90 to 10 km/h and swings toward the lens, weight settling back on its springs. The whole stand jumps to its feet, arms up, flags waving. Sound: brakes and tyres squealing, engines popping on overrun, an enormous roar.
 ```
 
-## Clip D, celebration (8 s)
+## Clip D, celebration (10 s)
 
 ```
 Three shots of the winning driver. Image 1, Image 2 and Image 3 are the same driver (black suit with red sides, black helmet with red stripe, gloves) and set how each shot looks. Image 1 is the first frame.
 
 0 to 3 seconds, Image 1. The driver stands on the bonnet, head bowed, catching breath: chest and shoulders heaving inside the thick suit. The fists close, then both arms drive up and the head lifts. The bonnet gives slightly under the boots, the suspension settling with each shift of weight, the car rocking a little. The crowd behind leaps up in an uneven wave, phones and flags rising. Slow push-in from low. Sound: hot engine ticking as it cools, one deep breath, then the roar.
 
-3 to 6 seconds, Image 2. Long lens from the waist up. Both thumbs shake the champagne bottle; the cork fires with a sharp pop, a tight jet of foam bursts out, breaks into ropes and droplets that fly in arcs, fall under gravity, catch the sun and bead and run on the visor, gloves and suit fabric, which darkens where wet. The arms recoil a little and sweep the jet across. Red, white and black paper confetti tumbles, flips and flutters at different speeds. Sound: pop, hiss of spray, drops pattering, crowd chanting without clear words.
+3 to 7 seconds, Image 2. SLOW MOTION, shot at about 120 frames a second and played at 24, so everything runs five times slower. Long lens from the waist up. The thumbs push and the cork leaves the neck slowly, turning over, trailing a ring of vapour. A thick rope of champagne unrolls through the air, stretches, necks and breaks into separate pearls and fine mist, each drop round, wobbling and lit gold by the low sun behind. Drops burst softly on the visor and suit and slide down in trails. The recoil ripples slowly through the forearms and shoulders, the fabric folds and settles late. Every piece of confetti hangs, rolls over and flashes its two sides. The crowd behind, soft and out of focus, moves like a slow wave. Sound: the world drops low and muffled, a deep slowed pop, a long hiss of spray, single drops ticking, a heartbeat under a far-off, stretched roar.
 
-6 to 8 seconds, Image 3. Low, looking up. The driver spreads both arms, fists clenched, chest out, chin lifting to the sky, confetti falling past, roof and sky steady behind. The camera slows to a stop and holds. Sound: the roar swells and hangs.
+7 to 10 seconds, Image 3. Full speed returns with a rush of crowd noise, then the moment slows again: this is the driver taking in the glory. Very low, looking up, a slow steady push and a slight drift around them. The driver does not move fast or celebrate hard: they stand tall, let their arms open slowly from their sides with the fists loosening into open hands, chest filling in one long deep breath that lifts the shoulders, chin rising, the helmet tilting back toward the sky and turning a little from one side of the stands to the other, as if soaking in every voice. A long exhale lowers the shoulders. They hold, completely still, the only movement their breathing, the suit stirring in the breeze and confetti drifting down past them. The sun flares softly around the helmet and rims the whole figure in warm light; the grandstand roof towers behind. The camera eases to a stop and holds on them. Sound: the roar of thousands washes over and swells, their slow breathing close inside the helmet, then the noise hangs, huge and distant.
 
 Normal human proportions, one driver only, the face stays hidden behind the dark visor. No music, no dialogue, no subtitles, no on-screen text, no watermark. Real cinema photography, hard late sun, fine grain, never CGI.
 ```
