@@ -170,3 +170,5 @@ No cuts, no black frames, no fade, no blur transition, no new text, no numbers a
 Nano Banana 3, 4K, on the whole picture, two edits (2 credits each): first remove every spectator (empty seats), then fill the empty seats with a real crowd. Editing the old crowd directly did not work with Seedream 5.5 or Nano Banana 3.
 
 Applied to pictures 03, 04, 07, 09, 11, 13 and 16 as well (all worked).
+
+- `drafts/hairpin-muse-1.mp4`: Muse Video 2.0, 4 s, 4 credits, job 77eff8bd-675f-4681-9f8f-e4de358006e6 (new picture 05, picture 08, hairpin-guide). Faults: start and end copy the 3D look of the guide, our car goes to a close-up with a changed background.
