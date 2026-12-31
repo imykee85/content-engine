@@ -294,7 +294,7 @@ _cars = {}
 for _r, _c, _n in ((root, (.012, .012, .012), 'us'), (GR, (.14, .55, .015), 'gr'), (OR, (.85, .15, .003), 'or')):
     for _o in [_r] + list(_r.children_recursive): _cars[_o.name] = (_n, _c)
 for _o in bpy.data.objects:
-    if _o.type != 'MESH' or _o in _puffs or any(m and m.name.startswith('flame') for m in _o.data.materials): continue
+    if _o.type != 'MESH' or _o in _puffs or any(m and m.name.startswith(('flame', 'veil')) for m in _o.data.materials): continue
     if _o.data.users > 1: _o.data = _o.data.copy()
     if not len(_o.data.materials): _o.data.materials.append(_g('none', .3))
     for _i in range(len(_o.data.materials)):
