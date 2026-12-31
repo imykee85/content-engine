@@ -214,3 +214,7 @@ Grey guide with our car black (frames 441-480) plus black to 2 s; grey car sheet
 ## Drone chase draft 1: good (shot 3H, 12 credits)
 
 Grey guide frames 473-500 plus black to 2 s, image 1 = real-frames/09, green sheet, grey car sheet, orange sheet. One forward shot; it runs on to 3.15 s before black, so a longer cut is possible. Job d07b70ba-57fe-4152-8f90-ef5a14d5a45e.
+
+## Pass draft 1: first take good (shot 3E, 12 credits)
+
+Grey guide frames 501-548 (2 s, ends white), image 1 = real-frames/10, image 2 = real-frames/11, green, grey and orange sheets. The model repeated the pass in the spare 2 s; cut is frames 0-47. Lettering smeared while passing. Job d5019f9b-8145-4461-88b5-89aa676754cf.
