@@ -143,3 +143,24 @@ The green screen is on purpose: the real chat animation (`../ending/phone-chat-p
 ## Drafts
 
 - `drafts/clip-a-draft-1.mp4`: Seedance 2.5, 480p draft, 11 s, 33 credits, job c24847aa-8c91-480e-868c-120b3030282c. Timing and shot order drift from the guide, no smoke opening, the pit straight copies the 3D look.
+
+## One video per shot: hairpin (Muse Video 2.0, 4 s, 4 credits)
+
+Pictures: real-frames/05 (scene, orange car), real-frames/08 (our car). Video: drafts/hairpin-guide.mp4
+(the guide's 1.625 to 2.875 s, slowed 3.2 times to reach 4 s; speed the result back up 3.2 times).
+
+```
+One single continuous shot, photographed for real at a packed race circuit, late afternoon sun. A very tight corner, low camera at the red and white kerb. Image 1 is the scene and the orange car. Image 2 is our black and red car. Video 1 is a plain 3D previs: copy only its camera and the cars' positions, paths and timing, never its look.
+
+Action, shown in slow motion exactly as in video 1:
+0.0 to 1.1 s: the orange car slides past side-on, nose pointing left, tail stepping out, rear tyres smoking.
+1.1 to 2.0 s: now showing us its tail, it drives away into the corner, getting smaller.
+2.0 to 3.0 s: the black and red car sweeps in from the right, drifting sideways, nose pointing left, tyres smoking.
+3.0 to 4.0 s: it swings its tail to the camera and powers away after the orange car, getting smaller.
+
+Every car drives nose first. No car ever reverses, stops or rolls backwards. A car showing its tail lights is always moving away from the camera. Wheels spin forwards fast and throw smoke: this is flat-out racing.
+
+Only three cars: orange, black and red, and a green one far ahead. Each keeps the exact shape, colours and lettering of its picture from first frame to last. Solid, heavy, full-size cars gripping the road, never toy-like or floating. Real tyre smoke that hangs and drifts. Sharp crowd in a solid grandstand.
+
+No cuts, no black frames, no fade, no blur transition, no new text, no numbers added. Sound: engines at full revs and screaming tyres, crowd roar. No music.
+```
