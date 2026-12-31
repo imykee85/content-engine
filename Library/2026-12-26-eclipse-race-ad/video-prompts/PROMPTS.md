@@ -206,3 +206,7 @@ Grey blockout of shot 3C (frames 417-440) plus black to 2 s, image 1 = real-fram
 Grey guide 3G+3D (frames 441-472) plus black to 2 s, three pictures, three car sheets. Cut used: frames 0-19 and 45-56 (0.83 s + 0.5 s). The first back shot came out plain red (copied the dark red placeholder), so the placeholder in clay.py is now black. Job 70aa6a73-54bb-4584-b09b-1eeed29e763e.
 
 Final cut of the run-over draft: frames 0-19, then frames 39-57 reversed (the filler take moved backwards), 1.63 s.
+
+## Run-over and flame draft 2 (12 credits)
+
+Grey guide with our car black (frames 441-480) plus black to 2 s; grey car sheet; extra role: side picture for the lettering, with a "Side text" section. Got two flames and a back shot moving forwards. Faults: the model added a second pass in the middle; lettering still smeared at 480p while the car moves. Cut used: frames 0-18 and 61-88. Job d9c0b5fd-4ceb-4d5d-a018-5f16e9f3f3a3.
