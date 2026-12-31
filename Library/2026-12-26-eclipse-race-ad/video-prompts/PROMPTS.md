@@ -174,3 +174,7 @@ Applied to pictures 03, 04, 07, 09, 11, 13 and 16 as well (all worked).
 - `drafts/hairpin-muse-1.mp4`: Muse Video 2.0, 4 s, 4 credits, job 77eff8bd-675f-4681-9f8f-e4de358006e6 (new picture 05, picture 08, hairpin-guide). Faults: start and end copy the 3D look of the guide, our car goes to a close-up with a changed background.
 
 - `drafts/hairpin-happywan-1.mp4`: Happy Wan, 4 s, 720p, 8 credits, job ac6a144b-31d4-406b-af66-b317f904f7e8. Follows the guide movement closely (cars drive forward) but copies its 3D look. The first try failed and was not charged.
+
+## What worked for one shot (hairpin, Seedance 2.5 draft, 12 credits)
+
+Guide piece at its real speed (1.25 s) followed by black up to 4 s (`drafts/hairpin-guide-real.mp4`), never slowed. The draft replayed the 3D look first, then gave the same action photographic from 1.21 s: cut 1.25 s from there (`drafts/hairpin-seedance-1-cut.mp4`). Job 4dd0340f-97d1-4544-9050-ecdff8398630. Pictures with a real car badge (Ferrari horse on 05) can be rejected for copyright: paint badges out first.
