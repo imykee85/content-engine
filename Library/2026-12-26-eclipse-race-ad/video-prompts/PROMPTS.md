@@ -190,3 +190,7 @@ Grey blockout plus black to 4 s, pictures for the look, and a prompt saying: "Vi
 ## Hairpin draft 3 (the owner's roles prompt, 12 credits)
 
 Roles prompt with video 1 = grey blockout, image 1 = real-frames/05-start, image 2 = real-frames/05, images 3 to 5 = the three car sheets, a Sound section and a Negative list. First 1.25 s: right camera, our car keeps its black and red livery. Faults: the orange lettering is unreadable at 480p and the model filled the rest with more race instead of black (cut at 1.25 s). Job babab423-dbaa-43f9-80e2-db21e16cbbea.
+
+## S-bend draft 1 (12 credits)
+
+Video 1 = the textured 3D clip cut to 1 s plus 1 s black, image 1 = real-frames/06, then the three car sheets. Camera, cars and the black screen followed exactly, but the look came from the 3D clip, not the real picture. Use a grey blockout. Job b602e30e-45c4-4222-8f83-8be0242cd1b0.
