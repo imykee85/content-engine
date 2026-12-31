@@ -8,7 +8,7 @@ description: The owner's format for EVERY guide video job (turning a 3D, blockou
 Use this for every guide video job. The wording below is the race car case: for other subjects, swap "car" for the people or objects in the shot, keep the headings and their order, and rewrite the sound and the negative lines that only fit cars. One video per shot. Show the price and wait for a yes before every paid run. When a job teaches something better, add it here.
 
 ## Steps
-1. **Guide video:** a grey blockout of the shot with flat car colours, at the shot's real speed. Never slow it down. Add plain black to reach Seedance's 4 s minimum (race ad script: `Library/2026-12-26-eclipse-race-ad/film/part3/clay.py`).
+1. **Guide video:** always a grey blockout with flat car colours (a textured 3D clip gets its textures copied: tried, S-bend), at the shot's real speed. Never slow it down. Add plain black up to 2 s for a shot of 1 s or less (ByteDance allows a 2 s reference), else up to 4 s. Script: `Library/2026-12-26-eclipse-race-ad/film/part3/clay.py`.
 2. **First frame, made real:** render a sharp textured still of the shot's first frame (motion blur off). Seedream 5.5 at 4K with that still as image 1 and the car sheets only. No other photo: it gets copied instead of the frame.
 3. **Paint out real car badges** (they get the video rejected for copyright).
 4. **Attach in the order of the Roles list, always** (the owner's rule): @video1 first, then @image1, @image2 and so on, exactly as the Roles list numbers them. When showing the files to the owner, number them the same way.

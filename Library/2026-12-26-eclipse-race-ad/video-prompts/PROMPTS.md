@@ -194,3 +194,7 @@ Roles prompt with video 1 = grey blockout, image 1 = real-frames/05-start, image
 ## S-bend draft 1 (12 credits)
 
 Video 1 = the textured 3D clip cut to 1 s plus 1 s black, image 1 = real-frames/06, then the three car sheets. Camera, cars and the black screen followed exactly, but the look came from the 3D clip, not the real picture. Use a grey blockout. Job b602e30e-45c4-4222-8f83-8be0242cd1b0.
+
+## S-bend draft 2: good (grey guide, 12 credits)
+
+Grey blockout of shot 3C (frames 417-440) plus black to 2 s, image 1 = real-frames/06, three car sheets. Real look, right camera and cars, black kept. Job cf05c616-ebcd-4ab4-ad8c-fc7ea3cc27d4.
