@@ -54,4 +54,4 @@ Negative:
 ```
 
 ## Known faults
-Small lettering is unreadable at 480p. A guide car's placeholder colour can leak into the real car when no sheet is attached.
+Small lettering is unreadable at 480p. Give each placeholder its real car's main colour (ours black, not dark red). The model may fill the spare seconds with better takes of the same shot: look through the whole clip before cutting. A guide car's placeholder colour can leak into the real car when no sheet is attached.

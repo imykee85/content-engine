@@ -200,3 +200,7 @@ Video 1 = the textured 3D clip cut to 1 s plus 1 s black, image 1 = real-frames/
 Grey blockout of shot 3C (frames 417-440) plus black to 2 s, image 1 = real-frames/06, three car sheets. Real look, right camera and cars, black kept. Job cf05c616-ebcd-4ab4-ad8c-fc7ea3cc27d4.
 
 `real-frames/06-start.jpg`: first frame of the run-over shot (3G, frame 441), Seedream 5.5 4K from `race-frames/06-start.png` and the green and Eclipse car sheets; maker badge painted out. After the pass is real-frames/07; the flame shot (3D) is real-frames/08.
+
+## Run-over and flame draft 1 (12 credits)
+
+Grey guide 3G+3D (frames 441-472) plus black to 2 s, three pictures, three car sheets. Cut used: frames 0-19 and 45-56 (0.83 s + 0.5 s). The first back shot came out plain red (copied the dark red placeholder), so the placeholder in clay.py is now black. Job 70aa6a73-54bb-4584-b09b-1eeed29e763e.

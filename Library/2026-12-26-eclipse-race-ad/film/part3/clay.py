@@ -291,7 +291,7 @@ def _g(k, v, e=0.):
     return _cache[k]
 _puffs = {o for o, *_ in PF}
 _cars = {}
-for _r, _c, _n in ((root, (.20, .003, .005), 'us'), (GR, (.14, .55, .015), 'gr'), (OR, (.85, .15, .003), 'or')):
+for _r, _c, _n in ((root, (.012, .012, .012), 'us'), (GR, (.14, .55, .015), 'gr'), (OR, (.85, .15, .003), 'or')):
     for _o in [_r] + list(_r.children_recursive): _cars[_o.name] = (_n, _c)
 for _o in bpy.data.objects:
     if _o.type != 'MESH' or _o in _puffs or any(m and m.name.startswith('flame') for m in _o.data.materials): continue
