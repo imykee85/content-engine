@@ -164,3 +164,7 @@ Only three cars: orange, black and red, and a green one far ahead. Each keeps th
 
 No cuts, no black frames, no fade, no blur transition, no new text, no numbers added. Sound: engines at full revs and screaming tyres, crowd roar. No music.
 ```
+
+## Crowd fix method (worked on picture 05)
+
+Nano Banana 3, 4K, on the whole picture, two edits (2 credits each): first remove every spectator (empty seats), then fill the empty seats with a real crowd. Editing the old crowd directly did not work with Seedream 5.5 or Nano Banana 3.
