@@ -1,8 +1,4 @@
 import cv2,numpy as np,urllib.request,subprocess
-B='https://d8j0ntlcm91z4.cloudfront.net/user_2zMLtNXVIrWGk8g6EeKoXbIuXzk/'
-for n,f in [('pov','hf_20261231_122603_b3b5c217-7929-4b75-bc80-3385a5d5f6d1'),('pickup','hf_20261231_122600_a4f8ec46-57e3-4aab-9e43-e5017949ad4f'),('smile','hf_20261231_122601_b21a2e5a-d170-49a9-b1c8-9b8a543c6ba2')]:
-    d=urllib.request.urlopen(urllib.request.Request(B+f+'.png',headers={'User-Agent':'client'}),timeout=60).read()
-    cv2.imwrite(n+'.jpg',cv2.imdecode(np.frombuffer(d,np.uint8),1),[1,95])
 a=cv2.imread('pov.jpg'); hsv=cv2.cvtColor(a,cv2.COLOR_BGR2HSV)
 g=((hsv[...,0]>40)&(hsv[...,0]<85)&(hsv[...,1]>120)&(hsv[...,2]>60)).astype(np.uint8)*255
 c=max(cv2.findContours(g,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_SIMPLE)[0],key=cv2.contourArea)
@@ -16,6 +12,19 @@ X,Y=pts_all[:,0],pts_all[:,1]; mid=(Y>y0+.1*H_)&(Y<y0+.55*H_)
 L_=fit(mid&(X<x0+.2*W_),True); R_=fit(mid&(X>x1-.2*W_),True)
 T_=fit((Y<y0+.012*H_)&(((X<x0+.22*W_)&(X>x0+.1*W_))|((X>x1-.22*W_)&(X<x1-.1*W_))),False)
 B__=fit((Y>y1-.02*H_)&(X>x0+.1*W_)&(X<x1-.1*W_),False)
+hh=cv2.convexHull(max(cv2.findContours(g,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)[0],key=cv2.contourArea))
+# a line along each straight side, then where they meet
+P=max(cv2.findContours(g,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)[0],key=cv2.contourArea).reshape(-1,2).astype(np.float64)
+X,Y=P[:,0],P[:,1]; x0,x1,y0,y1=X.min(),X.max(),Y.min(),Y.max(); Ws,Hh=x1-x0,y1-y0
+def rob(u,v):
+    k=np.polyfit(u,v,1)
+    for _ in range(5):
+        e=np.abs(np.polyval(k,u)-v); k=np.polyfit(u[e<=max(2,np.percentile(e,70))],v[e<=max(2,np.percentile(e,70))],1)
+    return k
+m=(Y>y0+.12*Hh)&(Y<y0+.5*Hh)
+L_=rob(Y[m&(X<x0+.2*Ws)],X[m&(X<x0+.2*Ws)]); R_=rob(Y[m&(X>x1-.2*Ws)],X[m&(X>x1-.2*Ws)])
+mx_=(X>x0+.15*Ws)&(X<x1-.15*Ws)
+T_=rob(X[mx_&(Y<y0+.04*Hh)],Y[mx_&(Y<y0+.04*Hh)]); B__=rob(X[mx_&(Y>y1-.04*Hh)],Y[mx_&(Y>y1-.04*Hh)])
 def cross(v,h_):
     x=(v[0]*h_[1]+v[1])/(1-v[0]*h_[0]); return [x,h_[0]*x+h_[1]]
 q=np.float32([cross(L_,T_),cross(R_,T_),cross(R_,B__),cross(L_,B__)])
@@ -30,13 +39,17 @@ f=a.astype(np.float32); Bc,Gc,Rc=f[...,0],f[...,1],f[...,2]; mx=np.maximum(Bc,Rc
 al=np.clip(((Gc-mx)/(Gc+1)-0.06)/0.34,0,1)*(cv2.dilate(area,np.ones((7,7),np.uint8))>0)
 # clean screen outline: rounded corners and notch, keying only where thumbs can be
 x0q,y0q=Q[:,0].min(),Q[:,1].min(); x1q,y1q=Q[:,0].max(),Q[:,1].max(); Hs=y1q-y0q
-r=int((x1q-x0q)*0.105); S=np.zeros(g.shape,np.uint8)
-ix0,iy0,ix1,iy1=int(x0q)+2,int(y0q)+2,int(x1q)-2,int(y1q)-2
-cv2.rectangle(S,(ix0+r,iy0),(ix1-r,iy1),255,-1); cv2.rectangle(S,(ix0,iy0+r),(ix1,iy1-r),255,-1)
-for c_ in [(ix0+r,iy0+r),(ix1-r,iy0+r),(ix0+r,iy1-r),(ix1-r,iy1-r)]: cv2.circle(S,c_,r,255,-1,cv2.LINE_AA)
-dark=((Gc-mx)<30).astype(np.uint8)*255
-top=np.zeros(g.shape,np.uint8); top[iy0:int(y0q+.06*Hs), int(x0q+.2*(x1q-x0q)):int(x1q-.2*(x1q-x0q))]=255
-notch=cv2.morphologyEx(dark&top,cv2.MORPH_OPEN,np.ones((5,5),np.uint8))
+ww,hh_=int(np.linalg.norm(Q[1]-Q[0])),int(np.linalg.norm(Q[3]-Q[0])); r=int(ww*.09)
+rm=np.zeros((hh_,ww),np.uint8)
+cv2.rectangle(rm,(r,0),(ww-r,hh_),255,-1); cv2.rectangle(rm,(0,r),(ww,hh_-r),255,-1)
+for c_ in [(r,r),(ww-r,r),(r,hh_-r),(ww-r,hh_-r)]: cv2.circle(rm,c_,r,255,-1,cv2.LINE_AA)
+big=Q.mean(0)+(Q-Q.mean(0))*np.float32([1.012,1.006])
+S=cv2.warpPerspective(rm,cv2.getPerspectiveTransform(np.float32([(0,0),(ww,0),(ww,hh_),(0,hh_)]),big),(g.shape[1],g.shape[0]))
+M=cv2.getPerspectiveTransform(np.float32([[0,0],[uw,0],[uw,uh],[0,uh]]),big)
+w=cv2.warpPerspective(u,M,(a.shape[1],a.shape[0]),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
+S=np.zeros(g.shape,np.uint8); cv2.fillConvexPoly(S,hh.reshape(-1,2),255,cv2.LINE_AA)
+S=cv2.dilate(S,np.ones((5,5),np.uint8))
+notch=np.zeros(g.shape,np.uint8)
 Sf=(S.astype(np.float32)/255)*(1-notch/255.)
 low=np.arange(g.shape[0])[:,None]>y0q+.62*Hs
 al=np.where(low,Sf*np.minimum(1,al*(al>0.04)),Sf)
@@ -64,8 +77,16 @@ ra,rb=np.median(lab[...,1][skin]),np.median(lab[...,2][skin])
 La,A,Bl=lab[...,0],lab[...,1],lab[...,2]
 green=np.clip((ra-A)/14,0,1)*near*((A<ra)&(ratio<0.55))
 green=cv2.GaussianBlur(green.astype(np.float32),(0,0),2)
-lab2=lab.copy(); lab2[...,1]=A+(np.maximum(A,ra)-A)*near; lab2[...,2]=Bl+(rb-Bl)*green; lab2[...,0]=La*(1-0.38*green)
+thumb=(cv2.dilate((full>0.05).astype(np.uint8),np.ones((15,15),np.uint8))>0)&(La>22)
+cast=cv2.GaussianBlur((thumb&(ratio>-0.22)).astype(np.float32),(0,0),3)*thumb
+lab2=lab.copy()
+lab2[...,1]=np.where(thumb,np.maximum(A,ra)*(1-cast)+ra*cast,A)
+lab2[...,2]=np.where(thumb,Bl*(1-cast)+rb*cast,Bl)
+lab2[...,0]=np.where(thumb,La*(1-cast)+np.minimum(La*0.6,55)*cast,La)
 fg=cv2.cvtColor(np.clip(lab2,0,255).astype(np.uint8),cv2.COLOR_LAB2BGR).astype(np.float32)
+fg=np.where(thumb[...,None],fg,f)
+rim=cv2.dilate(area,np.ones((21,21),np.uint8))>0
+fg[...,1]=np.where(rim&(fg[...,1]>np.maximum(fg[...,0],fg[...,2])*1.05),np.maximum(fg[...,0],fg[...,2])*1.05,fg[...,1])
 # soft contact shadow of the thumbs on the glass
 sh=cv2.GaussianBlur(np.roll(full,(-10,0),(0,1)),(0,0),9)*(1-full)
 ui=w.astype(np.float32)*0.96*(1-0.28*sh[...,None])
