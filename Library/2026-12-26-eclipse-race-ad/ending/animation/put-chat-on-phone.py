@@ -41,10 +41,35 @@ Sf=(S.astype(np.float32)/255)*(1-notch/255.)
 low=np.arange(g.shape[0])[:,None]>y0q+.62*Hs
 al=np.where(low,Sf*np.minimum(1,al*(al>0.04)),Sf)
 al=cv2.GaussianBlur(al.astype(np.float32),(0,0),1.0)[...,None]
-near=cv2.dilate(area,np.ones((81,81),np.uint8))>0
-fg=f.copy(); lim=np.minimum(mx,0.62*Rc+0.38*Bc)
-fg[...,1]=np.where(near&(Gc>lim),lim,Gc)
-o=fg*(1-al)+w.astype(np.float32)*0.96*al
+# thumbs: clean outline by graph cut, then give them back their skin colour
+ratio=(Gc-mx)/(Gc+1)
+ys=int(y0q+.62*Hs); Y0,Y1,X0,X1=ys-40,int(y1q)+40,int(x0q)-60,int(x1q)+60
+# the screen is one flat green, so anything else is thumb
+crop=a[Y0:Y1,X0:X1].astype(np.float32)
+ref=np.median(crop[(ratio[Y0:Y1,X0:X1]>0.36)],axis=0)
+dist=np.sqrt(((cv2.GaussianBlur(crop,(0,0),0.8)-ref)**2).sum(2))
+th=((dist>26)&(cv2.dilate(S,np.ones((25,25),np.uint8))[Y0:Y1,X0:X1]>0)).astype(np.uint8)*255
+n,lb,st,_=cv2.connectedComponentsWithStats(th)
+th=np.isin(lb,[i for i in range(1,n) if st[i,4]>3000]).astype(np.uint8)*255
+th=cv2.morphologyEx(th,cv2.MORPH_OPEN,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(9,9)))
+th=cv2.morphologyEx(th,cv2.MORPH_CLOSE,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(15,15)))
+th=(cv2.GaussianBlur(th,(0,0),4)>127).astype(np.uint8)*255
+th=cv2.erode(th,np.ones((5,5),np.uint8))
+full=np.zeros(g.shape,np.float32); full[Y0:Y1,X0:X1]=cv2.GaussianBlur(th,(0,0),1.3)/255.
+al=np.where(low,Sf*(1-full),Sf); al=cv2.GaussianBlur(al.astype(np.float32),(0,0),0.7)[...,None]
+near=cv2.dilate(area,np.ones((121,121),np.uint8))>0
+lab=cv2.cvtColor(a,cv2.COLOR_BGR2LAB).astype(np.float32)
+skin=near&(ratio<-0.25)&low&(lab[...,0]>25)&(lab[...,0]<120)
+ra,rb=np.median(lab[...,1][skin]),np.median(lab[...,2][skin])
+La,A,Bl=lab[...,0],lab[...,1],lab[...,2]
+green=np.clip((ra-A)/14,0,1)*near*((A<ra)&(ratio<0.55))
+green=cv2.GaussianBlur(green.astype(np.float32),(0,0),2)
+lab2=lab.copy(); lab2[...,1]=A+(np.maximum(A,ra)-A)*near; lab2[...,2]=Bl+(rb-Bl)*green; lab2[...,0]=La*(1-0.38*green)
+fg=cv2.cvtColor(np.clip(lab2,0,255).astype(np.uint8),cv2.COLOR_LAB2BGR).astype(np.float32)
+# soft contact shadow of the thumbs on the glass
+sh=cv2.GaussianBlur(np.roll(full,(-10,0),(0,1)),(0,0),9)*(1-full)
+ui=w.astype(np.float32)*0.96*(1-0.28*sh[...,None])
+o=fg*(1-al)+ui*al
 cv2.imwrite('pov-ui.jpg',o.clip(0,255).astype(np.uint8),[1,95])
 print(Q.tolist())
 cv2.imwrite('sheet.jpg',np.vstack([np.hstack([cv2.resize(cv2.imread(n+'.jpg'),(960,540),interpolation=cv2.INTER_AREA) for n in p]) for p in [['pov-ui','pickup'],['smile','pov']]]),[1,92])
