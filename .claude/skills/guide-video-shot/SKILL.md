@@ -1,0 +1,57 @@
+---
+name: guide-video-shot
+description: The owner's format for turning one shot of our 3D film into real video with a guide video (Seedance 2.5 on Higgsfield). Use for any job where a 3D shot, guide video or reference video has to become a realistic clip, including the race ad shots.
+---
+
+# Guide video shot (the owner's format, proven on the race ad hairpin)
+
+One video per shot. Show the price and wait for a yes before every paid run.
+
+## Steps
+1. **Guide video:** a grey blockout of the shot with flat car colours, at the shot's real speed. Never slow it down. Add plain black to reach Seedance's 4 s minimum (race ad script: `Library/2026-12-26-eclipse-race-ad/film/part3/clay.py`).
+2. **First frame, made real:** render a sharp textured still of the shot's first frame (motion blur off). Seedream 5.5 at 4K with that still as image 1 and the car sheets only. No other photo: it gets copied instead of the frame.
+3. **Paint out real car badges** (they get the video rejected for copyright).
+4. **Attach in this order:** @video1 guide, @image1 first frame, @image2 the same place a moment later, then one sheet per car.
+5. **Run:** Seedance 2.5, draft, 480p, 16:9, 4 s, omni_reference (12 credits).
+6. **Cut** the result to the shot's length. The model may not keep the black.
+
+## Prompt format
+Fill in the shot's own details. Keep the headings and their order.
+
+```
+Roles:
+1. @video1: STRICTLY for camera movement, motion and speed of the cars, and nothing else
+2. @image1: first frame of the shot
+3. @image2: how the same place looks about half a second in. Never cut to it; the camera follows @video1 only.
+4. @image3: <car> sheet, for the <position> car in @image1
+5. @image4: <car> sheet, for the <position> car in @image1 and the <position> car in @image2
+6. @image5: <car> sheet, for the <position> car in @image2
+
+Task:
+1. @video1 is STRICTLY only a 3D blockout for the camera movement, motion and speed of the cars. DO NOT COPY ANY LOOKS, COLORS OR CARS FROM IT. ANYTHING BESIDES CAMERA MOVEMENT AND MOTION/SPEED IS FORBIDDEN.
+2. @image1 is the first frame. Start exactly on it.
+3. Transfer strictly only the camera movement and the motion/speed of the cars from @video1 to @image1 and @image2, using the cars in @image3, @image4 and @image5.
+Real time, full race speed.
+
+Sound:
+- <engines, gear changes, tyres, smoke, crowd as they happen in this shot>
+- Each car's engine swells as it comes close to the camera and fades as it drives away (Doppler).
+- The sound stays in step with the cars on screen.
+
+Negative:
+- No camera movement, angle, zoom or cut that is not in @video1.
+- No slow motion, speed ramps, freeze frames or changes of speed.
+- No car reversing, sliding backwards, stopping, teleporting or passing through another car.
+- No extra, missing, duplicated or merging cars. No car changes places unless it does in @video1.
+- No change to any car's shape, colors, livery, numbers or lettering, and no liveries swapped between cars.
+- No new logos, manufacturer badges, text, subtitles or watermarks.
+- No morphing, warping, melting, flickering or bending wheels, bodies, track or grandstands.
+- No grey surfaces, flat colors, blank sky, 3D, CGI, cartoon or video game look.
+- No change to the track, kerbs, grandstands, weather, time of day or light.
+- No mannequin, frozen or copy-pasted crowd.
+- No music, speech or commentary. No slowed or muffled sound.
+- After <shot length> seconds, plain black silent screen only, as in @video1. No new scene or picture.
+```
+
+## Known faults
+Small lettering is unreadable at 480p. A guide car's placeholder colour can leak into the real car when no sheet is attached.
