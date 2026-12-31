@@ -39,7 +39,7 @@ function build(){
  M=[msg('u','The front wheel is glowing red. Fix it.'),msg('a','Fixed. The wheel is dark again.'),
  msg('u','There are two orange cars at the finish. It should only be three cars.'),msg('a','Fixed. Three cars cross the line now.','../../real-frames/22.jpg'),
  msg('u','Reduce the contrast and make the camera whip 180.'),msg('a','Done. Softer contrast, and the camera now whips 180 as the green car passes.','../../real-frames/17.jpg'),
- msg('u','Great. Let’s add slow mo to the champagne pop scene.'),msg('a','Slow mo is on the champagne pop, and it ends on the winner taking in the glory.','../../real-frames/33.jpg'),
+ msg('u','Great. Let’s add slow mo to the champagne pop scene.'),msg('a','Slow mo is on the champagne pop, and it ends on the winner taking in the glory.','../../real-frames/34.jpg'),
  msg('u','Awesome!')];
 }
 // composer + keyboard
@@ -67,8 +67,8 @@ const spring=x=>x>=1?1:1-Math.exp(-7*x)*Math.cos(9*x), L=(a,b,p)=>a+(b-a)*p;
 const WORD=[[4.45,'A','ABC'],[4.72,'w','abc'],[4.95,'e','abc'],[5.17,'s','abc'],[5.4,'o','abc'],[5.62,'m','abc'],[5.86,'e','abc'],[6.42,'!','123']];
 const SUG={'':['I','The','I’m'],'A':['“A”','And','All'],'Aw':['“Aw”','Aww','Away'],'Awe':['“Awe”','Awesome','Awed'],'Awes':['“Awes”','Awesome','Awesomely'],'Aweso':['“Aweso”','Awesome','Awesomeness'],'Awesom':['“Awesom”','Awesome','Awesomeness'],'Awesome':['“Awesome”','Awesomeness','Awesomely'],'Awesome!':['I','That','The']};
 const SEND=7.15; let kbset='';
-window.ready=async()=>{await document.fonts.load('28px I');await Promise.all(['../../real-frames/22.jpg','../../real-frames/17.jpg','../../real-frames/33.jpg'].map(s=>{const i=new Image;i.src=s;return i.decode()}));build();ui();
- video=$(`<div class=a style="background:url(../../real-frames/33.jpg) center/cover;overflow:hidden"></div>`);
+window.ready=async()=>{await document.fonts.load('28px I');await Promise.all(['../../real-frames/22.jpg','../../real-frames/17.jpg','../../real-frames/34.jpg'].map(s=>{const i=new Image;i.src=s;return i.decode()}));build();ui();
+ video=$(`<div class=a style="background:url(../../real-frames/34.jpg) center/cover;overflow:hidden"></div>`);
  const flakes=[];for(let i=0;i<90;i++){const r=k=>(Math.sin(i*91.7+k*47.3)*43758.5453%1+1)%1;const f=$(`<div class=a style="width:${6+r(1)*9}px;height:${12+r(2)*16}px;background:${['#c4121f','#f2efe9','#17171a'][i%3]}"></div>`,video);flakes.push({f,x:r(3),y:r(4),v:.05+r(5)*.09,s:r(6)*6,d:r(7)})}
  video.flakes=flakes;
  pop=$(`<div class=a style="width:110px;height:130px;border-radius:20px;background:#fff;box-shadow:0 6px 24px rgba(0,0,0,.3);text-align:center;font-size:66px;line-height:110px;display:none"></div>`,app);
