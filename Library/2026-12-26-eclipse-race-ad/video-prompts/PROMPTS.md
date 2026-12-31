@@ -172,3 +172,5 @@ Nano Banana 3, 4K, on the whole picture, two edits (2 credits each): first remov
 Applied to pictures 03, 04, 07, 09, 11, 13 and 16 as well (all worked).
 
 - `drafts/hairpin-muse-1.mp4`: Muse Video 2.0, 4 s, 4 credits, job 77eff8bd-675f-4681-9f8f-e4de358006e6 (new picture 05, picture 08, hairpin-guide). Faults: start and end copy the 3D look of the guide, our car goes to a close-up with a changed background.
+
+- `drafts/hairpin-happywan-1.mp4`: Happy Wan, 4 s, 720p, 8 credits, job ac6a144b-31d4-406b-af66-b317f904f7e8. Follows the guide movement closely (cars drive forward) but copies its 3D look. The first try failed and was not charged.
