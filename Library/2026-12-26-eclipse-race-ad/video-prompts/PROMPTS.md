@@ -168,3 +168,5 @@ No cuts, no black frames, no fade, no blur transition, no new text, no numbers a
 ## Crowd fix method (worked on picture 05)
 
 Nano Banana 3, 4K, on the whole picture, two edits (2 credits each): first remove every spectator (empty seats), then fill the empty seats with a real crowd. Editing the old crowd directly did not work with Seedream 5.5 or Nano Banana 3.
+
+Applied to pictures 03, 04, 07, 09, 11, 13 and 16 as well (all worked).
