@@ -1,11 +1,11 @@
 ---
 name: guide-video-shot
-description: The owner's format for turning one shot of our 3D film into real video with a guide video (Seedance 2.5 on Higgsfield). Use for any job where a 3D shot, guide video or reference video has to become a realistic clip, including the race ad shots.
+description: The owner's format for EVERY guide video job (turning a 3D, blockout, guide or reference video into real video, Seedance 2.5 on Higgsfield), whatever the subject. Improve it as the work gets more complex.
 ---
 
 # Guide video shot (the owner's format, proven on the race ad hairpin)
 
-One video per shot. Show the price and wait for a yes before every paid run.
+Use this for every guide video job. The wording below is the race car case: for other subjects, swap "car" for the people or objects in the shot, keep the headings and their order, and rewrite the sound and the negative lines that only fit cars. One video per shot. Show the price and wait for a yes before every paid run. When a job teaches something better, add it here.
 
 ## Steps
 1. **Guide video:** a grey blockout of the shot with flat car colours, at the shot's real speed. Never slow it down. Add plain black to reach Seedance's 4 s minimum (race ad script: `Library/2026-12-26-eclipse-race-ad/film/part3/clay.py`).
