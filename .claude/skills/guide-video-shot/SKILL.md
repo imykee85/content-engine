@@ -61,3 +61,5 @@ People in the background freeze if the prompt does not direct them: add a "Peopl
 Smoke or haze across a cut: give the last frame of the previous shot as a reference for the look, and draw the same haze in the guide.
 
 The model may stretch a short guide over the whole clip (slow motion). Find where the action ends and retime the cut back to the guide length.
+
+- **Always show the owner the full prompt and media order, and wait for their yes, before rendering any video** (owner, 2027-01-01).
