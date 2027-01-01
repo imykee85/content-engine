@@ -287,3 +287,6 @@ Same media as draft 1, plus a Wheels section in the prompt (which way each wheel
 - 1 January, shot 19 (beside the front wheel): guide `drafts/wheel19-grey-guide.mp4`, first frame `../real-frames/19a-wheel-start.jpg` (badges painted out), `drafts/wheel19-seedance-1-cut.mp4` is the first 0.7 s. Wheel measured anticlockwise (forwards).
 
 - Shot 19 looked slow: the wheel and road were sharp. Blur added in code (`wheel19_blur.py`) -> `drafts/wheel19-blur.mp4`.
+
+## Showroom exit (3D to real), 1 January
+Job 531f3b4f. Inputs: `drafts/launch-grey-guide.mp4`, `real-frames/launch-A-start.jpg` (real car, 3D room), `real-frames/02.jpg`, three car sheets. Room turns real as it breaks. Result `drafts/launch-seedance-1.mp4`; cut to film length (frames 33 to 85, sped 1.3x) `-cut.mp4`.
