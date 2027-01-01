@@ -63,3 +63,5 @@ Smoke or haze across a cut: give the last frame of the previous shot as a refere
 The model may stretch a short guide over the whole clip (slow motion). Find where the action ends and retime the cut back to the guide length.
 
 - **Always show the owner the full prompt and media order, and wait for their yes, before rendering any video** (owner, 2027-01-01).
+
+Sharp first frames give sharp videos that feel slow (race ad shot 19). For fast shots, compare the result with the 3D film: wheels must be blurred discs and the road streaked. Ask for it in the prompt, or add it in code afterwards.
