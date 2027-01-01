@@ -258,3 +258,7 @@ Grey guide T frames 715-744 (sun off) plus black, image 1 = real-frames/19, oran
 ## Sparks draft 1 (shot 35, 12 credits)
 
 Grey guide P frames 800-831 (sun off, sparks kept) plus black, image 1 = real-frames/20-start (Seedream 5.5 4K from film frame 1015, road made dry with Nano Banana 3; do not write wet in a prompt), orange, grey, green sheets, side picture. One take, follows the block. Cut retimed to 1.33 s. Job 242c5196-05a1-42a0-9e22-952182f0b7a0.
+
+## Wheel to wheel draft 1 (shot 36, 12 credits)
+
+Grey guide W frames 755-784 (sun off) plus black, image 1 = real-frames/21 used as look and END framing (no new first picture), orange, grey, green sheets. Starts correctly from the block. Cut = first 2.33 s retimed to 1.25 s (light brightens after that). Job 884a3bb1-693c-4b0a-a2b1-1390f263dcf8.
