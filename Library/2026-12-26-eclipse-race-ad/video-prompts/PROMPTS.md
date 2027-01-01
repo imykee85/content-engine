@@ -270,3 +270,8 @@ Final rim fix (owner asked to reverse it): the wheel disc now turns forwards at 
 ## Wheel to wheel draft 2: use this (12 credits)
 
 Same media as draft 1, plus a Wheels section in the prompt (which way each wheel turns on screen). Our wheel rolls forwards except the first 16 draft frames, which were corrected on the wheel disc only. Cut = first 2.33 s at 1.25 s. Job ee81b178-6924-4437-b745-d4c2a6f23eae.
+
+## Celebration shot 1 and the finish first picture (1 January)
+
+- `drafts/celebration-1-seedance-1.mp4`: Seedance 2.5 draft, 480p, 5 s, omni_reference, 15 credits. Pictures: real-frames 31, 32, our car sheet, orange car sheet. Prompt: roles / task / camera / light / driver beats / car / named crowd actions / sound / negative, plus "correct human limbs and no distorted or deformed people".
+- `../real-frames/22-start.jpg`: finish picture from the ending's first 3D frame (Seedream 5.5), crowd redone with Nano Banana 3 using real-frames/22.jpg as the crowd reference; cars and track taken back from the first pass because the second edit garbled the lettering.
