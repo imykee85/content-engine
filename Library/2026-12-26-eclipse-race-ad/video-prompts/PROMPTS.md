@@ -283,3 +283,5 @@ Same media as draft 1, plus a Wheels section in the prompt (which way each wheel
 - 1 January: `drafts/celebration-3-seedance-1.mp4` (arms wide, real-frames 33 to 34, 5 s, 15 credits).
 
 - `drafts/celebration-3-clean.mp4`: arms wide without confetti, from a cleaned first picture (17 credits). Its last frame is on the phone in `../ending/stills/pickup-clean.jpg`.
+
+- 1 January, shot 19 (beside the front wheel): guide `drafts/wheel19-grey-guide.mp4`, first frame `../real-frames/19a-wheel-start.jpg` (badges painted out), `drafts/wheel19-seedance-1-cut.mp4` is the first 0.7 s. Wheel measured anticlockwise (forwards).
