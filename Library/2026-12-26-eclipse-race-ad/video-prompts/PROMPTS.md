@@ -222,3 +222,7 @@ Grey guide frames 501-548 (2 s, ends white), image 1 = real-frames/10, image 2 =
 ## Pass draft 2: use this (shot 3E, 12 credits)
 
 As draft 1 plus @image6 = side picture of our car with a "Side text" section, and a "People (alive the whole time)" section: pit crew now move, lettering reads better but still smears. Cut = draft 2 frames 0-39 blended into the white end of draft 1. Job f7b88fc2-902e-46c8-a6dc-b48ad0b32a76.
+
+## Aerial reveal draft 1: good (shot 29, 12 credits)
+
+Grey guide drawn over real-frames/12 (film/part3/aerial_block.py) with the film smoke, image 1 = real-frames/12, green, grey and orange sheets. Layout and cars right; smoke held about 1.2 s longer than the guide. Cut = frames 30-77. Job 353c6dc8-6ec0-46ed-8cf2-a2c0576d37ab.
