@@ -230,3 +230,7 @@ Grey guide drawn over real-frames/12 (film/part3/aerial_block.py) with the film 
 ## Aerial reveal draft 2: use this (12 credits)
 
 Haze matched to the pass shot: guide redrawn with soft warm haze, plus the pass cut last frame as a haze reference, and "no thick white clouds" in the negatives. Cut = frames 18-65. pass-to-aerial.mp4 shows the join. Job fe46da75-fb8f-4677-bb1b-f5acc1f9dfc1.
+
+## Kerb draft 1: good (shot 30, 12 credits)
+
+Grey guide K frames 601-632 plus black, images = real-frames/13 and 14, green, grey, orange sheets, side picture. One clean take but stretched over 3.1 s; cut is retimed to 1.33 s. Job ea90e96c-9fbb-4228-b0d3-28de437bc6ba.

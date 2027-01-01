@@ -59,3 +59,5 @@ Use the grey-background car sheet (car-sheet-grey.jpg), not the dark studio one.
 People in the background freeze if the prompt does not direct them: add a "People (alive the whole time, never a still pose)" section naming what each one does, and "No frozen, statue-like or motionless people." in the negatives.
 
 Smoke or haze across a cut: give the last frame of the previous shot as a reference for the look, and draw the same haze in the guide.
+
+The model may stretch a short guide over the whole clip (slow motion). Find where the action ends and retime the cut back to the guide length.
