@@ -266,3 +266,7 @@ Grey guide W frames 755-784 (sun off) plus black, image 1 = real-frames/21 used 
 Rim fix: speeding a clip up can make a five-spoke wheel look like it turns backwards. Our wheel got a rotational blur over one spoke step (free, local), so no direction can be read.
 
 Final rim fix (owner asked to reverse it): the wheel disc now turns forwards at a steady 19 degrees a frame (rotated from one frame, local and free). Replaces the spin blur.
+
+## Wheel to wheel draft 2: use this (12 credits)
+
+Same media as draft 1, plus a Wheels section in the prompt (which way each wheel turns on screen). Our wheel rolls forwards except the first 16 draft frames, which were corrected on the wheel disc only. Cut = first 2.33 s at 1.25 s. Job ee81b178-6924-4437-b745-d4c2a6f23eae.
