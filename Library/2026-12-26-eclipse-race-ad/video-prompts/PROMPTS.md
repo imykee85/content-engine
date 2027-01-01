@@ -242,3 +242,7 @@ Grey block (film/part3/cockpit_block.py, V frames 901-936) plus black, image 1 =
 ## Braking draft 1: good (shot 32, 12 credits)
 
 Grey guide G frames 641-672 plus black, images = real-frames/16 and 17, green and grey sheets. Two takes in one clip; the second is clean. Cut = frames 34-80 retimed to 1.33 s. Brake glow hardly shows. Job 67f893b4-3f73-4ae5-858c-a04338c6605e.
+
+## Side-on pan draft 1 (shot 33, 12 credits)
+
+Grey guide S frames 671-704 (last frames desaturated) plus black, image 1 = real-frames/18, image 2 = real-frames/18-end (Seedream 5.5 4K from the 3D frame, crowd fixed with Nano Banana 3), green, grey sheets, side picture. Lettering sharp; light warms up sharply as the close-up arrives. Cut retimed to 1.42 s. Job ac3b865a-f93b-43fe-83a8-3d77c94a6ebc.
