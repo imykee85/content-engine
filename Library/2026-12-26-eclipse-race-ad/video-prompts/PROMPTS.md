@@ -254,3 +254,7 @@ Block with the sun off (one look), end picture relit to the opening frame (real-
 ## Back wheel draft 1 (shot 34, 12 credits)
 
 Grey guide T frames 715-744 (sun off) plus black, image 1 = real-frames/19, orange and grey sheets, side picture. Use the first 1.25 s at natural speed (it matches the block; later the light drifts brighter). Job 43a1068b-a15e-402c-a91c-2987121636f7.
+
+## Sparks draft 1 (shot 35, 12 credits)
+
+Grey guide P frames 800-831 (sun off, sparks kept) plus black, image 1 = real-frames/20-start (Seedream 5.5 4K from film frame 1015, road made dry with Nano Banana 3; do not write wet in a prompt), orange, grey, green sheets, side picture. One take, follows the block. Cut retimed to 1.33 s. Job 242c5196-05a1-42a0-9e22-952182f0b7a0.
