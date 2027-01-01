@@ -277,3 +277,5 @@ Same media as draft 1, plus a Wheels section in the prompt (which way each wheel
 - `../real-frames/22-start.jpg`: finish picture from the ending's first 3D frame (Seedream 5.5), crowd redone with Nano Banana 3 using real-frames/22.jpg as the crowd reference; cars and track taken back from the first pass because the second edit garbled the lettering.
 
 - `22-start.jpg` crowd redone again (1 January): Nano Banana 3, stands emptied then filled, cars and track from the first pass.
+
+- 1 January: `drafts/celebration-2-seedance-1.mp4` (champagne, 5 s, 15 credits) and `drafts/finish-seedance-1.mp4` (finish from `finish-grey-guide.mp4` and `22-start.jpg`, 4 s, 12 credits; `-cut` is the first 3 s).
