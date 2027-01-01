@@ -281,3 +281,5 @@ Same media as draft 1, plus a Wheels section in the prompt (which way each wheel
 - 1 January: `drafts/celebration-2-seedance-1.mp4` (champagne, 5 s, 15 credits) and `drafts/finish-seedance-1.mp4` (finish from `finish-grey-guide.mp4` and `22-start.jpg`, 4 s, 12 credits; `-cut` is the first 3 s).
 
 - 1 January: `drafts/celebration-3-seedance-1.mp4` (arms wide, real-frames 33 to 34, 5 s, 15 credits).
+
+- `drafts/celebration-3-clean.mp4`: arms wide without confetti, from a cleaned first picture (17 credits). Its last frame is on the phone in `../ending/stills/pickup-clean.jpg`.
