@@ -262,3 +262,5 @@ Grey guide P frames 800-831 (sun off, sparks kept) plus black, image 1 = real-fr
 ## Wheel to wheel draft 1 (shot 36, 12 credits)
 
 Grey guide W frames 755-784 (sun off) plus black, image 1 = real-frames/21 used as look and END framing (no new first picture), orange, grey, green sheets. Starts correctly from the block. Cut = first 2.33 s retimed to 1.25 s (light brightens after that). Job 884a3bb1-693c-4b0a-a2b1-1390f263dcf8.
+
+Rim fix: speeding a clip up can make a five-spoke wheel look like it turns backwards. Our wheel got a rotational blur over one spoke step (free, local), so no direction can be read.
