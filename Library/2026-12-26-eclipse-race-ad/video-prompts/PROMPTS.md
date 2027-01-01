@@ -250,3 +250,7 @@ Grey guide S frames 671-704 (last frames desaturated) plus black, image 1 = real
 ## Side-on pan draft 2 (12 credits)
 
 Block with the sun off (one look), end picture relit to the opening frame (real-frames/18-end.jpg), prompt adds one continuous shot, same light first to last, no cut or dissolve, no tyre smoke. No dissolve this time. Cut retimed to 1.42 s. Job 2dd6600e-4cd2-4b0f-8986-9e232d67f009.
+
+## Back wheel draft 1 (shot 34, 12 credits)
+
+Grey guide T frames 715-744 (sun off) plus black, image 1 = real-frames/19, orange and grey sheets, side picture. Use the first 1.25 s at natural speed (it matches the block; later the light drifts brighter). Job 43a1068b-a15e-402c-a91c-2987121636f7.
