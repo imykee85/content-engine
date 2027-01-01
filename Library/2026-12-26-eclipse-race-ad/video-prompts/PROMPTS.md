@@ -226,3 +226,7 @@ As draft 1 plus @image6 = side picture of our car with a "Side text" section, an
 ## Aerial reveal draft 1: good (shot 29, 12 credits)
 
 Grey guide drawn over real-frames/12 (film/part3/aerial_block.py) with the film smoke, image 1 = real-frames/12, green, grey and orange sheets. Layout and cars right; smoke held about 1.2 s longer than the guide. Cut = frames 30-77. Job 353c6dc8-6ec0-46ed-8cf2-a2c0576d37ab.
+
+## Aerial reveal draft 2: use this (12 credits)
+
+Haze matched to the pass shot: guide redrawn with soft warm haze, plus the pass cut last frame as a haze reference, and "no thick white clouds" in the negatives. Cut = frames 18-65. pass-to-aerial.mp4 shows the join. Job fe46da75-fb8f-4677-bb1b-f5acc1f9dfc1.
