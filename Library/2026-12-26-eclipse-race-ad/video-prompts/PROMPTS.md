@@ -238,3 +238,7 @@ Grey guide K frames 601-632 plus black, images = real-frames/13 and 14, green, g
 ## Driver view draft 1: good (shot 31, 12 credits)
 
 Grey block (film/part3/cockpit_block.py, V frames 901-936) plus black, image 1 = cockpit/01-driver-view.png (real-frames/31 is the celebration, not this), green and orange sheets. Stretched over 3.46 s; cut retimed to 1.5 s. Job 92c702ad-1689-4f71-a531-50acbc0b5c83.
+
+## Braking draft 1: good (shot 32, 12 credits)
+
+Grey guide G frames 641-672 plus black, images = real-frames/16 and 17, green and grey sheets. Two takes in one clip; the second is clean. Cut = frames 34-80 retimed to 1.33 s. Brake glow hardly shows. Job 67f893b4-3f73-4ae5-858c-a04338c6605e.
