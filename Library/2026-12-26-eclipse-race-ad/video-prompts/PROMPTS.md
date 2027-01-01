@@ -234,3 +234,7 @@ Haze matched to the pass shot: guide redrawn with soft warm haze, plus the pass 
 ## Kerb draft 1: good (shot 30, 12 credits)
 
 Grey guide K frames 601-632 plus black, images = real-frames/13 and 14, green, grey, orange sheets, side picture. One clean take but stretched over 3.1 s; cut is retimed to 1.33 s. Job ea90e96c-9fbb-4228-b0d3-28de437bc6ba.
+
+## Driver view draft 1: good (shot 31, 12 credits)
+
+Grey block (film/part3/cockpit_block.py, V frames 901-936) plus black, image 1 = cockpit/01-driver-view.png (real-frames/31 is the celebration, not this), green and orange sheets. Stretched over 3.46 s; cut retimed to 1.5 s. Job 92c702ad-1689-4f71-a531-50acbc0b5c83.
