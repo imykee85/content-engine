@@ -290,3 +290,5 @@ Same media as draft 1, plus a Wheels section in the prompt (which way each wheel
 
 ## Showroom exit (3D to real), 1 January
 Job 531f3b4f. Inputs: `drafts/launch-grey-guide.mp4`, `real-frames/launch-A-start.jpg` (real car, 3D room), `real-frames/02.jpg`, three car sheets. Room turns real as it breaks. Result `drafts/launch-seedance-1.mp4`; cut to film length (frames 33 to 85, sped 1.3x) `-cut.mp4`.
+
+Second draft (job 2399704c): the cars stayed big in the first because the close chase picture was given as the last frame. Fixed with a real picture of the 3D last frame (`real-frames/launch-E-far.jpg`) and a "cars pull away" rule. `drafts/launch-seedance-2.mp4`; cut (frames 26 to 84, sped 1.45x) `-2-cut.mp4`.
