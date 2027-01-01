@@ -275,3 +275,5 @@ Same media as draft 1, plus a Wheels section in the prompt (which way each wheel
 
 - `drafts/celebration-1-seedance-1.mp4`: Seedance 2.5 draft, 480p, 5 s, omni_reference, 15 credits. Pictures: real-frames 31, 32, our car sheet, orange car sheet. Prompt: roles / task / camera / light / driver beats / car / named crowd actions / sound / negative, plus "correct human limbs and no distorted or deformed people".
 - `../real-frames/22-start.jpg`: finish picture from the ending's first 3D frame (Seedream 5.5), crowd redone with Nano Banana 3 using real-frames/22.jpg as the crowd reference; cars and track taken back from the first pass because the second edit garbled the lettering.
+
+- `22-start.jpg` crowd redone again (1 January): Nano Banana 3, stands emptied then filled, cars and track from the first pass.
