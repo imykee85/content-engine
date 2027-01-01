@@ -246,3 +246,7 @@ Grey guide G frames 641-672 plus black, images = real-frames/16 and 17, green an
 ## Side-on pan draft 1 (shot 33, 12 credits)
 
 Grey guide S frames 671-704 (last frames desaturated) plus black, image 1 = real-frames/18, image 2 = real-frames/18-end (Seedream 5.5 4K from the 3D frame, crowd fixed with Nano Banana 3), green, grey sheets, side picture. Lettering sharp; light warms up sharply as the close-up arrives. Cut retimed to 1.42 s. Job ac3b865a-f93b-43fe-83a8-3d77c94a6ebc.
+
+## Side-on pan draft 2 (12 credits)
+
+Block with the sun off (one look), end picture relit to the opening frame (real-frames/18-end.jpg), prompt adds one continuous shot, same light first to last, no cut or dissolve, no tyre smoke. No dissolve this time. Cut retimed to 1.42 s. Job 2dd6600e-4cd2-4b0f-8986-9e232d67f009.
